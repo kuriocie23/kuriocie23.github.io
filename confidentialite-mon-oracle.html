@@ -8,7 +8,7 @@
 </head>
 <body>
 <h1>Mon Oracle – Politique de confidentialité</h1>
-<p><strong>Dernière mise à jour : 29 novembre 2026. <a href="#en">English version below.</a></strong> Éditeur : Kuriocie (développeur indépendant). Contact : <a href="mailto:kuriocie23@gmail.com">kuriocie23@gmail.com</a>.</p>
+<p><strong>Dernière mise à jour : 30 novembre 2026. <a href="#en">English version below.</a></strong> Éditeur : Kuriocie (développeur indépendant). Contact : <a href="mailto:kuriocie23@gmail.com">kuriocie23@gmail.com</a>.</p>
 <p>Mon Oracle est une application de divertissement, réservée aux personnes de <strong>13 ans et plus</strong>. Les voyants sont des personnages animés par une intelligence artificielle : leurs réponses ne sont pas de vraies prédictions et ne remplacent pas l'avis d'un professionnel (santé, droit, argent).</p>
 
 <h2>1. Ce que nous collectons</h2>
@@ -19,6 +19,7 @@
 <tr><td>Solde et historique de vos crédits (offerts, achetés, messages), jetons d'achat Google Play</td><td>Gérer vos crédits et vérifier vos achats.</td><td>Serveur</td></tr>
 <tr><td>Vos messages aux voyants et vos tirages</td><td>Produire la réponse du voyant.</td><td>Envoyés à notre serveur et à notre fournisseur d'IA le temps de la réponse ; l'historique de vos conversations et la « mémoire » des voyants sont conservés <strong>sur votre téléphone</strong>.</td></tr>
 <tr><td>Vérification d'intégrité de l'appareil (Google Play Integrity) et adresse IP (limitation du nombre de connexions)</td><td>Sécurité et lutte contre la fraude.</td><td>Serveur, non conservées au-delà de la vérification, sauf compteurs techniques temporaires</td></tr>
+<tr><td>Données publicitaires (identifiant publicitaire Android / Advertising ID, informations techniques de l'appareil, choix de consentement) traitées par Google AdMob</td><td>Afficher des publicités vidéo récompensées (facultatives, contre des crédits) et vérifier la récompense.</td><td>Google AdMob</td></tr>
 <tr><td>Notes et avis que vous laissez sur un voyant</td><td>Afficher la note moyenne.</td><td>Serveur, sans lien avec votre compte</td></tr>
 <tr><td>Statistiques d'usage anonymes et rapports de plantage (Firebase Analytics et Crashlytics : étapes d'utilisation comme « ouverture », « connexion », « premier message », « achat » ; modèle d'appareil, version d'Android, identifiant d'installation Firebase)</td><td>Savoir où les personnes abandonnent l'appli et corriger les plantages.</td><td>Google Firebase</td></tr>
 <tr><td>Signalement d'une réponse (bouton « Signaler cette réponse ») : le texte de la réponse signalée, nettoyé des e-mails et liens</td><td>Modération et amélioration des réponses (voir 3).</td><td>Serveur, sans lien avec votre compte ni votre appareil</td></tr>
@@ -28,12 +29,21 @@
 
 <h2>2. Services tiers qui reçoivent des données</h2>
 <ul>
-<li><strong>Google</strong> : connexion Google et Google Play (achats, vérification d'intégrité). Politique de Google : <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
-<li><strong>OpenAI</strong> (sous-traitant technique) : vos messages sont envoyés à son service pour générer la réponse du voyant.</li>
-<li><strong>Firebase (Google)</strong> : statistiques d'usage anonymes et rapports de plantage.</li>
+<li><strong>Google</strong> : connexion Google, Google Play (achats, vérification d'intégrité) et <strong>Google AdMob</strong> (publicités vidéo récompensées facultatives). Politique de confidentialité de Google : <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> ; règles publicitaires : <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
+<li><strong>OpenAI</strong> (sous-traitant technique) : vos messages sont envoyés à son service pour générer la réponse du voyant. Ils ne sont pas utilisés pour de la publicité.</li>
+<li><strong>Firebase (Google)</strong> : statistiques d'usage anonymes et rapports de plantage (activés uniquement après consentement).</li>
 <li><strong>Cloudflare</strong> : hébergement de notre serveur.</li>
 </ul>
-<p>Nous ne vendons aucune donnée.</p>
+<p>Nous ne vendons aucune donnée et ne faisons pas de publicité ciblée basée sur vos conversations.</p>
+
+<h2>2 bis. Publicité et consentement (AdMob &amp; UMP)</h2>
+<p>L'application propose de regarder volontairement une courte publicité vidéo récompensée via <strong>Google AdMob</strong> pour obtenir des crédits gratuits :</p>
+<ul>
+<li><strong>Identifiant publicitaire</strong> : l'application déclare la permission <code>com.google.android.gms.permission.AD_ID</code> nécessaire au fonctionnement d'AdMob et à la prévention de la fraude sur les récompenses.</li>
+<li><strong>Consentement UMP</strong> : dans l'Espace économique européen (EEE) et au Royaume-Uni, un formulaire de consentement Google (<em>User Messaging Platform</em>, UMP) vous est présenté au démarrage. Vous pouvez accepter ou refuser la collecte à tout moment. En cas de refus, Firebase Analytics/Crashlytics reste désactivé.</li>
+<li><strong>Publicités non personnalisées et public 13+</strong> : l'application demande systématiquement des publicités non personnalisées, applique le marquage sous l'âge de consentement (<code>TagForUnderAgeOfConsent</code>) et limite le contenu publicitaire au niveau « Teen » (13 ans et plus).</li>
+<li><strong>Politique de Google</strong> : pour en savoir plus sur l'utilisation des données par Google AdMob, consultez <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a> et <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+</ul>
 
 <h2>3. Modération et réponses signalées</h2>
 <p>Seules les réponses signalées par l'utilisateur (bouton « Signaler cette réponse ») sont conservées pour modération, sans lien avec votre compte ni votre appareil, après suppression automatique des adresses e-mail et liens éventuels. Vos conversations ne sont pas archivées sur nos serveurs.</p>
@@ -66,7 +76,7 @@
 
 <hr>
 <h1 id="en">Mon Oracle – Privacy policy (English)</h1>
-<p><strong>Last updated: 29 November 2026.</strong> Publisher: Kuriocie (independent developer). Contact: <a href="mailto:kuriocie23@gmail.com">kuriocie23@gmail.com</a>.</p>
+<p><strong>Last updated: 30 November 2026.</strong> Publisher: Kuriocie (independent developer). Contact: <a href="mailto:kuriocie23@gmail.com">kuriocie23@gmail.com</a>.</p>
 <p>Mon Oracle is an entertainment app for people aged <strong>13 and over</strong>. The psychics are fictional characters powered by artificial intelligence: their answers are not real predictions and do not replace professional advice (health, law, money). If you are in distress, the app shows emergency and helpline numbers for your country.</p>
 <h2>1. What we collect</h2>
 <table>
@@ -76,6 +86,7 @@
 <tr><td>Credit balance and history (free, purchased, messages), Google Play purchase tokens</td><td>To manage credits and verify purchases.</td><td>Server</td></tr>
 <tr><td>Your messages to the psychics and your card readings</td><td>To produce the psychic's reply.</td><td>Sent to our server and to our AI provider while the reply is generated. Your chat history and the "memory" stay on your phone.</td></tr>
 <tr><td>Device integrity check (Google Play Integrity) and IP address (connection rate limiting)</td><td>Security and fraud prevention.</td><td>Server, not kept beyond the check</td></tr>
+<tr><td>Advertising data (Android Advertising ID, technical device details, consent status) processed by Google AdMob</td><td>To display optional rewarded video ads for credits and verify reward completion.</td><td>Google AdMob</td></tr>
 <tr><td>Ratings you leave on a psychic</td><td>To show the average rating.</td><td>Server, not linked to your account</td></tr>
 <tr><td>Anonymous usage statistics and crash reports (Firebase Analytics and Crashlytics: steps such as "open", "sign-in", "first message", "purchase"; device model, Android version, Firebase installation ID)</td><td>To see where people leave the app and fix crashes.</td><td>Google Firebase</td></tr>
 <tr><td>A reply you report (button "Report this reply"): the reported reply text, stripped of emails and links</td><td>Moderation and improvement. Only replies reported by the user are kept for moderation.</td><td>Server, not linked to your account or device</td></tr>
@@ -84,11 +95,19 @@
 </table>
 <h2>2. Third parties</h2>
 <ul>
-<li><strong>Google</strong>: Google sign-in, Google Play (purchases, integrity); <strong>Firebase</strong> (anonymous usage statistics and crash reports).</li>
-<li><strong>OpenAI</strong> (technical processor): your messages are sent to its service to generate the reply.</li>
+<li><strong>Google</strong>: Google sign-in, Google Play (purchases, integrity), <strong>Google AdMob</strong> (optional rewarded video ads) and <strong>Firebase</strong> (anonymous usage statistics and crash reports). Google privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>; Google advertising overview: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
+<li><strong>OpenAI</strong> (technical processor): your messages are sent to its service to generate the reply. We do not use your conversations for advertising.</li>
 <li><strong>Cloudflare</strong>: server hosting.</li>
 </ul>
-<p>We do not sell any data.</p>
+<p>We do not sell any data and do not run targeted advertising based on your conversations.</p>
+<h2>2a. Advertising &amp; Consent (AdMob &amp; UMP)</h2>
+<p>You may optionally watch a short rewarded video ad via <strong>Google AdMob</strong> to earn free credits:</p>
+<ul>
+<li><strong>Advertising ID</strong>: the app uses the <code>com.google.android.gms.permission.AD_ID</code> permission required by AdMob and for reward anti-fraud verification.</li>
+<li><strong>UMP consent</strong>: in the European Economic Area (EEA) and the UK, a Google consent form (<em>User Messaging Platform</em>, UMP) is shown on startup. If consent is declined, Firebase Analytics/Crashlytics stays disabled.</li>
+<li><strong>Non-personalized ads &amp; 13+ audience</strong>: the app requests non-personalized ads, enables under-age-of-consent tagging (<code>TagForUnderAgeOfConsent</code>), and caps ad content ratings at Teen (13+).</li>
+<li><strong>Google policy</strong>: details on how Google AdMob handles data are available at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a> and <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+</ul>
 <h2>3. Retention</h2>
 <p>Account, credits and purchase tokens: while your account exists, erased when you delete it (transaction data needed for accounting or anti-fraud may be kept as required by law). Device fingerprint: kept to prevent claiming the free credits several times. Only replies reported by the user are kept for moderation (not linked to your account or device). Conversations are not archived on our servers. History and memory on your phone: until you uninstall the app.</p>
 <h2 id="delete-account">4. Account deletion and your rights</h2>
