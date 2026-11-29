@@ -1,11 +1,11 @@
 {
-  "periode": "2020-01-01 → 2026-11-28",
+  "periode": "2020-01-01 → 2026-11-29",
   "source": "API Google Analytics Data (GA4), projet Firebase kuriocie-jeux",
   "evenements": [
     "cross_promo_view",
     "cross_promo_click"
   ],
-  "genere_le": "2026-11-28 17:44 CET",
+  "genere_le": "2026-11-29 15:54 CET",
   "ventile": true,
   "lignes": [
     {
@@ -13,9 +13,216 @@
       "jeu_cible": "(non renseigné)",
       "langue": "(non renseigné)",
       "emplacement": "",
-      "vues": 10416,
-      "clics": 1108
+      "vues": 10708,
+      "clics": 1135
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "fr",
+      "emplacement": "",
+      "vues": 352,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "es-419",
+      "emplacement": "",
+      "vues": 74,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "pt-BR",
+      "emplacement": "",
+      "vues": 62,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "en",
+      "emplacement": "",
+      "vues": 40,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "fr",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 7
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "coeur",
+      "langue": "fr",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "oracle",
+      "langue": "fr",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "zora",
+      "langue": "fr",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "ja",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 7
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "coeur",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "oracle",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "zora",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 2,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "coeur",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 2,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "oracle",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 2,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "zora",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 2,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "pt-BR",
+      "emplacement": "reviens_demain",
+      "vues": 1,
+      "clics": 1
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "it",
+      "emplacement": "",
+      "vues": 1,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "fr",
+      "emplacement": "",
+      "vues": 0,
+      "clics": 15
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "zora",
+      "langue": "fr",
+      "emplacement": "",
+      "vues": 0,
+      "clics": 12
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "coeur",
+      "langue": "fr",
+      "emplacement": "",
+      "vues": 0,
+      "clics": 8
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "(non renseigné)",
+      "emplacement": "",
+      "vues": 0,
+      "clics": 8
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "en",
+      "emplacement": "",
+      "vues": 0,
+      "clics": 3
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "es-419",
+      "emplacement": "",
+      "vues": 0,
+      "clics": 1
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "oracle",
+      "langue": "fr",
+      "emplacement": "",
+      "vues": 0,
+      "clics": 1
     }
-  ],
-  "avertissement": "Les totaux sont bons, mais le détail par jeu, langue et emplacement n'est pas encore disponible : les dimensions viennent d'être déclarées. Compter 24 à 48 h (les événements déjà passés restent en général non ventilés)."
+  ]
 }
