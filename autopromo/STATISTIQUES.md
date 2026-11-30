@@ -4,6 +4,16 @@ Document du 28 novembre 2026 (Europe/Paris). Aucun mot de passe ni clé ici.
 
 La page https://kuriocie23.github.io/autopromo/ (onglet « Affichages et clics ») lit le fichier `stats.json` déposé à côté d’elle. Ce fichier n’existait pas encore : le tableau restait vide.
 
+
+## Mise à jour du 30 novembre 2026 (détail par jeu et par langue)
+
+La page (onglet « Affichages et clics ») affiche maintenant les affichages, les clics et le taux de clic :
+
+- totaux des **30 dernières minutes** (toujours sans détail : l’API Realtime n’accepte pas les dimensions d’événement) ;
+- détail par jeu affiché, jeu qui affiche, langue et emplacement pour **aujourd’hui**, **24 heures** (hier et aujourd’hui, jours civils) et **7 jours**.
+
+Ces rapports passent par le même Worker `autopromo-live` (même secret, aucune clé dans la page). Les rapports détaillés sont mis en cache 5 minutes, les totaux des 30 minutes 60 secondes.
+
 ## Solution choisie (gratuite, la plus simple)
 
 **API Google Analytics Data (GA4)**, avec un compte de service **en lecture seule**.
@@ -142,7 +152,7 @@ Tout ce qui suit a été fait, sans activer la facturation, sans mettre la clé 
 - Clé JSON : uniquement sur la box, fichier `/workspace/secrets/autopromo_stats_sa.json`. Ne jamais l’afficher, ni la copier dans le Drive, le dépôt ou un chat, ni la supprimer.
 - Variable GitHub `GA4_PROPERTY_ID` et secret `GA4_SERVICE_ACCOUNT_JSON` posés sur le dépôt `kuriocie23/kuriocie23.github.io`.
 - Workflow quotidien : https://github.com/kuriocie23/kuriocie23.github.io/actions/workflows/autopromo-stats.yml (chaque matin vers 7 h, heure de Paris en hiver, sans IA).
-- Temps réel : Worker Cloudflare `autopromo-live`, adresse https://autopromo-live.kuriocie23.workers.dev/ — code dans `autopromo/live-worker/`. Il appelle `runRealtimeReport` (30 dernières minutes, totaux `cross_promo_view` / `cross_promo_click`), met le résultat en cache 60 s, et n’autorise le CORS que depuis `https://kuriocie23.github.io`. L’API Realtime n’accepte pas les dimensions d’événement : pas de détail par jeu en direct (doc : https://developers.google.com/analytics/devguides/reporting/data/v1/realtime-api-schema). La page n’a aucune clé : elle interroge seulement cette adresse, toutes les 60 s.
+- Temps réel et périodes : Worker Cloudflare `autopromo-live`, adresse https://autopromo-live.kuriocie23.workers.dev/ — code dans `autopromo/live-worker/`. Il appelle `runRealtimeReport` (30 dernières minutes, totaux seulement) et `runReport` (aujourd’hui, hier+aujourd’hui, 7 jours, avec `customEvent:jeu_source` etc.). Cache 60 s pour le temps réel, 5 min pour les rapports. CORS uniquement depuis `https://kuriocie23.github.io`. L’API Realtime n’accepte toujours pas les dimensions d’événement (doc : https://developers.google.com/analytics/devguides/reporting/data/v1/realtime-api-schema). La page n’a aucune clé : elle interroge seulement cette adresse, toutes les 60 s.
 - Secret du Worker : `GA4_SERVICE_ACCOUNT_JSON` (la même clé, posée avec `wrangler secret put`, pas dans `wrangler.toml`).
 
 ### Relancer

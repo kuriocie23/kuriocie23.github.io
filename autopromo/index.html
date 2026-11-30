@@ -118,6 +118,21 @@
     .live-nums .val { font-size: 28px; font-weight: 650; color: var(--ink); line-height: 1.1; }
     .live-nums .lbl { font-size: 12px; color: var(--mute); }
     .live .etat { margin: 8px 0 0; }
+
+    .periodes { display: flex; gap: 4px; flex-wrap: wrap; margin: 12px 0 8px; }
+    .periodes button {
+      background: var(--paper);
+      color: var(--ink2);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 7px 12px;
+      cursor: pointer;
+      font: inherit;
+    }
+    .periodes button.active { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+    .agg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 14px 0 8px; }
+    @media (max-width: 800px) { .agg-grid { grid-template-columns: 1fr; } }
+    .agg-grid h3 { margin: 0 0 8px; font-size: 14px; }
   </style>
 </head>
 <body>
@@ -173,21 +188,64 @@
 
     <section id="tab-stats" hidden>
       <div class="card live" id="liveBox">
-        <h2>En direct (30 dernières minutes)</h2>
-        <p class="meta">Chiffres lus automatiquement, sans IA. Actualisés toutes les 60 secondes. Totaux seulement : le détail par jeu n’est pas disponible en temps réel.</p>
+        <h2>Affichages et clics</h2>
+        <p class="meta">Chiffres lus automatiquement, sans IA. Actualisés toutes les 60 secondes. Aucune clé dans cette page : elle interroge le Worker <code>autopromo-live</code>.</p>
+        <div class="periodes" id="periodBtns">
+          <button type="button" class="active" data-periode="30min">30 minutes</button>
+          <button type="button" data-periode="24h">24 heures</button>
+          <button type="button" data-periode="7j">7 jours</button>
+        </div>
         <div class="live-nums">
           <div><div class="val" id="liveVues">…</div><div class="lbl">Affichages</div></div>
           <div><div class="val" id="liveClics">…</div><div class="lbl">Clics</div></div>
+          <div><div class="val" id="liveTaux">…</div><div class="lbl">Taux de clic</div></div>
         </div>
-        <p class="meta etat" id="liveMeta">Chargement du temps réel…</p>
+        <p class="meta etat" id="liveMeta">Chargement des chiffres…</p>
+        <div class="agg-grid">
+          <div>
+            <h3>Par jeu affiché</h3>
+            <table>
+              <thead><tr><th>Jeu</th><th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th></tr></thead>
+              <tbody id="aggCible"><tr><td colspan="4" class="empty">Chargement…</td></tr></tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Par jeu qui affiche</h3>
+            <table>
+              <thead><tr><th>Jeu</th><th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th></tr></thead>
+              <tbody id="aggSource"><tr><td colspan="4" class="empty">Chargement…</td></tr></tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Par langue</h3>
+            <table>
+              <thead><tr><th>Langue</th><th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th></tr></thead>
+              <tbody id="aggLangue"><tr><td colspan="4" class="empty">Chargement…</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+        <h2 id="detailTitle" style="margin-top:16px">Détail (emplacement compris)</h2>
+        <div style="overflow:auto">
+          <table>
+            <thead>
+              <tr>
+                <th>Source</th><th>Jeu promu</th><th>Langue</th><th>Emplacement</th>
+                <th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux de clic</th>
+              </tr>
+            </thead>
+            <tbody id="periodBody">
+              <tr><td colspan="7" class="empty">Chargement…</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
       <div class="card help">
         <h2>D’où viennent les chiffres</h2>
         <p>Projet Firebase <code>kuriocie-jeux</code>. Événements <code>cross_promo_view</code> (affichage) et <code>cross_promo_click</code> (clic), avec les paramètres <code>jeu_source</code>, <code>jeu_cible</code>, <code>langue</code> et <code>emplacement</code>.</p>
-        <p>Taux de clic = clics ÷ affichages. La Boule, Zora et l’Oracle envoient déjà ces événements ; le Génie bientôt.</p>
+        <p>Taux de clic = clics ÷ affichages. La Boule, le Génie, Zora et l’Oracle des animaux envoient déjà ces événements. Mon Oracle (voyance) ne les envoie pas encore. « oracle » dans les tableaux = Oracle des animaux ; « monoracle » = Mon Oracle.</p>
         <h2>Comment ils sont lus (gratuit, sans facturation)</h2>
         <p>On utilise l’<strong>API Google Analytics Data (GA4)</strong>, en lecture seule. Rien n’est payant : Google donne un quota quotidien, sans activer la facturation. On n’active <strong>pas</strong> l’export BigQuery (plus lourd, et une fausse manœuvre peut ouvrir la facturation).</p>
-        <p>Les totaux du tableau sont déposés chaque matin (vers 7 h, heure de Paris, en hiver) dans <code>stats.json</code>, automatiquement, sans IA. Le cadre ci-dessus interroge un petit serveur (Worker <code>autopromo-live</code>) pour les 30 dernières minutes. Consignes : <a href="STATISTIQUES.md">STATISTIQUES.md</a>. Vous pouvez aussi importer un fichier à la main (modèle : <code>stats.exemple.json</code>).</p>
+        <p>Le cadre ci-dessus interroge le Worker <code>autopromo-live</code> : totaux des 30 dernières minutes, et détail par jeu et par langue pour aujourd’hui, 24 heures (hier et aujourd’hui) et 7 jours. Google ne ventile pas les 30 minutes : le détail de cet onglet est celui d’aujourd’hui, avec un petit retard possible. Un fichier <code>stats.json</code> (depuis le début) est aussi déposé chaque matin vers 7 h, heure de Paris. Consignes : <a href="STATISTIQUES.md">STATISTIQUES.md</a>. Vous pouvez aussi importer un fichier à la main (modèle : <code>stats.exemple.json</code>).</p>
         <div class="row">
           <label class="btn secondary" style="display:inline-block;padding:8px 14px;cursor:pointer;color:#fff">
             Importer stats.json
@@ -197,7 +255,7 @@
         </div>
       </div>
       <div class="card" style="margin-top:16px;overflow:auto">
-        <h2>Par appli source, jeu promu et langue</h2>
+        <h2>Depuis le début (fichier du matin)</h2>
         <table>
           <thead>
             <tr>
@@ -226,14 +284,14 @@
         <ul class="checklist">
           <li>Publier le dossier <code>autopromo/</code> sur github.io (config, page, icônes) — fait le 23/11/2026.</li>
           <li>Statistiques branchées le 28/11/2026 : API GA4 (propriété 563415076), dépôt quotidien de <code>stats.json</code>, temps réel via le Worker <code>autopromo-live</code> (voir <a href="STATISTIQUES.md">STATISTIQUES.md</a>).</li>
-          <li>Le détail par jeu et par langue du tableau quotidien apparaît 24 à 48 h après la déclaration des dimensions. Le temps réel reste en totaux.</li>
+          <li>Le détail par jeu et par langue est affiché pour aujourd’hui, 24 heures et 7 jours. Les 30 minutes restent en totaux (limite de l’API temps réel de Google).</li>
           <li>Approuver, une appli après l’autre, la mise à jour qui embarque le lecteur JSON (un seul envoi Play à la fois).</li>
         </ul>
         <p>La France et la Colombie restent exclues dans la Play Console. La langue française est bien présente dans la config.</p>
       </div>
     </section>
 
-    <footer>Kuriocie — auto-promotion — mise à jour 28 novembre 2026, Europe/Paris. Ne contient aucun mot de passe ni clé.</footer>
+    <footer>Kuriocie — auto-promotion — mise à jour 30 novembre 2026, Europe/Paris. Ne contient aucun mot de passe ni clé.</footer>
   </div>
 <script>
 let config = null;
@@ -551,28 +609,137 @@ $("fileStats").addEventListener("change", async (ev) => {
 });
 
 const LIVE_URL = "https://autopromo-live.kuriocie23.workers.dev/";
+const NOMS_JEUX = {
+  boule: "La Boule",
+  genie: "Le Génie",
+  zora: "Zora",
+  oracle: "Oracle des animaux",
+  coeur: "Le Cœur",
+  monoracle: "Mon Oracle",
+  "(non renseigné)": "(non renseigné)",
+  "(vide)": "(vide)",
+};
+let liveData = null;
+let periodeActive = "30min";
+
+function nomJeu(id) {
+  return NOMS_JEUX[id] || id;
+}
+
+function tauxTexte(vues, clics) {
+  const v = +vues || 0, c = +clics || 0;
+  return v ? ((100 * c) / v).toFixed(1) + " %" : "—";
+}
+
+function agreger(lignes, cle) {
+  const map = {};
+  for (const r of lignes) {
+    const k = r[cle] || "(vide)";
+    if (!map[k]) map[k] = { vues: 0, clics: 0 };
+    map[k].vues += +r.vues || 0;
+    map[k].clics += +r.clics || 0;
+  }
+  return Object.keys(map).map((nom) => ({ nom, vues: map[nom].vues, clics: map[nom].clics }))
+    .sort((a, b) => (b.vues + b.clics) - (a.vues + a.clics) || a.nom.localeCompare(b.nom, "fr"));
+}
+
+function remplirAgg(id, lignes, cle, avecNomJeu) {
+  const body = $(id);
+  const rows = agreger(lignes, cle);
+  if (!rows.length) {
+    body.innerHTML = "<tr><td colspan='4' class='empty'>Aucune ligne pour cette période.</td></tr>";
+    return;
+  }
+  body.innerHTML = rows.map((r) => {
+    const label = avecNomJeu ? nomJeu(r.nom) : r.nom;
+    return "<tr><td>" + escapeHtml(label) + "</td><td class='num'>" + r.vues +
+      "</td><td class='num'>" + r.clics + "</td><td class='num'>" + tauxTexte(r.vues, r.clics) + "</td></tr>";
+  }).join("");
+}
+
+function remplirDetail(lignes) {
+  const body = $("periodBody");
+  if (!lignes.length) {
+    body.innerHTML = "<tr><td colspan='7' class='empty'>Aucune ligne pour cette période.</td></tr>";
+    return;
+  }
+  body.innerHTML = lignes.map((r) => {
+    const v = +r.vues || 0, c = +r.clics || 0;
+    return "<tr><td>" + escapeHtml(nomJeu(r.jeu_source)) + "</td><td>" + escapeHtml(nomJeu(r.jeu_cible)) +
+      "</td><td>" + escapeHtml(r.langue) + "</td><td>" + escapeHtml(r.emplacement || "") +
+      "</td><td class='num'>" + v + "</td><td class='num'>" + c +
+      "</td><td class='num'>" + tauxTexte(v, c) + "</td></tr>";
+  }).join("");
+}
+
+function blocPeriode(data, id) {
+  const periodes = (data && data.periodes) || {};
+  return periodes[id] || null;
+}
+
+function rendrePeriode() {
+  const data = liveData;
+  const meta = $("liveMeta");
+  if (!data) return;
+  const direct = blocPeriode(data, periodeActive);
+  let vues, clics, lignes, note, label;
+  if (periodeActive === "30min") {
+    vues = (direct && direct.vues != null) ? direct.vues : data.vues;
+    clics = (direct && direct.clics != null) ? direct.clics : data.clics;
+    const aujourd = blocPeriode(data, "aujourdhui");
+    lignes = (aujourd && aujourd.lignes) || [];
+    label = "30 dernières minutes (totaux). Le détail ci-dessous est celui d’aujourd’hui : Google ne ventile pas les 30 minutes.";
+    note = (direct && direct.note) || data.note;
+    $("detailTitle").textContent = "Détail d’aujourd’hui (emplacement compris)";
+  } else {
+    vues = direct ? direct.vues : 0;
+    clics = direct ? direct.clics : 0;
+    lignes = (direct && direct.lignes) || [];
+    label = (direct && direct.periode) || (periodeActive === "24h" ? "24 heures" : "7 jours");
+    note = direct && direct.note;
+    $("detailTitle").textContent = "Détail (emplacement compris)";
+  }
+  $("liveVues").textContent = (vues != null) ? vues : "—";
+  $("liveClics").textContent = (clics != null) ? clics : "—";
+  $("liveTaux").textContent = tauxTexte(vues, clics);
+  const bits = [];
+  if (data.erreur && periodeActive === "30min" && !vues && !clics) {
+    meta.textContent = data.message || "Chiffres indisponibles pour le moment.";
+  } else {
+    if (data.message && periodeActive === "30min") bits.push(data.message);
+    bits.push(label);
+    if (note && periodeActive !== "30min") bits.push(note);
+    if (data.mis_a_jour) bits.push("Mis à jour : " + data.mis_a_jour + ".");
+    meta.textContent = bits.join(" ");
+  }
+  remplirAgg("aggCible", lignes, "jeu_cible", true);
+  remplirAgg("aggSource", lignes, "jeu_source", true);
+  remplirAgg("aggLangue", lignes, "langue", false);
+  remplirDetail(lignes);
+}
+
+document.getElementById("periodBtns").addEventListener("click", (ev) => {
+  const b = ev.target.closest("button[data-periode]");
+  if (!b) return;
+  periodeActive = b.dataset.periode;
+  document.querySelectorAll("#periodBtns button").forEach((x) => {
+    x.classList.toggle("active", x === b);
+  });
+  rendrePeriode();
+});
 
 async function chargerTempsReel() {
   const meta = $("liveMeta");
   try {
     const r = await fetch(LIVE_URL, { cache: "no-store" });
     if (!r.ok) throw new Error("HTTP " + r.status);
-    const data = await r.json();
-    $("liveVues").textContent = (data.vues != null) ? data.vues : "—";
-    $("liveClics").textContent = (data.clics != null) ? data.clics : "—";
-    if (data.erreur && data.vues == 0 && data.clics == 0) {
-      meta.textContent = data.message || "Temps réel indisponible pour le moment.";
-      return;
-    }
-    const bits = [];
-    if (data.message) bits.push(data.message);
-    else bits.push("C’est le total des 30 dernières minutes, tous jeux confondus.");
-    if (data.mis_a_jour) bits.push("Mis à jour : " + data.mis_a_jour + ".");
-    meta.textContent = bits.join(" ");
+    liveData = await r.json();
+    rendrePeriode();
   } catch (e) {
     $("liveVues").textContent = "—";
     $("liveClics").textContent = "—";
-    meta.textContent = "Impossible de lire le temps réel (" + e.message + "). Réessayez dans une minute.";
+    $("liveTaux").textContent = "—";
+    meta.textContent = "Impossible de lire les chiffres (" + e.message + "). Réessayez dans une minute.";
   }
 }
 
