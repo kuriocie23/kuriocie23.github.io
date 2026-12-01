@@ -174,7 +174,7 @@
       <div class="grid">
         <div class="card">
           <h2 id="listTitle">Jeux promus (ordre = priorité)</h2>
-          <p class="meta">Le premier est la vedette (pub maison et carte du jour). Le poids sert à une rotation si l’appli en fait une. L’appli source n’apparaît jamais.</p>
+          <p class="meta">Le premier de la liste est montré en priorité. Le poids sert à une rotation si l’appli en fait une. L’appli source n’apparaît jamais.</p>
           <ol class="jeux" id="liste"></ol>
           <div id="ajouterWrap" class="row" style="margin-top:12px"></div>
         </div>
@@ -238,6 +238,7 @@
             </tbody>
           </table>
         </div>
+        <p class="meta" id="periodNote" hidden></p>
       </div>
       <div class="card help">
         <h2>D’où viennent les chiffres</h2>
@@ -267,6 +268,7 @@
             <tr><td colspan="7" class="empty">En attente de stats.json (voir STATISTIQUES.md) ou d’un import manuel.</td></tr>
           </tbody>
         </table>
+        <p class="meta" id="statsNote" hidden></p>
       </div>
     </section>
 
@@ -419,7 +421,7 @@ function rendreListe() {
       const li = document.createElement("li");
       li.innerHTML =
         "<img alt='' src='" + iconSrc(g) + "' onerror=\"this.style.visibility='hidden'\">" +
-        "<div><div class='nom'>" + (i === 0 ? "Vedette — " : "") + escapeHtml(g.nom) + "</div>" +
+        "<div><div class='nom'>" + escapeHtml(g.nom) + "</div>" +
         "<div class='meta'>" + escapeHtml(g.package) + "</div></div>" +
         "<label>Poids <input type='number' min='1' max='99' value='" + (g.poids || 1) + "' data-i='" + i + "'></label>" +
         "<div class='arrow'>" +
@@ -586,16 +588,13 @@ function rendreStats(data) {
   const lignes = (data && data.lignes) || [];
   if (!lignes.length) {
     body.innerHTML = "<tr><td colspan='7' class='empty'>Aucune ligne dans ce fichier.</td></tr>";
+    masquerNote("statsNote");
     return;
   }
-  body.innerHTML = lignes.map((r) => {
-    const v = +r.vues || 0, c = +r.clics || 0;
-    const taux = v ? ((100 * c) / v).toFixed(1) + " %" : "—";
-    return "<tr><td>" + escapeHtml(r.jeu_source) + "</td><td>" + escapeHtml(r.jeu_cible) +
-      "</td><td>" + escapeHtml(r.langue) + "</td><td>" + escapeHtml(r.emplacement || "") +
-      "</td><td class='num'>" + v + "</td><td class='num'>" + c +
-      "</td><td class='num'>" + taux + "</td></tr>";
-  }).join("");
+  const res = lignesTableauDetail(lignes);
+  body.innerHTML = res.html;
+  if (res.aNoteBoule) afficherNoteBoule("statsNote", true);
+  else masquerNote("statsNote");
   let meta = (data.periode ? "Période : " + data.periode + " — " : "") +
     lignes.length + " ligne(s).";
   if (data.genere_le) meta += " — généré le " + data.genere_le;
@@ -626,6 +625,41 @@ function nomJeu(id) {
   return NOMS_JEUX[id] || id;
 }
 
+function estNonRenseigne(v) {
+  return !v || v === "(non renseigné)" || v === "(vide)";
+}
+
+const NOTE_BOULE_CLICS = "Les affichages de ces clics sont comptés dans la ligne Boule, jeu non précisé (la version actuelle de la Boule n’envoie pas le nom du jeu affiché).";
+
+function libelleSource(r) {
+  if (estNonRenseigne(r.jeu_source) && estNonRenseigne(r.jeu_cible)) {
+    return "Source et jeu non précisés (anciennes versions)";
+  }
+  return nomJeu(r.jeu_source);
+}
+
+function libelleCible(r) {
+  if (r.jeu_source === "boule" && estNonRenseigne(r.jeu_cible)) {
+    return "Boule — affichages, jeu promu non précisé par l’appli";
+  }
+  if (estNonRenseigne(r.jeu_source) && estNonRenseigne(r.jeu_cible)) {
+    return "—";
+  }
+  return nomJeu(r.jeu_cible);
+}
+
+function ligneClicsBouleSansVues(r) {
+  return r.jeu_source === "boule" && !estNonRenseigne(r.jeu_cible) && (+r.vues || 0) === 0 && (+r.clics || 0) > 0;
+}
+
+function nomJeuAgrege(id, cle) {
+  if (estNonRenseigne(id)) {
+    if (cle === "jeu_cible") return "Jeu promu non précisé par l’appli";
+    if (cle === "jeu_source") return "Source non précisée (anciennes versions)";
+  }
+  return nomJeu(id);
+}
+
 function tauxTexte(vues, clics) {
   const v = +vues || 0, c = +clics || 0;
   return v ? ((100 * c) / v).toFixed(1) + " %" : "—";
@@ -651,25 +685,85 @@ function remplirAgg(id, lignes, cle, avecNomJeu) {
     return;
   }
   body.innerHTML = rows.map((r) => {
-    const label = avecNomJeu ? nomJeu(r.nom) : r.nom;
+    const label = avecNomJeu ? nomJeuAgrege(r.nom, cle) : r.nom;
     return "<tr><td>" + escapeHtml(label) + "</td><td class='num'>" + r.vues +
       "</td><td class='num'>" + r.clics + "</td><td class='num'>" + tauxTexte(r.vues, r.clics) + "</td></tr>";
   }).join("");
+}
+
+function masquerNote(id) {
+  const el = $(id);
+  if (!el) return;
+  el.hidden = true;
+  el.textContent = "";
+}
+
+function afficherNoteBoule(id, avecEtoile) {
+  const el = $(id);
+  if (!el) return;
+  el.hidden = false;
+  el.textContent = (avecEtoile ? "* " : "") + NOTE_BOULE_CLICS;
+}
+
+function lignesTableauDetail(lignes) {
+  const groupes = {};
+  const ordre = [];
+  for (const r of lignes) {
+    const k = r.jeu_source || "(vide)";
+    if (!groupes[k]) {
+      groupes[k] = [];
+      ordre.push(k);
+    }
+    groupes[k].push(r);
+  }
+  ordre.sort((a, b) => {
+    const ta = groupes[a].reduce((s, r) => s + (+r.vues || 0) + (+r.clics || 0), 0);
+    const tb = groupes[b].reduce((s, r) => s + (+r.vues || 0) + (+r.clics || 0), 0);
+    return tb - ta || a.localeCompare(b, "fr");
+  });
+  let html = "";
+  let aNoteBoule = false;
+  for (const src of ordre) {
+    const rows = groupes[src].slice().sort((a, b) => {
+      const na = estNonRenseigne(a.jeu_cible) ? 0 : 1;
+      const nb = estNonRenseigne(b.jeu_cible) ? 0 : 1;
+      if (na !== nb) return na - nb;
+      return ((+b.vues || 0) + (+b.clics || 0)) - ((+a.vues || 0) + (+a.clics || 0));
+    });
+    let sv = 0, sc = 0;
+    for (const r of rows) {
+      const v = +r.vues || 0, c = +r.clics || 0;
+      sv += v;
+      sc += c;
+      const etoile = ligneClicsBouleSansVues(r);
+      if (etoile) aNoteBoule = true;
+      html += "<tr><td>" + escapeHtml(libelleSource(r)) + "</td><td>" + escapeHtml(libelleCible(r)) +
+        (etoile ? " <span class='meta'>*</span>" : "") +
+        "</td><td>" + escapeHtml(r.langue) + "</td><td>" + escapeHtml(r.emplacement || "") +
+        "</td><td class='num'>" + v + "</td><td class='num'>" + c +
+        "</td><td class='num'>" + tauxTexte(v, c) + "</td></tr>";
+    }
+    const nomSousTotal = estNonRenseigne(src)
+      ? "Sous-total source et jeu non précisés (anciennes versions)"
+      : "Sous-total " + nomJeu(src);
+    html += "<tr style='font-weight:600'><td colspan='4'>" + escapeHtml(nomSousTotal) +
+      "</td><td class='num'>" + sv + "</td><td class='num'>" + sc +
+      "</td><td class='num'>" + tauxTexte(sv, sc) + "</td></tr>";
+  }
+  return { html, aNoteBoule };
 }
 
 function remplirDetail(lignes) {
   const body = $("periodBody");
   if (!lignes.length) {
     body.innerHTML = "<tr><td colspan='7' class='empty'>Aucune ligne pour cette période.</td></tr>";
+    masquerNote("periodNote");
     return;
   }
-  body.innerHTML = lignes.map((r) => {
-    const v = +r.vues || 0, c = +r.clics || 0;
-    return "<tr><td>" + escapeHtml(nomJeu(r.jeu_source)) + "</td><td>" + escapeHtml(nomJeu(r.jeu_cible)) +
-      "</td><td>" + escapeHtml(r.langue) + "</td><td>" + escapeHtml(r.emplacement || "") +
-      "</td><td class='num'>" + v + "</td><td class='num'>" + c +
-      "</td><td class='num'>" + tauxTexte(v, c) + "</td></tr>";
-  }).join("");
+  const res = lignesTableauDetail(lignes);
+  body.innerHTML = res.html;
+  if (res.aNoteBoule) afficherNoteBoule("periodNote", true);
+  else masquerNote("periodNote");
 }
 
 function blocPeriode(data, id) {
