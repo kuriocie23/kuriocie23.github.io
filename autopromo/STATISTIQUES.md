@@ -2,12 +2,12 @@
 
 Document du 28 novembre 2026 (Europe/Paris). Aucun mot de passe ni clé ici.
 
-La page https://kuriocie23.github.io/autopromo/ (onglet « Affichages et clics ») lit le fichier `stats.json` déposé à côté d’elle. Ce fichier n’existait pas encore : le tableau restait vide.
+La page https://kuriocie23.github.io/autopromo/ (onglet « Statistiques ») lit le fichier `stats.json` déposé à côté d’elle. Ce fichier n’existait pas encore : le tableau restait vide.
 
 
 ## Mise à jour du 30 novembre 2026 (détail par jeu et par langue)
 
-La page (onglet « Affichages et clics ») affiche maintenant les affichages, les clics et le taux de clic :
+La page (onglet « Statistiques ») affiche maintenant les affichages, les clics et le taux de clic :
 
 - totaux des **30 dernières minutes** (toujours sans détail : l’API Realtime n’accepte pas les dimensions d’événement) ;
 - détail par jeu affiché, jeu qui affiche, langue et emplacement pour **aujourd’hui**, **24 heures** (hier et aujourd’hui, jours civils) et **7 jours**.
@@ -112,7 +112,7 @@ Dépôt : `kuriocie23/kuriocie23.github.io`.
    - Valeur : **tout** le contenu du fichier JSON téléchargé (de `{` à `}`). Rien d’autre dans ce champ.
 3. Lancer une première fois à la main : https://github.com/kuriocie23/kuriocie23.github.io/actions/workflows/autopromo-stats.yml
    - **Run workflow** → branche `main` → **Run workflow**.
-4. Si c’est vert, la page https://kuriocie23.github.io/autopromo/ (onglet Affichages et clics) affichera les totaux, puis le détail 24 à 48 h après l’étape 5. Ensuite le robot tourne tout seul chaque matin.
+4. Si c’est vert, la page https://kuriocie23.github.io/autopromo/ (onglet Statistiques) affichera les totaux, puis le détail 24 à 48 h après l’étape 5. Ensuite le robot tourne tout seul chaque matin.
 
 ## Relancer le script à la main (robot remplaçant)
 
