@@ -6,303 +6,559 @@
   <title>Auto-promotion — Kuriocie</title>
   <style>
     :root {
-      --ink: #1c140e;
-      --ink2: #3a2a1c;
-      --cream: #f6efe3;
-      --paper: #fffaf3;
-      --gold: #b8893a;
-      --gold2: #e8c27a;
-      --line: #e4d5c0;
-      --mute: #7a6854;
-      --ok: #2f6b3c;
-      --warn: #8a3b16;
-      --red: #9b2c2c;
+      --bg: #f3efe8;
+      --surface: #fffcf8;
+      --ink: #1c1917;
+      --ink-soft: #44403c;
+      --muted: #78716c;
+      --line: #e6dfd4;
+      --line-strong: #d4cbbd;
+      --accent: #3a2a22;
+      --ok: #1c7a43;
+      --warn: #8a5a12;
+      --warn-bg: #fbf6ec;
+      --danger: #9f2d2d;
+      --shadow: 0 1px 2px rgba(28, 25, 23, .04), 0 10px 28px rgba(28, 25, 23, .05);
+      --radius: 16px;
+      --sans: "Source Sans 3", Inter, "Segoe UI", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", monospace;
     }
     * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font: 15px/1.45 "Source Sans 3", "Segoe UI", sans-serif;
-      background: var(--cream);
+      font: 15px/1.45 var(--sans);
+      background:
+        radial-gradient(1200px 420px at 10% -10%, #efe4d2 0%, transparent 55%),
+        var(--bg);
       color: var(--ink);
     }
+    button, input, select { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid #8a6240; outline-offset: 2px; }
     header {
-      background: var(--ink);
-      color: var(--cream);
-      padding: 16px 24px 0;
-    }
-    header h1 { margin: 0 0 4px; font-size: 22px; font-weight: 650; }
-    header p { margin: 0 0 12px; color: var(--gold2); font-size: 13px; }
-    nav { display: flex; gap: 4px; }
-    nav button {
-      background: transparent;
-      color: var(--gold2);
-      border: 0;
-      border-bottom: 2px solid transparent;
-      padding: 10px 16px;
-      cursor: pointer;
-      font: inherit;
-    }
-    nav button.active { color: #fff; border-bottom-color: var(--gold2); }
-    .wrap { max-width: 1100px; margin: 0 auto; padding: 20px 24px 60px; }
-    .banner {
-      background: #f3e0c8;
-      border: 1px solid var(--gold);
-      color: var(--warn);
-      padding: 10px 14px;
-      border-radius: 8px;
-      margin-bottom: 18px;
-    }
-    .row { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
-    label { font-size: 13px; color: var(--mute); margin-right: 6px; }
-    select, input[type="number"], button.btn, input[type="file"] {
-      font: inherit;
-    }
-    select, input[type="number"] {
-      border: 1px solid var(--line);
-      background: var(--paper);
-      padding: 6px 8px;
-      border-radius: 6px;
-    }
-    button.btn {
-      background: var(--ink);
-      color: var(--cream);
-      border: 0;
-      padding: 8px 14px;
-      border-radius: 6px;
-      cursor: pointer;
-    }
-    button.btn.secondary { background: #6b5340; }
-    button.btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
-    button.btn:disabled { opacity: .45; cursor: default; }
-    .grid { display: grid; grid-template-columns: 1fr 280px; gap: 20px; }
-    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
-    .card {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 16px;
-    }
-    .card h2 { margin: 0 0 12px; font-size: 16px; }
-    ol.jeux { list-style: none; margin: 0; padding: 0; }
-    ol.jeux li {
-      display: grid;
-      grid-template-columns: 44px 1fr 88px auto;
-      gap: 10px;
-      align-items: center;
-      padding: 8px 0;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 252, 248, .92);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
     }
-    ol.jeux li img { width: 44px; height: 44px; border-radius: 10px; background: #eee; object-fit: cover; }
-    .nom { font-weight: 600; }
-    .meta { font-size: 12px; color: var(--mute); }
-    .arrow { display: flex; flex-direction: column; gap: 2px; }
-    .arrow button { width: 28px; height: 22px; cursor: pointer; }
-    .empty { color: var(--mute); font-style: italic; padding: 12px 0; }
-    table { width: 100%; border-collapse: collapse; font-size: 14px; }
-    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
-    th { font-size: 12px; color: var(--mute); font-weight: 600; }
-    td.num, th.num { text-align: right; }
-    .ok { color: var(--ok); }
-    .help { color: var(--ink2); }
-    .help h2 { margin-top: 1.4em; }
-    .help ul { padding-left: 18px; }
-    code { background: #efe4d4; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
-    .checklist { list-style: none; padding: 0; }
-    .checklist li { margin: 8px 0; padding-left: 22px; position: relative; }
-    .checklist li::before { content: "☐"; position: absolute; left: 0; }
-    footer { font-size: 12px; color: var(--mute); margin-top: 24px; }
-    .live { margin-bottom: 16px; border-color: var(--gold); }
-    .live h2 { margin-bottom: 8px; }
-    .live-nums { display: flex; gap: 24px; flex-wrap: wrap; margin: 8px 0 4px; }
-    .live-nums div { min-width: 120px; }
-    .live-nums .val { font-size: 28px; font-weight: 650; color: var(--ink); line-height: 1.1; }
-    .live-nums .lbl { font-size: 12px; color: var(--mute); }
-    .live .etat { margin: 8px 0 0; }
-
-    .periodes { display: flex; gap: 4px; flex-wrap: wrap; margin: 12px 0 8px; }
-    .periodes button {
-      background: var(--paper);
-      color: var(--ink2);
-      border: 1px solid var(--line);
-      border-radius: 6px;
-      padding: 7px 12px;
-      cursor: pointer;
-      font: inherit;
+    .head {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 16px 22px 0;
     }
-    .periodes button.active { background: var(--ink); color: var(--cream); border-color: var(--ink); }
-    .agg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 14px 0 8px; }
-    @media (max-width: 800px) { .agg-grid { grid-template-columns: 1fr; } }
-    .agg-grid h3 { margin: 0 0 8px; font-size: 14px; }
+    .brand { display: flex; gap: 12px; align-items: center; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      display: grid; place-items: center;
+      background: var(--accent); color: #f6efe4;
+      font-weight: 700; letter-spacing: .02em;
+    }
+    .eyebrow { margin: 0; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    h1 { margin: 0; font-size: 26px; letter-spacing: -.02em; font-weight: 650; line-height: 1.1; }
+    .lede { margin: 8px 0 14px; max-width: 68ch; color: var(--ink-soft); }
+    nav { display: flex; gap: 6px; padding-bottom: 12px; flex-wrap: wrap; }
+    nav button {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 650;
+    }
+    nav button:hover { background: #f3eee6; color: var(--ink); }
+    nav button.active { background: var(--accent); color: #fff; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 22px 64px; }
+    .stack { display: flex; flex-direction: column; gap: 16px; }
+    .wrap, .stack, .card, .layout > *, .agg-grid > *, .table-scroll { min-width: 0; }
+    .banner {
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      background: var(--warn-bg);
+      border: 1px solid #ead7b0;
+      color: #6b4a16;
+    }
+    .banner.ok { background: #eef6f0; border-color: #cfe3d4; color: #1e5c34; }
+    .banner.warn { background: var(--warn-bg); border-color: #ead7b0; color: #6b4a16; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      background: var(--accent); color: #fff; border: 1px solid transparent;
+      border-radius: 10px; padding: 8px 14px; font-weight: 650; cursor: pointer;
+    }
+    .btn:hover { filter: brightness(1.08); }
+    .btn.secondary, label.btn.secondary { background: #fff; color: var(--ink); border-color: var(--line-strong); }
+    .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+    .btn:disabled { opacity: .45; cursor: default; filter: none; }
+    #configMeta { font-size: 13px; color: var(--muted); }
+    #configMeta.dirty { color: var(--warn); font-weight: 700; }
+    .filters { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(240px, .7fr); gap: 18px; align-items: start; }
+    .field-label {
+      display: block; margin-bottom: 8px;
+      font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted);
+    }
+    select, input[type="number"] {
+      background: #fff; border: 1px solid var(--line-strong); border-radius: 10px; padding: 8px 10px;
+    }
+    select { max-width: 100%; }
+    #langue { width: 100%; }
+    .hint { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+    .picker { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      display: flex; align-items: center; gap: 8px;
+      padding: 5px 12px 5px 5px;
+      border: 1px solid var(--line-strong); background: #fff;
+      border-radius: 999px; cursor: pointer; text-align: left;
+    }
+    .chip:hover { border-color: #b7a894; }
+    .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .chip-nom { display: block; font-weight: 700; font-size: 14px; line-height: 1.15; }
+    .chip-id { display: block; font-family: var(--mono); font-size: 11px; color: var(--muted); line-height: 1.2; }
+    .chip.active .chip-id { color: rgba(255, 255, 255, .72); }
+    .layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; align-items: start; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 16px 14px;
+      box-shadow: var(--shadow);
+    }
+    .card h2 { margin: 0 0 4px; font-size: 18px; letter-spacing: -.015em; font-weight: 700; }
+    .card h3 { margin: 0 0 8px; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    .preview { position: sticky; top: 92px; }
+    ol.jeux { list-style: none; margin: 8px 0 0; padding: 0; }
+    ol.jeux li {
+      display: grid;
+      grid-template-columns: 28px 46px minmax(0, 1fr) auto auto;
+      gap: 8px 12px;
+      align-items: center;
+      padding: 10px 2px;
+      border-bottom: 1px solid var(--line);
+    }
+    ol.jeux li:last-child { border-bottom: 0; }
+    ol.jeux li.empty { display: block; color: var(--muted); border: 0; padding: 8px 0; }
+    .rank {
+      width: 26px; height: 26px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--accent); color: #fff;
+      font-size: 12px; font-weight: 700;
+    }
+    .nom { font-weight: 700; line-height: 1.25; }
+    .meta, .sous { font-size: 12px; color: var(--muted); line-height: 1.35; }
+    .poids { display: flex; flex-direction: column; gap: 2px; font-size: 11px; color: var(--muted); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    .poids input { width: 68px; text-align: right; font-variant-numeric: tabular-nums; }
+    .arrow { display: flex; flex-direction: column; gap: 3px; }
+    .arrow button {
+      width: 28px; height: 22px;
+      border: 1px solid var(--line-strong); background: #fff; border-radius: 6px;
+      cursor: pointer; line-height: 1; padding: 0;
+    }
+    .arrow button:hover:not(:disabled) { background: #f6f1ea; }
+    .arrow button[data-del] { color: var(--danger); }
+    #ajouterWrap { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line); }
+    #ajouterWrap:empty { display: none; }
+    #ajouterWrap select { flex: 1; min-width: 180px; }
+    .prev { display: flex; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .prev:last-child { border-bottom: 0; }
+    .avatar {
+      width: 36px; height: 36px; border-radius: 10px; overflow: hidden;
+      display: grid; place-items: center; flex: none; position: relative;
+      background: #efe6d8;
+      box-shadow: inset 0 0 0 1px rgba(28, 25, 23, .08);
+    }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .avatar .letter { display: none; font-weight: 750; color: #6b5344; }
+    .avatar.fallback .letter { display: block; }
+    .avatar.unknown {
+      background: repeating-linear-gradient(-45deg, #f8f1e4, #f8f1e4 4px, #f1e2c6 4px, #f1e2c6 8px);
+    }
+    .avatar.unknown .letter { display: block; color: var(--warn); }
+    .kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .kpi { background: #faf6f0; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+    .kpi .val { font-size: 32px; font-weight: 700; letter-spacing: -.03em; font-variant-numeric: tabular-nums; line-height: 1.1; }
+    .kpi .lbl { margin-top: 2px; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    .periodes { display: inline-flex; gap: 2px; padding: 4px; background: #f3eee6; border-radius: 12px; flex-wrap: wrap; }
+    .periodes button { border: 0; background: transparent; border-radius: 9px; padding: 7px 12px; cursor: pointer; font-weight: 700; color: var(--ink-soft); }
+    .periodes button.active { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(28, 25, 23, .08); }
+    .etat { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+    .etat.is-error { color: var(--danger); }
+    .agg-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .agg-grid .qui { min-width: 0; }
+    .agg-grid th, .agg-grid td { padding-left: 6px; padding-right: 6px; }
+    .agg-grid .avatar { width: 28px !important; height: 28px !important; }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 8px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+    th { font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--mono); font-size: 12.5px; white-space: nowrap; }
+    tbody tr:hover td { background: #faf7f2; }
+    tr.gap td { background: #fbf8f1; }
+    tr.gap td:first-child { box-shadow: inset 3px 0 0 #e0b15a; }
+    tr.subtotal td { background: #f4efe7; font-weight: 700; }
+    tr.gap:hover td, tr.subtotal:hover td { background: #f3ecdf; }
+    .empty { color: var(--muted); text-align: center; }
+    .qui { display: flex; align-items: center; gap: 8px; min-width: 168px; }
+    .qui-text { display: flex; flex-direction: column; min-width: 0; }
+    .qui .nom { font-size: 14px; }
+    .idchip {
+      display: inline-block; margin-top: 1px;
+      font-family: var(--mono); font-size: 11px; line-height: 1.3;
+      color: #5c5146; overflow-wrap: anywhere;
+    }
+    .inconnu .nom { color: #6b4a16; }
+    .muted { color: var(--muted); }
+    .star { color: var(--warn); font-weight: 700; cursor: help; }
+    .legend {
+      display: flex; gap: 10px; align-items: flex-start;
+      margin: 12px 0 0; font-size: 13px; color: var(--ink-soft);
+    }
+    .legend .mark {
+      flex: none; width: 16px; height: 16px; margin-top: 2px; border-radius: 4px;
+      background: repeating-linear-gradient(-45deg, #f8f1e4, #f8f1e4 3px, #f1e2c6 3px, #f1e2c6 6px);
+      box-shadow: inset 3px 0 0 #e0b15a;
+    }
+    .callout {
+      margin: 10px 0 0;
+      background: var(--warn-bg);
+      border: 1px solid #ead7b0;
+      color: #6b4a16;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+    }
+    .card-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+    details.fold {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 0 16px;
+      box-shadow: var(--shadow);
+    }
+    details.fold summary {
+      cursor: pointer; padding: 14px 0; font-weight: 700; font-size: 16px;
+      list-style: none;
+    }
+    details.fold summary::-webkit-details-marker { display: none; }
+    details.fold summary::before { content: "▸ "; color: var(--muted); }
+    details.fold[open] summary::before { content: "▾ "; }
+    details.fold[open] summary { border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+    details.fold .body { padding-bottom: 14px; color: var(--ink-soft); }
+    details.fold .body h3 { margin: 16px 0 6px; font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--ink); }
+    details.fold a { color: #7a3e12; }
+    .todo { list-style: none; padding: 0; margin: 8px 0 0; }
+    .todo li {
+      position: relative; margin: 8px 0; padding: 10px 12px 10px 36px;
+      border: 1px solid var(--line); border-radius: 10px; background: #fff;
+    }
+    .todo li::before { position: absolute; left: 12px; top: 10px; font-weight: 750; }
+    .todo li.done { color: var(--ink-soft); }
+    .todo li.done::before { content: "✓"; color: var(--ok); }
+    .todo li.open { border-color: #ead7b0; background: #fffaf2; }
+    .todo li.open::before { content: "→"; color: var(--warn); }
+    .todo li.info::before { content: "i"; color: var(--muted); font-family: Georgia, serif; font-style: italic; }
+    .index-jeux { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px 16px; }
+    .index-jeux li { display: flex; gap: 10px; align-items: center; padding: 6px 0; }
+    code { font-family: var(--mono); font-size: .86em; background: #f3eee6; padding: 1px 5px; border-radius: 4px; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    footer { margin-top: 8px; color: var(--muted); font-size: 12px; }
+    @media (max-width: 900px) {
+      .filters, .layout, .agg-grid { grid-template-columns: 1fr; }
+      .preview { position: static; }
+      h1 { font-size: 22px; }
+    }
+    @media (max-width: 640px) {
+      .head, .wrap { padding-left: 14px; padding-right: 14px; }
+      .kpis { grid-template-columns: 1fr; }
+      .kpi { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+      .kpi .val { font-size: 26px; }
+      ol.jeux li { grid-template-columns: 24px 42px minmax(0, 1fr); }
+      ol.jeux li .poids, ol.jeux li .arrow { grid-column: 3; }
+      ol.jeux li .arrow { flex-direction: row; }
+      .qui { min-width: 140px; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <h1>Auto-promotion</h1>
-    <p>Liste en ligne — les changements faits ici doivent être publiés de nouveau pour prendre effet</p>
-    <nav>
-      <button type="button" class="active" data-tab="config">Configuration</button>
-      <button type="button" data-tab="stats">Affichages et clics</button>
-      <button type="button" data-tab="pub">Publication</button>
-    </nav>
+    <div class="head">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">K</div>
+        <div>
+          <p class="eyebrow">Kuriocie · jeux</p>
+          <h1>Auto-promotion</h1>
+        </div>
+      </div>
+      <p class="lede">Quels jeux sont proposés, dans quel ordre, et combien de fois ils sont vus ou touchés. Un changement de liste n’est en ligne qu’après republication de <code>config.json</code>.</p>
+      <nav>
+        <button type="button" class="active" data-tab="config">Priorités</button>
+        <button type="button" data-tab="stats">Statistiques</button>
+        <button type="button" data-tab="pub">Aide</button>
+      </nav>
+    </div>
   </header>
   <div class="wrap">
-    <div class="banner" id="banner">
-      Chargez le fichier <code>config.json</code> (bouton ci-dessous). Tant qu’il n’est pas en ligne, les applis déjà installées ne le lisent pas encore.
+    <div class="stack">
+      <section id="tab-config">
+        <div class="stack">
+          <div class="banner warn" id="banner">
+            Chargez le fichier <code>config.json</code>. Tant qu’il n’est pas en ligne, les applis déjà installées ne le lisent pas encore.
+          </div>
+          <details class="fold" id="statutBox" hidden>
+            <summary>Détail du statut</summary>
+            <div class="body"><p id="statutDetail"></p></div>
+          </details>
+          <div class="toolbar">
+            <button class="btn" type="button" id="btnSave">Télécharger le JSON modifié</button>
+            <button class="btn secondary" type="button" id="btnLoadRemote">Recharger config.json</button>
+            <label class="btn secondary">
+              Ouvrir un JSON
+              <input type="file" id="fileConfig" accept="application/json,.json" hidden>
+            </label>
+            <span id="configMeta"></span>
+          </div>
+          <div class="card">
+            <div class="filters">
+              <div>
+                <span class="field-label" id="sourceLabel">Jeu qui affiche la pub</span>
+                <div class="picker" id="sourcePicker" role="group" aria-labelledby="sourceLabel"></div>
+                <select id="source" class="sr-only" tabindex="-1" aria-hidden="true"></select>
+              </div>
+              <div>
+                <label class="field-label" for="langue">Langue du téléphone</label>
+                <select id="langue"></select>
+                <p class="hint">Seules les langues où ce jeu est traduit. Zora, l’Oracle des animaux et le Cœur : français seulement.</p>
+              </div>
+            </div>
+          </div>
+          <div class="layout">
+            <div class="card">
+              <h2 id="listTitle">Jeux promus</h2>
+              <p class="hint" id="listSub">Le premier de la liste est montré en priorité. Le poids sert à une rotation si l’appli en fait une. Le jeu source n’apparaît jamais dans sa propre liste.</p>
+              <ol class="jeux" id="liste"></ol>
+              <div id="ajouterWrap"></div>
+            </div>
+            <div class="card preview">
+              <h2>Aperçu joueur</h2>
+              <p class="hint" id="apercuTxt"></p>
+              <div id="apercu"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-stats" hidden>
+        <div class="stack">
+          <div class="card" id="liveBox">
+            <div class="card-head">
+              <div>
+                <h2>En direct</h2>
+                <p class="hint">Lecture automatique toutes les 60 secondes, sans clé dans cette page.</p>
+              </div>
+              <div class="periodes" id="periodBtns">
+                <button type="button" class="active" data-periode="30min">30 minutes</button>
+                <button type="button" data-periode="24h">24 heures</button>
+                <button type="button" data-periode="7j">7 jours</button>
+              </div>
+            </div>
+            <div class="kpis">
+              <div class="kpi"><div class="val" id="liveVues">…</div><div class="lbl">Affichages</div></div>
+              <div class="kpi"><div class="val" id="liveClics">…</div><div class="lbl">Clics</div></div>
+              <div class="kpi"><div class="val" id="liveTaux">…</div><div class="lbl">Taux de clic</div></div>
+            </div>
+            <p class="hint" id="periodHint"></p>
+            <p class="etat" id="liveMeta">Chargement des chiffres…</p>
+            <div class="agg-grid">
+              <div>
+                <h3>Jeu montré au joueur</h3>
+                <div class="table-scroll">
+                  <table>
+                    <thead><tr><th>Jeu</th><th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th></tr></thead>
+                    <tbody id="aggCible"><tr><td colspan="4" class="empty">Chargement…</td></tr></tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>Jeu qui affiche la pub</h3>
+                <div class="table-scroll">
+                  <table>
+                    <thead><tr><th>Jeu</th><th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th></tr></thead>
+                    <tbody id="aggSource"><tr><td colspan="4" class="empty">Chargement…</td></tr></tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <h3>Langue du téléphone</h3>
+                <div class="table-scroll">
+                  <table>
+                    <thead><tr><th>Langue</th><th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th></tr></thead>
+                    <tbody id="aggLangue"><tr><td colspan="4" class="empty">Chargement…</td></tr></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <h2 id="detailTitle" style="margin-top:18px">Détail</h2>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Jeu qui affiche</th><th>Jeu promu</th><th>Langue</th><th>Emplacement</th>
+                    <th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th>
+                  </tr>
+                </thead>
+                <tbody id="periodBody">
+                  <tr><td colspan="7" class="empty">Chargement…</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="legend"><span class="mark" aria-hidden="true"></span><span>Une ligne hachurée n’est pas un jeu sans nom. La valeur <code>(non renseigné)</code> veut dire que l’appli n’a pas envoyé le paramètre (<code>jeu_source</code>, <code>jeu_cible</code> ou <code>langue</code>), ou que Google Analytics a répondu « (not set) ». Le chiffre reste compté.</span></p>
+            <p class="callout" id="periodNote" hidden></p>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Depuis le début</h2>
+                <p class="hint">Fichier <code>stats.json</code> déposé chaque matin vers 7 h, heure de Paris. <span id="statsMeta">Aucune donnée pour l’instant.</span></p>
+              </div>
+              <label class="btn secondary">
+                Importer un fichier
+                <input type="file" id="fileStats" accept="application/json,.json" hidden>
+              </label>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Jeu qui affiche</th><th>Jeu promu</th><th>Langue</th><th>Emplacement</th>
+                    <th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th>
+                  </tr>
+                </thead>
+                <tbody id="statsBody">
+                  <tr><td colspan="7" class="empty">En attente de stats.json, ou importez un fichier (modèle : stats.exemple.json).</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="legend"><span class="mark" aria-hidden="true"></span><span>Même lecture que le tableau du haut : <code>(non renseigné)</code> = paramètre absent ou « (not set) » dans GA4, pas le nom d’un jeu.</span></p>
+            <p class="callout" id="statsNote" hidden></p>
+            <p class="hint"><button type="button" class="btn ghost" id="gotoAide">D’où viennent ces chiffres ?</button></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-pub" hidden>
+        <div class="stack">
+          <div class="card">
+            <h2>Ce qui reste à faire</h2>
+            <ul class="todo">
+              <li class="done">Publier le dossier <code>autopromo/</code> sur github.io (config, page, icônes) — fait le 23/11/2026.</li>
+              <li class="done">Statistiques branchées le 28/11/2026 : API GA4 (propriété 563415076), dépôt quotidien de <code>stats.json</code>, temps réel via le Worker <code>autopromo-live</code> (voir <a href="STATISTIQUES.md">STATISTIQUES.md</a>).</li>
+              <li class="info">Le détail par jeu et par langue est affiché pour aujourd’hui, 24 heures et 7 jours. Les 30 minutes restent en totaux (limite de l’API temps réel de Google).</li>
+              <li class="open">Approuver, une appli après l’autre, la mise à jour qui embarque le lecteur JSON (un seul envoi Play à la fois).</li>
+            </ul>
+            <p class="hint">La France et la Colombie restent exclues dans la Play Console. La langue française est bien présente dans la config.</p>
+          </div>
+
+          <details class="fold">
+            <summary>Identifiants des jeux</summary>
+            <div class="body">
+              <p>Le petit texte sous chaque nom est l’identifiant utilisé dans les événements. <code>oracle</code> et <code>monoracle</code> sont deux jeux différents.</p>
+              <ul class="index-jeux" id="jeuIndex"></ul>
+            </div>
+          </details>
+
+          <details class="fold">
+            <summary>Où ce fichier est publié</summary>
+            <div class="body">
+              <p>Sur le site déjà existant des politiques de confidentialité, dépôt <code>kuriocie23/kuriocie23.github.io</code> :</p>
+              <ul>
+                <li>Config : <code>https://kuriocie23.github.io/autopromo/config.json</code></li>
+                <li>Cette page : <code>https://kuriocie23.github.io/autopromo/</code></li>
+                <li>Icônes : <code>https://kuriocie23.github.io/autopromo/icons/boule.png</code> (etc.)</li>
+              </ul>
+              <p>Ces adresses sont maintenant en ligne. Les applis déjà installées ne liront la liste qu’après une première mise à jour contenant le lecteur. Ensuite, republier <code>config.json</code> suffit pour changer l’auto-promotion, sans nouvelle version.</p>
+            </div>
+          </details>
+
+          <details class="fold">
+            <summary>D’où viennent les chiffres</summary>
+            <div class="body">
+              <p>Projet Firebase <code>kuriocie-jeux</code>. Événements <code>cross_promo_view</code> (affichage) et <code>cross_promo_click</code> (clic), avec les paramètres <code>jeu_source</code>, <code>jeu_cible</code>, <code>langue</code> et <code>emplacement</code>.</p>
+              <p>Taux de clic = clics ÷ affichages. La Boule, le Génie, Zora et l’Oracle des animaux envoient déjà ces événements. Mon Oracle (voyance) ne les envoie pas encore. Dans les événements, <code>oracle</code> désigne Oracle des animaux et <code>monoracle</code> désigne Mon Oracle : les tableaux montrent le nom, l’icône et cet identifiant.</p>
+              <h3>Valeur « (non renseigné) »</h3>
+              <p>Le Worker et le script du matin remplacent un paramètre vide, ou la réponse GA4 « (not set) » / « (other) », par le texte <code>(non renseigné)</code>. Ce n’est pas un jeu. La page l’affiche comme « non envoyé » ou « anciennes mesures », sans retirer la ligne. Cas fréquent : la version actuelle de la Boule compte les affichages sans le nom du jeu montré (<code>jeu_cible</code>). Les clics de la Boule, eux, nomment le jeu : ils apparaissent donc sans affichage en face, marqués *.</p>
+              <h3>Comment ils sont lus (gratuit, sans facturation)</h3>
+              <p>On utilise l’<strong>API Google Analytics Data (GA4)</strong>, en lecture seule. Rien n’est payant : Google donne un quota quotidien, sans activer la facturation. On n’active <strong>pas</strong> l’export BigQuery (plus lourd, et une fausse manœuvre peut ouvrir la facturation).</p>
+              <p>L’onglet Statistiques interroge le Worker <code>autopromo-live</code> : totaux des 30 dernières minutes, et détail par jeu et par langue pour aujourd’hui, 24 heures (hier et aujourd’hui) et 7 jours. Google ne ventile pas les 30 minutes : le détail de cette période est celui d’aujourd’hui, avec un petit retard possible. Un fichier <code>stats.json</code> (depuis le début) est aussi déposé chaque matin vers 7 h, heure de Paris. Consignes : <a href="STATISTIQUES.md">STATISTIQUES.md</a>. On peut aussi importer un fichier à la main (modèle : <code>stats.exemple.json</code>), bouton « Importer un fichier » dans l’onglet Statistiques.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <footer>Kuriocie — auto-promotion — mise à jour 3 décembre 2026, Europe/Paris. Ne contient aucun mot de passe ni clé.</footer>
     </div>
-
-    <section id="tab-config">
-      <div class="row">
-        <button class="btn" type="button" id="btnLoadRemote">Essayer de charger config.json</button>
-        <label class="btn secondary" style="display:inline-block;padding:8px 14px;cursor:pointer;color:#fff">
-          Ouvrir un JSON
-          <input type="file" id="fileConfig" accept="application/json,.json" hidden>
-        </label>
-        <button class="btn" type="button" id="btnSave">Télécharger le JSON modifié</button>
-        <span id="configMeta" class="meta"></span>
-      </div>
-      <div class="row">
-        <div>
-          <label for="source">Appli source</label>
-          <select id="source"></select>
-        </div>
-        <div>
-          <label for="langue">Langue du téléphone</label>
-          <select id="langue"></select>
-          <div class="meta" style="margin-top:4px">Seules les langues où l’appli source est traduite sont listées. Zora, l’Oracle et le Cœur : français seulement.</div>
-        </div>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <h2 id="listTitle">Jeux promus (ordre = priorité)</h2>
-          <p class="meta">Le premier de la liste est montré en priorité. Le poids sert à une rotation si l’appli en fait une. L’appli source n’apparaît jamais.</p>
-          <ol class="jeux" id="liste"></ol>
-          <div id="ajouterWrap" class="row" style="margin-top:12px"></div>
-        </div>
-        <div class="card">
-          <h2>Aperçu</h2>
-          <p class="meta" id="apercuTxt"></p>
-          <div id="apercu"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="tab-stats" hidden>
-      <div class="card live" id="liveBox">
-        <h2>Affichages et clics</h2>
-        <p class="meta">Chiffres lus automatiquement, sans IA. Actualisés toutes les 60 secondes. Aucune clé dans cette page : elle interroge le Worker <code>autopromo-live</code>.</p>
-        <div class="periodes" id="periodBtns">
-          <button type="button" class="active" data-periode="30min">30 minutes</button>
-          <button type="button" data-periode="24h">24 heures</button>
-          <button type="button" data-periode="7j">7 jours</button>
-        </div>
-        <div class="live-nums">
-          <div><div class="val" id="liveVues">…</div><div class="lbl">Affichages</div></div>
-          <div><div class="val" id="liveClics">…</div><div class="lbl">Clics</div></div>
-          <div><div class="val" id="liveTaux">…</div><div class="lbl">Taux de clic</div></div>
-        </div>
-        <p class="meta etat" id="liveMeta">Chargement des chiffres…</p>
-        <div class="agg-grid">
-          <div>
-            <h3>Par jeu affiché</h3>
-            <table>
-              <thead><tr><th>Jeu</th><th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th></tr></thead>
-              <tbody id="aggCible"><tr><td colspan="4" class="empty">Chargement…</td></tr></tbody>
-            </table>
-          </div>
-          <div>
-            <h3>Par jeu qui affiche</h3>
-            <table>
-              <thead><tr><th>Jeu</th><th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th></tr></thead>
-              <tbody id="aggSource"><tr><td colspan="4" class="empty">Chargement…</td></tr></tbody>
-            </table>
-          </div>
-          <div>
-            <h3>Par langue</h3>
-            <table>
-              <thead><tr><th>Langue</th><th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux</th></tr></thead>
-              <tbody id="aggLangue"><tr><td colspan="4" class="empty">Chargement…</td></tr></tbody>
-            </table>
-          </div>
-        </div>
-        <h2 id="detailTitle" style="margin-top:16px">Détail (emplacement compris)</h2>
-        <div style="overflow:auto">
-          <table>
-            <thead>
-              <tr>
-                <th>Source</th><th>Jeu promu</th><th>Langue</th><th>Emplacement</th>
-                <th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux de clic</th>
-              </tr>
-            </thead>
-            <tbody id="periodBody">
-              <tr><td colspan="7" class="empty">Chargement…</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="meta" id="periodNote" hidden></p>
-      </div>
-      <div class="card help">
-        <h2>D’où viennent les chiffres</h2>
-        <p>Projet Firebase <code>kuriocie-jeux</code>. Événements <code>cross_promo_view</code> (affichage) et <code>cross_promo_click</code> (clic), avec les paramètres <code>jeu_source</code>, <code>jeu_cible</code>, <code>langue</code> et <code>emplacement</code>.</p>
-        <p>Taux de clic = clics ÷ affichages. La Boule, le Génie, Zora et l’Oracle des animaux envoient déjà ces événements. Mon Oracle (voyance) ne les envoie pas encore. « oracle » dans les tableaux = Oracle des animaux ; « monoracle » = Mon Oracle.</p>
-        <h2>Comment ils sont lus (gratuit, sans facturation)</h2>
-        <p>On utilise l’<strong>API Google Analytics Data (GA4)</strong>, en lecture seule. Rien n’est payant : Google donne un quota quotidien, sans activer la facturation. On n’active <strong>pas</strong> l’export BigQuery (plus lourd, et une fausse manœuvre peut ouvrir la facturation).</p>
-        <p>Le cadre ci-dessus interroge le Worker <code>autopromo-live</code> : totaux des 30 dernières minutes, et détail par jeu et par langue pour aujourd’hui, 24 heures (hier et aujourd’hui) et 7 jours. Google ne ventile pas les 30 minutes : le détail de cet onglet est celui d’aujourd’hui, avec un petit retard possible. Un fichier <code>stats.json</code> (depuis le début) est aussi déposé chaque matin vers 7 h, heure de Paris. Consignes : <a href="STATISTIQUES.md">STATISTIQUES.md</a>. Vous pouvez aussi importer un fichier à la main (modèle : <code>stats.exemple.json</code>).</p>
-        <div class="row">
-          <label class="btn secondary" style="display:inline-block;padding:8px 14px;cursor:pointer;color:#fff">
-            Importer stats.json
-            <input type="file" id="fileStats" accept="application/json,.json" hidden>
-          </label>
-          <span id="statsMeta" class="meta">Aucune donnée pour l’instant.</span>
-        </div>
-      </div>
-      <div class="card" style="margin-top:16px;overflow:auto">
-        <h2>Depuis le début (fichier du matin)</h2>
-        <table>
-          <thead>
-            <tr>
-              <th>Source</th><th>Jeu promu</th><th>Langue</th><th>Emplacement</th>
-              <th class="num">Affichages</th><th class="num">Clics</th><th class="num">Taux de clic</th>
-            </tr>
-          </thead>
-          <tbody id="statsBody">
-            <tr><td colspan="7" class="empty">En attente de stats.json (voir STATISTIQUES.md) ou d’un import manuel.</td></tr>
-          </tbody>
-        </table>
-        <p class="meta" id="statsNote" hidden></p>
-      </div>
-    </section>
-
-    <section id="tab-pub" hidden>
-      <div class="card help">
-        <h2>Où ce fichier serait publié</h2>
-        <p>Sur le site déjà existant des politiques de confidentialité, dépôt <code>kuriocie23/kuriocie23.github.io</code> :</p>
-        <ul>
-          <li>Config : <code>https://kuriocie23.github.io/autopromo/config.json</code></li>
-          <li>Cette page : <code>https://kuriocie23.github.io/autopromo/</code></li>
-          <li>Icônes : <code>https://kuriocie23.github.io/autopromo/icons/boule.png</code> (etc.)</li>
-        </ul>
-        <p>Ces adresses sont maintenant en ligne. Les applis déjà installées ne liront la liste qu’après une première mise à jour contenant le lecteur. Ensuite, republier <code>config.json</code> suffit pour changer l’auto-promotion, sans nouvelle version.</p>
-        <h2>Oui encore nécessaires</h2>
-        <ul class="checklist">
-          <li>Publier le dossier <code>autopromo/</code> sur github.io (config, page, icônes) — fait le 23/11/2026.</li>
-          <li>Statistiques branchées le 28/11/2026 : API GA4 (propriété 563415076), dépôt quotidien de <code>stats.json</code>, temps réel via le Worker <code>autopromo-live</code> (voir <a href="STATISTIQUES.md">STATISTIQUES.md</a>).</li>
-          <li>Le détail par jeu et par langue est affiché pour aujourd’hui, 24 heures et 7 jours. Les 30 minutes restent en totaux (limite de l’API temps réel de Google).</li>
-          <li>Approuver, une appli après l’autre, la mise à jour qui embarque le lecteur JSON (un seul envoi Play à la fois).</li>
-        </ul>
-        <p>La France et la Colombie restent exclues dans la Play Console. La langue française est bien présente dans la config.</p>
-      </div>
-    </section>
-
-    <footer>Kuriocie — auto-promotion — mise à jour 30 novembre 2026, Europe/Paris. Ne contient aucun mot de passe ni clé.</footer>
   </div>
 <script>
 let config = null;
 let dirty = false;
+let statsData = null;
 
 const $ = (id) => document.getElementById(id);
-const iconSrc = (game) => {
-  const local = "icons/" + game.id + ".png";
-  return local;
+
+const NOMS_COURTS = {
+  boule: "La Boule",
+  genie: "Le Génie",
+  zora: "Zora",
+  oracle: "Oracle des animaux",
+  coeur: "Le Cœur",
+  monoracle: "Mon Oracle",
+  voixdesmorts: "La Voix des Morts",
+  pince: "La Pince",
+};
+
+const EMPLACEMENTS = {
+  plus_de_jeux: "Plus de jeux",
+  pub_maison: "Pub maison",
+  reviens_demain: "Reviens demain",
+};
+
+const EXPL = {
+  source: {
+    label: "Jeu source non envoyé",
+    sous: "paramètre jeu_source absent",
+    tip: "Valeur d’origine : (non renseigné). L’événement n’avait pas jeu_source, ou Google Analytics a renvoyé « (not set) ». Souvent une ancienne version.",
+  },
+  cible: {
+    label: "Jeu promu non envoyé",
+    sous: "paramètre jeu_cible absent",
+    tip: "Valeur d’origine : (non renseigné). L’affichage ou le clic a été compté sans le nom du jeu montré, ou Google Analytics a renvoyé « (not set) ».",
+  },
+  cibleBoule: {
+    label: "Jeu promu non envoyé",
+    sous: "La Boule ne nomme pas le jeu affiché",
+    tip: "Valeur d’origine : (non renseigné). La version actuelle de la Boule compte les affichages sans jeu_cible. Les clics, eux, nomment le jeu et sont sur d’autres lignes.",
+  },
+  lesDeux: {
+    label: "Anciennes mesures",
+    sous: "ni jeu source ni jeu promu",
+    tip: "Valeur d’origine : (non renseigné) pour jeu_source et jeu_cible. Événements d’avant ces paramètres, ou dimensions GA4 pas encore actives. Les chiffres restent comptés.",
+  },
+  langue: {
+    label: "Langue non envoyée",
+    sous: "paramètre langue absent",
+    tip: "Valeur d’origine : (non renseigné). Le paramètre langue n’a pas été envoyé, ou Google Analytics a renvoyé « (not set) ».",
+  },
+  tousJeux: {
+    label: "Tous les jeux",
+    sous: "pas encore ventilé",
+    tip: "Valeur d’origine : (tous). Le détail par jeu n’était pas disponible (dimensions GA4 inactives).",
+  },
+  toutesLangues: {
+    label: "Toutes les langues",
+    sous: "pas encore ventilé",
+    tip: "Valeur d’origine : (toutes). Le détail par langue n’était pas disponible.",
+  },
 };
 
 function showTab(name) {
@@ -316,6 +572,7 @@ function showTab(name) {
 document.querySelectorAll("nav button").forEach((b) => {
   b.addEventListener("click", () => showTab(b.dataset.tab));
 });
+$("gotoAide").addEventListener("click", () => showTab("pub"));
 
 function sources() {
   return Object.keys(config.sources || {});
@@ -330,8 +587,6 @@ function languesPour(sourceId) {
   const par = config.sources[sourceId].par_langue || {};
   const names = (config.langues || {});
   const autorisees = languesDuJeu(sourceId);
-  // Uniquement les langues où l'appli source est traduite (évite d'afficher
-  // 74 langues pour Zora, qui n'existe qu'en français).
   const codes = autorisees.length ? autorisees.slice() : Object.keys(par);
   return codes.map((code) => ({
     code,
@@ -343,16 +598,62 @@ function languesPour(sourceId) {
 function alertesConfig() {
   const msgs = [];
   const jeux = config.jeux || {};
-  const sources = config.sources || {};
-  for (const src of Object.keys(sources)) {
+  const blocs = config.sources || {};
+  for (const src of Object.keys(blocs)) {
     const autorisees = new Set((jeux[src] && jeux[src].langues) || []);
-    const par = sources[src].par_langue || {};
+    const par = blocs[src].par_langue || {};
     const extra = Object.keys(par).filter((c) => autorisees.size && !autorisees.has(c));
     if (extra.length) {
       msgs.push(src + " a " + extra.length + " langue(s) en trop dans par_langue (ex. " + extra.slice(0, 5).join(", ") + "). La page ne les affiche pas. Relancer verifier_config.py.");
     }
   }
   return msgs;
+}
+
+function nomCourt(id) {
+  if (NOMS_COURTS[id]) return NOMS_COURTS[id];
+  const j = config && config.jeux && config.jeux[id];
+  return (j && j.nom) || id;
+}
+
+function nomComplet(id) {
+  const j = config && config.jeux && config.jeux[id];
+  return (j && j.nom) || nomCourt(id);
+}
+
+function nomLangue(code) {
+  const n = config && config.langues && config.langues[code];
+  return (n && n.nom) || code;
+}
+
+function initiale(id) {
+  const nom = nomCourt(id) || id || "?";
+  return String(nom).trim().charAt(0).toUpperCase() || "?";
+}
+
+function htmlIcon(id, px) {
+  const size = px || 36;
+  const jeu = config && config.jeux && config.jeux[id];
+  let remote = (jeu && jeu.icone) || "";
+  if (!/^https?:\/\//.test(remote)) remote = "";
+  const src = "icons/" + encodeURIComponent(String(id || "x")) + ".png";
+  return "<span class='avatar' style='width:" + size + "px;height:" + size + "px'>" +
+    "<img alt='' width='" + size + "' height='" + size + "' src='" + src + "'" +
+    (remote ? " data-remote=\"" + escapeHtml(remote) + "\"" : "") +
+    " onerror='iconEchec(this)'>" +
+    "<span class='letter' aria-hidden='true'>" + escapeHtml(initiale(id)) + "</span></span>";
+}
+
+function iconEchec(img) {
+  const remote = img.getAttribute("data-remote");
+  if (remote) {
+    img.removeAttribute("data-remote");
+    img.src = remote;
+    return;
+  }
+  const parent = img.parentElement;
+  img.remove();
+  if (parent) parent.classList.add("fallback");
 }
 
 function remplirSelects() {
@@ -362,18 +663,38 @@ function remplirSelects() {
   for (const id of sources()) {
     const o = document.createElement("option");
     o.value = id;
-    o.textContent = (config.sources[id].nom || id) + " (" + id + ")";
+    o.textContent = (config.sources[id].nom || nomCourt(id)) + " (" + id + ")";
     src.appendChild(o);
   }
   if (cur && sources().includes(cur)) src.value = cur;
   remplirLangues();
 }
 
+function syncSourcePicker() {
+  const box = $("sourcePicker");
+  if (!box || !config) return;
+  const cur = $("source").value;
+  box.innerHTML = sources().map((id) => {
+    const complet = (config.sources[id] && config.sources[id].nom) || nomComplet(id);
+    return "<button type='button' class='chip" + (id === cur ? " active" : "") +
+      "' data-source='" + escapeHtml(id) + "' title='" + escapeHtml(complet) + "'>" +
+      htmlIcon(id, 32) +
+      "<span class='chip-txt'><span class='chip-nom'>" + escapeHtml(nomCourt(id)) +
+      "</span><span class='chip-id'>" + escapeHtml(id) + "</span></span></button>";
+  }).join("");
+  box.querySelectorAll("[data-source]").forEach((b) => {
+    b.addEventListener("click", () => {
+      if ($("source").value === b.dataset.source) return;
+      $("source").value = b.dataset.source;
+      remplirLangues();
+    });
+  });
+}
+
 function remplirLangues() {
   const sel = $("langue");
   const cur = sel.value;
   const list = languesPour($("source").value);
-  // langues avec jeux d'abord, fr en tête, puis les vides
   list.sort((a, b) => {
     if (a.code === "fr") return -1;
     if (b.code === "fr") return 1;
@@ -407,27 +728,39 @@ function setListe(arr) {
   rendreListe();
 }
 
+function sousTitreListe(g) {
+  const cat = nomComplet(g.id);
+  const bits = [];
+  if (cat && cat !== g.nom) bits.push(cat);
+  bits.push(g.id);
+  if (g.package) bits.push(g.package);
+  return bits.join(" · ");
+}
+
 function rendreListe() {
   const s = $("source").value;
   const l = $("langue").value;
   const games = listeCourante();
-  $("listTitle").textContent = "Jeux promus pour " + (config.sources[s].nom || s) + " en " + l;
+  const nomSource = (config.sources[s] && config.sources[s].nom) || nomCourt(s);
+  $("listTitle").textContent = nomSource + " · " + nomLangue(l);
+  $("listSub").textContent = "Ordre vu sur un téléphone en " + nomLangue(l) + " (" + l + "). Le premier jeu est montré en priorité. Le poids sert à une rotation si l’appli en fait une. " + nomCourt(s) + " ne se propose pas.";
   const ol = $("liste");
   ol.innerHTML = "";
   if (!games.length) {
-    ol.innerHTML = "<li class='empty' style='display:block'>Aucun autre jeu dans cette langue : masquer « Plus de jeux » et la pub maison.</li>";
+    ol.innerHTML = "<li class='empty'>Aucun autre jeu dans cette langue : masquer « Plus de jeux » et la pub maison.</li>";
   } else {
     games.forEach((g, i) => {
       const li = document.createElement("li");
       li.innerHTML =
-        "<img alt='' src='" + iconSrc(g) + "' onerror=\"this.style.visibility='hidden'\">" +
+        "<span class='rank'>" + (i + 1) + "</span>" +
+        htmlIcon(g.id, 44) +
         "<div><div class='nom'>" + escapeHtml(g.nom) + "</div>" +
-        "<div class='meta'>" + escapeHtml(g.package) + "</div></div>" +
-        "<label>Poids <input type='number' min='1' max='99' value='" + (g.poids || 1) + "' data-i='" + i + "'></label>" +
+        "<div class='meta'>" + escapeHtml(sousTitreListe(g)) + "</div></div>" +
+        "<label class='poids'>Poids <input type='number' min='1' max='99' value='" + (g.poids || 1) + "' data-i='" + i + "' title='Plus le poids est haut, plus le jeu revient souvent si l’appli fait une rotation'></label>" +
         "<div class='arrow'>" +
-          "<button type='button' data-move='-1' data-i='" + i + "' " + (i === 0 ? "disabled" : "") + ">▲</button>" +
-          "<button type='button' data-move='1' data-i='" + i + "' " + (i === games.length - 1 ? "disabled" : "") + ">▼</button>" +
-          "<button type='button' data-del='" + i + "' title='Retirer'>✕</button>" +
+          "<button type='button' data-move='-1' data-i='" + i + "' aria-label='Monter' " + (i === 0 ? "disabled" : "") + ">▲</button>" +
+          "<button type='button' data-move='1' data-i='" + i + "' aria-label='Descendre' " + (i === games.length - 1 ? "disabled" : "") + ">▼</button>" +
+          "<button type='button' data-del='" + i + "' aria-label='Retirer' title='Retirer'>✕</button>" +
         "</div>";
       ol.appendChild(li);
     });
@@ -465,12 +798,12 @@ function rendreListe() {
   );
   const wrap = $("ajouterWrap");
   if (catalogue.length) {
-    wrap.innerHTML = "<label for='ajout'>Ajouter</label><select id='ajout'></select><button class='btn ghost' type='button' id='btnAjout'>Ajouter</button>";
+    wrap.innerHTML = "<label class='field-label' for='ajout' style='margin:0'>Ajouter</label><select id='ajout'></select><button class='btn' type='button' id='btnAjout'>Ajouter</button>";
     const sel = $("ajout");
     catalogue.forEach((j) => {
       const o = document.createElement("option");
       o.value = j.id;
-      o.textContent = j.nom;
+      o.textContent = nomCourt(j.id) + " · " + j.id;
       sel.appendChild(o);
     });
     $("btnAjout").addEventListener("click", () => {
@@ -495,27 +828,82 @@ function rendreListe() {
 
   const ap = $("apercu");
   $("apercuTxt").textContent = games.length
-    ? "Un joueur dont le téléphone est en " + l + " verra, dans " + (config.sources[s].nom || s) + " :"
+    ? "Un téléphone en " + nomLangue(l) + " (" + l + "), dans " + nomCourt(s) + ", verra :"
     : "Rien à afficher dans cette langue.";
   ap.innerHTML = games.map((g, i) =>
-    "<div style='display:flex;gap:8px;align-items:center;margin:8px 0'>" +
-    "<img src='" + iconSrc(g) + "' alt='' width='36' height='36' style='border-radius:8px' onerror=\"this.style.visibility='hidden'\">" +
-    "<div><strong>" + (i + 1) + ". " + escapeHtml(g.nom) + "</strong><div class='meta'>poids " + (g.poids || 1) + "</div></div></div>"
+    "<div class='prev'>" +
+    "<span class='rank'>" + (i + 1) + "</span>" +
+    htmlIcon(g.id, 40) +
+    "<div><div class='nom'>" + escapeHtml(g.nom) + "</div>" +
+    "<div class='meta'>" + escapeHtml(g.id) + " · poids " + (g.poids || 1) + "</div></div></div>"
   ).join("");
 
-  $("configMeta").textContent = metaTexte();
+  const meta = $("configMeta");
+  meta.textContent = metaTexte();
+  meta.classList.toggle("dirty", dirty);
+  syncSourcePicker();
+  rendreIndexJeux();
+}
+
+function rendreIndexJeux() {
+  const box = $("jeuIndex");
+  if (!box || !config) return;
+  const jeux = Object.values(config.jeux || {});
+  box.innerHTML = jeux.map((j) =>
+    "<li>" + htmlIcon(j.id, 36) +
+    "<div><div class='nom'>" + escapeHtml(j.nom) + "</div>" +
+    "<div class='meta'><span class='idchip'>" + escapeHtml(j.id) + "</span>" +
+    (j.package ? " · " + escapeHtml(j.package) : "") +
+    (j.published ? "" : " · non publié") +
+    "</div></div></li>"
+  ).join("");
+}
+
+function dateLisible(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso;
+  return new Intl.DateTimeFormat("fr-FR", {
+    timeZone: "Europe/Paris",
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  }).format(d);
 }
 
 function metaTexte() {
   if (!config) return "";
-  return (config.updated_at || "") + (dirty ? " — modifications non enregistrées" : "") +
-    (config.statut ? " — " + config.statut : "");
+  const bits = [];
+  if (config.updated_at) bits.push("Mis à jour le " + dateLisible(config.updated_at));
+  if (dirty) bits.push("modifications non enregistrées");
+  return bits.join(" — ");
 }
 
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[c]));
+}
+
+function majBanniere(from) {
+  const alertes = alertesConfig();
+  const statut = (config && config.statut) || "";
+  const coupe = statut.indexOf(" : ");
+  const court = coupe > 0 ? statut.slice(0, coupe).trim() : statut;
+  let msg = "Config chargée depuis " + from + ".";
+  if (court) msg += " Statut : " + court + ".";
+  if (alertes.length) msg += " Attention : " + alertes.join(" ");
+  $("banner").textContent = msg;
+  $("banner").className = "banner " + (alertes.length ? "warn" : "ok");
+  const box = $("statutBox");
+  const det = $("statutDetail");
+  if (box && det) {
+    const long = Boolean(statut) && statut !== court;
+    box.hidden = !long;
+    det.textContent = statut;
+  }
 }
 
 function chargerObjet(obj, from) {
@@ -525,10 +913,10 @@ function chargerObjet(obj, from) {
   }
   config = obj;
   dirty = false;
-  const alertes = alertesConfig();
-  $("banner").textContent = "Config chargée depuis " + from + ". Statut : " + (obj.statut || "inconnu") + "."
-    + (alertes.length ? " Attention : " + alertes.join(" ") : "");
+  majBanniere(from);
   remplirSelects();
+  if (statsData) rendreStats(statsData);
+  if (liveData) rendrePeriode();
 }
 
 async function chargerStatsDistant() {
@@ -539,8 +927,7 @@ async function chargerStatsDistant() {
       return;
     }
     if (!r.ok) throw new Error("HTTP " + r.status);
-    const data = await r.json();
-    rendreStats(data);
+    rendreStats(await r.json());
   } catch (e) {
     $("statsMeta").textContent = "Impossible de lire stats.json automatiquement (" + e.message +
       "). Vous pouvez en importer un à la main.";
@@ -553,6 +940,7 @@ async function essayerFetch() {
     if (!r.ok) throw new Error("HTTP " + r.status);
     chargerObjet(await r.json(), "config.json");
   } catch (e) {
+    $("banner").className = "banner warn";
     $("banner").textContent = "Impossible de lire config.json automatiquement (" + e.message +
       "). Utilisez « Ouvrir un JSON » et choisissez le fichier à côté de cette page.";
   }
@@ -581,24 +969,25 @@ $("btnSave").addEventListener("click", () => {
   dirty = false;
   config.updated_at = out.updated_at;
   $("configMeta").textContent = metaTexte();
+  $("configMeta").classList.remove("dirty");
 });
 
 function rendreStats(data) {
+  statsData = data;
   const body = $("statsBody");
   const lignes = (data && data.lignes) || [];
   if (!lignes.length) {
     body.innerHTML = "<tr><td colspan='7' class='empty'>Aucune ligne dans ce fichier.</td></tr>";
     masquerNote("statsNote");
-    return;
+  } else {
+    const res = lignesTableauDetail(lignes);
+    body.innerHTML = res.html;
+    if (res.aNoteBoule) afficherNoteBoule("statsNote");
+    else masquerNote("statsNote");
   }
-  const res = lignesTableauDetail(lignes);
-  body.innerHTML = res.html;
-  if (res.aNoteBoule) afficherNoteBoule("statsNote", true);
-  else masquerNote("statsNote");
-  let meta = (data.periode ? "Période : " + data.periode + " — " : "") +
-    lignes.length + " ligne(s).";
-  if (data.genere_le) meta += " — généré le " + data.genere_le;
-  if (data.avertissement) meta += " — " + data.avertissement;
+  let meta = (data.periode ? data.periode + " — " : "") + lignes.length + " ligne(s).";
+  if (data.genere_le) meta += " Généré le " + data.genere_le + ".";
+  if (data.avertissement) meta += " " + data.avertissement;
   $("statsMeta").textContent = meta;
 }
 $("fileStats").addEventListener("change", async (ev) => {
@@ -608,61 +997,104 @@ $("fileStats").addEventListener("change", async (ev) => {
 });
 
 const LIVE_URL = "https://autopromo-live.kuriocie23.workers.dev/";
-const NOMS_JEUX = {
-  boule: "La Boule",
-  genie: "Le Génie",
-  zora: "Zora",
-  oracle: "Oracle des animaux",
-  coeur: "Le Cœur",
-  monoracle: "Mon Oracle",
-  "(non renseigné)": "(non renseigné)",
-  "(vide)": "(vide)",
-};
 let liveData = null;
 let periodeActive = "30min";
 
-function nomJeu(id) {
-  return NOMS_JEUX[id] || id;
-}
+const PAQUETS = {
+  "com.kuriocie.boule_voyance": "boule",
+  "com.kuriocie.lampe_genie": "genie",
+  "com.zora.voyancegitane": "zora",
+  "com.zora.voyancegitane.test": "zora",
+  "com.kuriocie.oracle_animaux": "oracle",
+  "com.kuriocie.coeurdescouleurs": "coeur",
+  "com.kuriocie.monoracle": "monoracle",
+  "com.kuriocie.voixdesmorts": "voixdesmorts",
+};
 
 function estNonRenseigne(v) {
-  return !v || v === "(non renseigné)" || v === "(vide)";
+  return !v || v === "(non renseigné)" || v === "(vide)" || v === "(not set)" || v === "(other)";
 }
 
-const NOTE_BOULE_CLICS = "Les affichages de ces clics sont comptés dans la ligne Boule, jeu non précisé (la version actuelle de la Boule n’envoie pas le nom du jeu affiché).";
-
-function libelleSource(r) {
-  if (estNonRenseigne(r.jeu_source) && estNonRenseigne(r.jeu_cible)) {
-    return "Source et jeu non précisés (anciennes versions)";
+function resoudreId(raw) {
+  const v = String(raw || "").trim();
+  if (config && config.jeux) {
+    if (config.jeux[v]) return v;
+    for (const j of Object.values(config.jeux)) {
+      if (j.package && j.package === v) return j.id;
+    }
   }
-  return nomJeu(r.jeu_source);
+  return PAQUETS[v] || v;
 }
 
-function libelleCible(r) {
-  if (r.jeu_source === "boule" && estNonRenseigne(r.jeu_cible)) {
-    return "Boule — affichages, jeu promu non précisé par l’appli";
+const NOTE_BOULE_CLICS = "Les clics marqués * nomment le jeu touché, mais les affichages correspondants sont regroupés dans « Jeu promu non envoyé » : la version actuelle de la Boule n’envoie pas le nom du jeu affiché. Le taux de ces lignes ne peut donc pas être calculé.";
+
+function badgeInconnu(info) {
+  return "<span class='qui inconnu' title='" + escapeHtml(info.tip) + "'>" +
+    "<span class='avatar unknown' aria-hidden='true'><span class='letter'>?</span></span>" +
+    "<span class='qui-text'><span class='nom'>" + escapeHtml(info.label) + "</span>" +
+    (info.sous ? "<span class='sous'>" + escapeHtml(info.sous) + "</span>" : "") +
+    "</span></span>";
+}
+
+function celluleJeu(raw, role, ligne) {
+  if (raw === "(tous)") return badgeInconnu(EXPL.tousJeux);
+  if (estNonRenseigne(raw)) {
+    if (role === "jeu_cible" && ligne && ligne.jeu_source === "boule") return badgeInconnu(EXPL.cibleBoule);
+    if (role === "jeu_cible" && ligne && estNonRenseigne(ligne.jeu_source)) {
+      return "<span class='muted' title='" + escapeHtml(EXPL.lesDeux.tip) + "'>—</span>";
+    }
+    if (role === "jeu_source" && ligne && estNonRenseigne(ligne.jeu_cible)) return badgeInconnu(EXPL.lesDeux);
+    return badgeInconnu(role === "jeu_source" ? EXPL.source : EXPL.cible);
   }
-  if (estNonRenseigne(r.jeu_source) && estNonRenseigne(r.jeu_cible)) {
-    return "—";
+  const id = resoudreId(raw);
+  const nom = nomCourt(id);
+  const complet = nomComplet(id);
+  let sous = id === raw ? id : id + " ← " + raw;
+  const mot = nom.replace(/^L['’ae]+\s+/i, "").split(/\s|’/)[0].toLowerCase();
+  if (complet && complet !== nom && mot && !complet.toLowerCase().includes(mot)) sous += " · " + complet;
+  const tip = (complet && complet !== nom ? complet + " — " : "") + "identifiant " + id +
+    (id !== raw ? " (valeur reçue : " + raw + ")" : "");
+  return "<span class='qui' title='" + escapeHtml(tip) + "'>" +
+    htmlIcon(id, 32) +
+    "<span class='qui-text'><span class='nom'>" + escapeHtml(nom) + "</span>" +
+    (sous !== nom ? "<span class='idchip'>" + escapeHtml(sous) + "</span>" : "") +
+    "</span></span>";
+}
+
+function celluleLangue(code) {
+  if (estNonRenseigne(code)) return badgeInconnu(EXPL.langue);
+  if (code === "(toutes)") return badgeInconnu(EXPL.toutesLangues);
+  const nom = nomLangue(code);
+  if (!nom || nom === code) return "<span class='idchip'>" + escapeHtml(code) + "</span>";
+  return "<span class='qui-text'><span class='nom'>" + escapeHtml(nom) + "</span><span class='idchip'>" + escapeHtml(code) + "</span></span>";
+}
+
+function celluleEmplacement(v) {
+  if (!v) return "<span class='muted' title='Paramètre emplacement non envoyé par l’appli'>Non précisé</span>";
+  if (estNonRenseigne(v)) {
+    return "<span class='inconnu' title='Valeur d’origine : (non renseigné)'>Emplacement non envoyé</span>";
   }
-  return nomJeu(r.jeu_cible);
+  if (/non ventil/i.test(v)) {
+    return "<span class='qui-text' title='" + escapeHtml(v) + "'><span class='nom'>Pas encore ventilé</span><span class='sous'>dimensions GA4 inactives</span></span>";
+  }
+  const nom = EMPLACEMENTS[v];
+  if (nom) return "<span title='" + escapeHtml(v) + "'>" + escapeHtml(nom) + "</span>";
+  return escapeHtml(v);
 }
 
 function ligneClicsBouleSansVues(r) {
   return r.jeu_source === "boule" && !estNonRenseigne(r.jeu_cible) && (+r.vues || 0) === 0 && (+r.clics || 0) > 0;
 }
 
-function nomJeuAgrege(id, cle) {
-  if (estNonRenseigne(id)) {
-    if (cle === "jeu_cible") return "Jeu promu non précisé par l’appli";
-    if (cle === "jeu_source") return "Source non précisée (anciennes versions)";
-  }
-  return nomJeu(id);
-}
-
 function tauxTexte(vues, clics) {
   const v = +vues || 0, c = +clics || 0;
-  return v ? ((100 * c) / v).toFixed(1) + " %" : "—";
+  if (!v) return "—";
+  return ((100 * c) / v).toFixed(1).replace(".", ",") + " %";
+}
+
+function fmtNum(n) {
+  const x = +n || 0;
+  return x.toLocaleString("fr-FR");
 }
 
 function agreger(lignes, cle) {
@@ -677,7 +1109,7 @@ function agreger(lignes, cle) {
     .sort((a, b) => (b.vues + b.clics) - (a.vues + a.clics) || a.nom.localeCompare(b.nom, "fr"));
 }
 
-function remplirAgg(id, lignes, cle, avecNomJeu) {
+function remplirAgg(id, lignes, cle) {
   const body = $(id);
   const rows = agreger(lignes, cle);
   if (!rows.length) {
@@ -685,9 +1117,10 @@ function remplirAgg(id, lignes, cle, avecNomJeu) {
     return;
   }
   body.innerHTML = rows.map((r) => {
-    const label = avecNomJeu ? nomJeuAgrege(r.nom, cle) : r.nom;
-    return "<tr><td>" + escapeHtml(label) + "</td><td class='num'>" + r.vues +
-      "</td><td class='num'>" + r.clics + "</td><td class='num'>" + tauxTexte(r.vues, r.clics) + "</td></tr>";
+    const label = cle === "langue" ? celluleLangue(r.nom) : celluleJeu(r.nom, cle, null);
+    const gap = estNonRenseigne(r.nom) || r.nom === "(tous)" || r.nom === "(toutes)";
+    return "<tr" + (gap ? " class='gap'" : "") + "><td>" + label + "</td><td class='num'>" + fmtNum(r.vues) +
+      "</td><td class='num'>" + fmtNum(r.clics) + "</td><td class='num'>" + tauxTexte(r.vues, r.clics) + "</td></tr>";
   }).join("");
 }
 
@@ -698,11 +1131,11 @@ function masquerNote(id) {
   el.textContent = "";
 }
 
-function afficherNoteBoule(id, avecEtoile) {
+function afficherNoteBoule(id) {
   const el = $(id);
   if (!el) return;
   el.hidden = false;
-  el.textContent = (avecEtoile ? "* " : "") + NOTE_BOULE_CLICS;
+  el.textContent = NOTE_BOULE_CLICS;
 }
 
 function lignesTableauDetail(lignes) {
@@ -737,17 +1170,17 @@ function lignesTableauDetail(lignes) {
       sc += c;
       const etoile = ligneClicsBouleSansVues(r);
       if (etoile) aNoteBoule = true;
-      html += "<tr><td>" + escapeHtml(libelleSource(r)) + "</td><td>" + escapeHtml(libelleCible(r)) +
-        (etoile ? " <span class='meta'>*</span>" : "") +
-        "</td><td>" + escapeHtml(r.langue) + "</td><td>" + escapeHtml(r.emplacement || "") +
-        "</td><td class='num'>" + v + "</td><td class='num'>" + c +
+      const gap = estNonRenseigne(r.jeu_source) || estNonRenseigne(r.jeu_cible);
+      html += "<tr" + (gap ? " class='gap'" : "") + "><td>" + celluleJeu(r.jeu_source, "jeu_source", r) +
+        "</td><td>" + celluleJeu(r.jeu_cible, "jeu_cible", r) +
+        (etoile ? " <span class='star' title='Affichages comptés dans la ligne « Jeu promu non envoyé »'>*</span>" : "") +
+        "</td><td>" + celluleLangue(r.langue) + "</td><td>" + celluleEmplacement(r.emplacement) +
+        "</td><td class='num'>" + fmtNum(v) + "</td><td class='num'>" + fmtNum(c) +
         "</td><td class='num'>" + tauxTexte(v, c) + "</td></tr>";
     }
-    const nomSousTotal = estNonRenseigne(src)
-      ? "Sous-total source et jeu non précisés (anciennes versions)"
-      : "Sous-total " + nomJeu(src);
-    html += "<tr style='font-weight:600'><td colspan='4'>" + escapeHtml(nomSousTotal) +
-      "</td><td class='num'>" + sv + "</td><td class='num'>" + sc +
+    const nomSous = estNonRenseigne(src) ? "Anciennes mesures" : nomCourt(resoudreId(src));
+    html += "<tr class='subtotal'><td colspan='4'>Sous-total · " + escapeHtml(nomSous) +
+      "</td><td class='num'>" + fmtNum(sv) + "</td><td class='num'>" + fmtNum(sc) +
       "</td><td class='num'>" + tauxTexte(sv, sc) + "</td></tr>";
   }
   return { html, aNoteBoule };
@@ -762,7 +1195,7 @@ function remplirDetail(lignes) {
   }
   const res = lignesTableauDetail(lignes);
   body.innerHTML = res.html;
-  if (res.aNoteBoule) afficherNoteBoule("periodNote", true);
+  if (res.aNoteBoule) afficherNoteBoule("periodNote");
   else masquerNote("periodNote");
 }
 
@@ -774,6 +1207,7 @@ function blocPeriode(data, id) {
 function rendrePeriode() {
   const data = liveData;
   const meta = $("liveMeta");
+  const hint = $("periodHint");
   if (!data) return;
   const direct = blocPeriode(data, periodeActive);
   let vues, clics, lignes, note, label;
@@ -782,33 +1216,35 @@ function rendrePeriode() {
     clics = (direct && direct.clics != null) ? direct.clics : data.clics;
     const aujourd = blocPeriode(data, "aujourdhui");
     lignes = (aujourd && aujourd.lignes) || [];
-    label = "30 dernières minutes (totaux). Le détail ci-dessous est celui d’aujourd’hui : Google ne ventile pas les 30 minutes.";
+    label = "Totaux des 30 dernières minutes. Le détail ci-dessous est celui d’aujourd’hui : Google ne ventile pas les 30 minutes.";
     note = (direct && direct.note) || data.note;
-    $("detailTitle").textContent = "Détail d’aujourd’hui (emplacement compris)";
+    $("detailTitle").textContent = "Détail d’aujourd’hui";
   } else {
     vues = direct ? direct.vues : 0;
     clics = direct ? direct.clics : 0;
     lignes = (direct && direct.lignes) || [];
     label = (direct && direct.periode) || (periodeActive === "24h" ? "24 heures" : "7 jours");
     note = direct && direct.note;
-    $("detailTitle").textContent = "Détail (emplacement compris)";
+    $("detailTitle").textContent = "Détail";
   }
-  $("liveVues").textContent = (vues != null) ? vues : "—";
-  $("liveClics").textContent = (clics != null) ? clics : "—";
+  $("liveVues").textContent = (vues != null) ? fmtNum(vues) : "—";
+  $("liveClics").textContent = (clics != null) ? fmtNum(clics) : "—";
   $("liveTaux").textContent = tauxTexte(vues, clics);
-  const bits = [];
+  if (hint) hint.textContent = label || "";
   if (data.erreur && periodeActive === "30min" && !vues && !clics) {
     meta.textContent = data.message || "Chiffres indisponibles pour le moment.";
+    meta.classList.add("is-error");
   } else {
+    meta.classList.remove("is-error");
+    const bits = [];
     if (data.message && periodeActive === "30min") bits.push(data.message);
-    bits.push(label);
-    if (note && periodeActive !== "30min") bits.push(note);
+    if (note && note !== label) bits.push(note);
     if (data.mis_a_jour) bits.push("Mis à jour : " + data.mis_a_jour + ".");
     meta.textContent = bits.join(" ");
   }
-  remplirAgg("aggCible", lignes, "jeu_cible", true);
-  remplirAgg("aggSource", lignes, "jeu_source", true);
-  remplirAgg("aggLangue", lignes, "langue", false);
+  remplirAgg("aggCible", lignes, "jeu_cible");
+  remplirAgg("aggSource", lignes, "jeu_source");
+  remplirAgg("aggLangue", lignes, "langue");
   remplirDetail(lignes);
 }
 
@@ -833,7 +1269,14 @@ async function chargerTempsReel() {
     $("liveVues").textContent = "—";
     $("liveClics").textContent = "—";
     $("liveTaux").textContent = "—";
+    if ($("periodHint")) $("periodHint").textContent = "";
+    meta.classList.add("is-error");
     meta.textContent = "Impossible de lire les chiffres (" + e.message + "). Réessayez dans une minute.";
+    const vide = "<tr><td colspan='4' class='empty'>Détail indisponible tant que le Worker ne répond pas.</td></tr>";
+    $("aggCible").innerHTML = vide;
+    $("aggSource").innerHTML = vide;
+    $("aggLangue").innerHTML = vide;
+    $("periodBody").innerHTML = "<tr><td colspan='7' class='empty'>Détail indisponible tant que le Worker ne répond pas.</td></tr>";
   }
 }
 
