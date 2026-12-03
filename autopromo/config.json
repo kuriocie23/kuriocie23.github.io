@@ -1,18 +1,18 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-11-30T20:50:00+01:00",
+  "updated_at": "2026-12-03T07:50:00+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
-  "statut": "en ligne — 30/11/2026 : Mon Oracle (com.kuriocie.monoracle) en tête de la pub interne, uniquement dans les langues où son interface existe (tous les codes de cette config sauf zu). L'Oracle des animaux reste en français seulement, poids et position inchangés parmi les autres jeux. Zora, Oracle des animaux et Cœur : listes fr seulement. Boule et Génie se font la pub partout où ils existent. France et Colombie restent exclues dans la Play Console, pas ici.",
+  "statut": "brouillon — non publié — 03/12/2026 : Voix des Morts (com.kuriocie.voixdesmorts, Play 0.1.25) ajoutée uniquement dans les langues de son interface en ligne et de sa fiche Play traduite (fr, de, es-ES, es-419, it, pt-BR, pt-PT, zh-CN), juste après Mon Oracle, poids 2, dans les listes Boule, Génie et Zora. Noms des listes alignés sur les titres Play (og:title) ; le nom français du catalogue jeux.* reste le repli. Zora, Oracle des animaux et Cœur : listes fr seulement (Zora en ligne = 1.9.9, interface française). Boule et Génie se font la pub partout où ils existent. France et Colombie restent exclues dans la Play Console, pas ici.",
   "regles": {
     "filtre_langue": "N'afficher que les jeux publiés dont l'interface existe déjà dans la langue du téléphone. Si la liste est vide, masquer « Plus de jeux », la carte du jour et la pub maison.",
     "auto_exclusion": "Une appli ne se propose jamais elle-même.",
     "france_colombie": "La France et la Colombie restent exclues de la diffusion Play (réglage Console). La langue française est bien promue (Belgique, Suisse, Canada, Afrique, etc.). Cette config ne filtre pas le pays.",
     "changement_sans_maj": "Une fois le JSON en ligne et les applis capables de le lire, changer ce fichier suffit : pas de nouvelle version. Les versions actuelles, qui n'ont pas encore ce lecteur, continueront d'utiliser leur catalogue en dur jusqu'à leur prochaine mise à jour.",
     "poids": "Liste déjà ordonnée. Le premier jeu est la vedette (pub maison / carte du jour). Le poids sert à une rotation pondérée si l'appli en fait une : plus le poids est haut, plus le jeu est montré souvent.",
-    "source_langues": "LANGUES_INDEX.json (Drive, 17/11/2026) + vérification des fiches Play le 23/11/2026. Cœur (Voyance Amour Couleur) est publié, contrairement à l'index du 17/11. Pince et Voix des Morts : fiches Play introuvables, donc exclus des listes.",
+    "source_langues": "LANGUES_INDEX.json (Drive, 17/11/2026) + fiches Play relues le 03/12/2026 (og:title). Cœur (Voyance Amour Couleur) est publié. Voix des Morts (com.kuriocie.voixdesmorts, 0.1.25) est publiée : interface en fr, de, es, it, pt-BR, pt-PT et zh-CN seulement (l'anglais et les autres langues du téléphone retombent sur le français). Pince : fiche Play toujours introuvable, donc exclue.",
     "listes_source": "Une appli source n'a une liste par_langue que pour les langues où SON interface est déjà traduite. Exemple : Zora, l'Oracle et le Cœur n'existent qu'en français, donc leur liste ne contient que fr. Ce n'est pas parce qu'on peut promouvoir la Boule ou le Génie dans une langue que Zora doit avoir une entrée pour cette langue.",
     "controle_avant_publication": "Avant toute mise en ligne : lancer autopromo/scripts/verifier_config.py, puis contrôler sur la page de pilotage au moins 3 langues (fr, en, une autre) et noter le résultat. Un jeu n'est proposé que dans les langues où son interface est traduite. Aucun jeu ne se propose lui-même. La Boule et le Génie doivent apparaître partout où ils existent (sauf comme source)."
   },
@@ -538,6 +538,27 @@
       ],
       "poids_defaut": 4
     },
+    "voixdesmorts": {
+      "id": "voixdesmorts",
+      "nom": "La Voix des Morts",
+      "package": "com.kuriocie.voixdesmorts",
+      "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+      "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+      "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+      "icone_locale": "assets/autopromo/voixdesmorts.png",
+      "published": true,
+      "langues": [
+        "fr",
+        "es-ES",
+        "es-419",
+        "pt-BR",
+        "de",
+        "it",
+        "pt-PT",
+        "zh-CN"
+      ],
+      "poids_defaut": 2
+    },
     "coeur": {
       "id": "coeur",
       "nom": "Voyance Amour Couleur",
@@ -586,6 +607,16 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voix des Morts",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
             "nom": "Lampe magique : Génie Voyance",
@@ -630,7 +661,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Psychic & Tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -640,7 +671,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Magic Lamp: Ask the Genie",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -652,7 +683,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Videncia y tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -660,9 +691,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voz de los Muertos",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lámpara mágica: Genio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -674,7 +715,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Videncia y tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -682,9 +723,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voz de los Muertos",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lámpara mágica: Genio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -696,7 +747,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Vidência e Tarô",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -704,9 +755,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "A Voz dos Mortos",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lâmpada mágica: Gênio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -718,7 +779,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Wahrsagen & Tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -726,9 +787,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "Die Stimme der Toten",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Wunderlampe: Dschinn",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -740,7 +811,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Tarocchi e oracolo",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -748,9 +819,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voce dei Morti",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lampada magica: Genio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -1642,7 +1723,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Vidência e Tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -1650,9 +1731,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "A Voz dos Mortos",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lâmpada mágica: Gênio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -1664,7 +1755,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Wahrsagen & Tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -1674,7 +1765,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Wunderlampe: Dschinn",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -1984,7 +2075,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: تاروت وعرافة",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2006,7 +2097,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Гадание и Таро",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2028,7 +2119,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle：占いとタロット",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2050,7 +2141,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: 점술과 타로",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2094,7 +2185,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Tarot ve Fal",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2182,12 +2273,22 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle：占卜与塔罗",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
             "poids": 4
+          },
+          {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "亡者之声",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
           },
           {
             "id": "genie",
@@ -2218,6 +2319,16 @@
             "icone_locale": "assets/autopromo/monoracle.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
             "poids": 4
+          },
+          {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voix des Morts",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
           },
           {
             "id": "zora",
@@ -2264,7 +2375,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Psychic & Tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2274,7 +2385,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Crystal Ball: Fortune Telling",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2286,7 +2397,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Videncia y tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2294,9 +2405,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voz de los Muertos",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de cristal: Videncia",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2308,7 +2429,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Videncia y tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2316,9 +2437,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voz de los Muertos",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de cristal: Videncia",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2330,7 +2461,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Vidência e Tarô",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2338,9 +2469,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "A Voz dos Mortos",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de Cristal: Vidência",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2352,7 +2493,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Wahrsagen & Tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2360,9 +2501,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "Die Stimme der Toten",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallkugel: Wahrsagen",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2374,7 +2525,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Tarocchi e oracolo",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -2382,9 +2533,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voce dei Morti",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Sfera di cristallo: Veggenza",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2406,7 +2567,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalbal: Waarsêery",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2428,7 +2589,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ክሪስታል ኳስ፡ ሟርት",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2450,7 +2611,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristal kürə: Fal",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2472,7 +2633,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Крыштальны шар: Варажба",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2494,7 +2655,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Кристална топка: Гадаене",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2516,7 +2677,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ক্রিস্টাল বল: ভাগ্যগণনা",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2538,7 +2699,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de cristall: Vidència",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2560,7 +2721,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Křišťálová koule: Věštění",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2582,7 +2743,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Krystalkugle: Spådom",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2604,7 +2765,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Κρυστάλλινη σφαίρα: Μαντεία",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2626,7 +2787,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallkuul: ennustused",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2648,7 +2809,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalezko bola: orakulua",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2670,7 +2831,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "گوی بلورین: فال و الهام",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2692,7 +2853,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallipallo: ennustukset",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2714,7 +2875,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bolang Kristal: Hula",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2736,7 +2897,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de cristal: videncia",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2758,7 +2919,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ક્રિસ્ટલ બોલ: ભવિષ્યવાણી",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2780,7 +2941,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "כדור בדולח: הגדת עתידות",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2802,7 +2963,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalna kugla: proricanje",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2824,7 +2985,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristálygömb: jóslatok",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2846,7 +3007,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Բյուրեղյա գունդ․ Գուշակություն",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2868,7 +3029,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalkúla: Spádómar",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2890,7 +3051,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ბროლის ბურთი: მკითხაობა",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2912,7 +3073,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Хрусталь шар: Бал ашу",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2934,7 +3095,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "បាល់គ្រីស្តាល់៖ ទស្សន៍ទាយ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2956,7 +3117,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ಸ್ಫಟಿಕ ಚೆಂಡು: ಭವಿಷ್ಯವಾಣಿ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -2978,7 +3139,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Хрусталь шар: Төлгө",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3000,7 +3161,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ລູກແກ້ວ: ຄຳທຳນາຍ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3022,7 +3183,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Krištolo rutulys: Būrimas",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3044,7 +3205,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristāla lode: Zīlēšana",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3066,7 +3227,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Кристална топка: Гатање",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3088,7 +3249,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ക്രിസ്റ്റൽ ബോൾ: ദർശനം",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3110,7 +3271,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Болор бөмбөлөг: Мэргэ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3132,7 +3293,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "क्रिस्टल बॉल: संकेत",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3154,7 +3315,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola Kristal: Ramalan",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3176,7 +3337,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "သလင်းလုံး: ဗေဒင်",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3198,7 +3359,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Krystallkule: Spådom",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3220,7 +3381,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "क्रिस्टल बल: सङ्केत",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3242,7 +3403,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallen bol: Orakel",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3264,7 +3425,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ਕ੍ਰਿਸਟਲ ਗੇਂਦ: ਸੰਕੇਤ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3276,7 +3437,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Vidência e Tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -3284,9 +3445,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "A Voz dos Mortos",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de Cristal: Vidência",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3298,7 +3469,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Wahrsagen & Tarot",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -3308,7 +3479,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallkugel: Wahrsagen",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3330,7 +3501,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "පළිඟු බෝලය: පේන",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3352,7 +3523,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Krištáľová guľa: Veštenie",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3374,7 +3545,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalna krogla: Vedeževanje",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3408,7 +3579,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Кристална кугла: Прорицање",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3430,7 +3601,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallkula: Spådom",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3452,7 +3623,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Mpira wa Kioo: Utabiri",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3474,7 +3645,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "பளிங்குப் பந்து: ஆரூடம்",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3496,7 +3667,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "స్ఫటిక గోళం: జోస్యం",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3518,7 +3689,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ลูกแก้วคริสตัล: ดูดวง",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3540,7 +3711,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Кришталева куля: Ворожіння",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3562,7 +3733,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "کرسٹل بال: فال بینی",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3584,7 +3755,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Quả cầu pha lê: Bói toán",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3606,7 +3777,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "水晶球：占卜",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3618,7 +3789,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Ibhola lekristalu: Ukubhula",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3630,7 +3801,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: تاروت وعرافة",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -3640,7 +3811,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "الكرة البلورية: العرافة",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3652,7 +3823,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Гадание и Таро",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -3662,7 +3833,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Хрустальный шар: Гадание",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3674,7 +3845,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle：占いとタロット",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -3684,7 +3855,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "水晶玉：占い",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3696,7 +3867,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: 점술과 타로",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -3706,7 +3877,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "수정 구슬: 점술",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3728,7 +3899,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "क्रिस्टल बॉल: भविष्यवाणी",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3740,7 +3911,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle: Tarot ve Fal",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -3750,7 +3921,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristal Küre: Fal",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3772,7 +3943,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kryształowa kula: Wróżby",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3794,7 +3965,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola Kristal: Ramalan",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3816,7 +3987,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Glob de cristal: Ghicire",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3828,7 +3999,7 @@
           {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
-            "nom": "Mon Oracle : Voyance & Tarot",
+            "nom": "Mon Oracle：占卜与塔罗",
             "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
@@ -3836,9 +4007,19 @@
             "poids": 4
           },
           {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "亡者之声",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
+          },
+          {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "水晶球：占卜",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -3864,6 +4045,16 @@
             "icone_locale": "assets/autopromo/monoracle.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
             "poids": 4
+          },
+          {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voix des Morts",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 2
           },
           {
             "id": "genie",
@@ -4030,7 +4221,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Magic Lamp: Ask the Genie",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -4040,7 +4231,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Crystal Ball: Fortune Telling",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4052,7 +4243,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lámpara mágica: Genio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -4062,7 +4253,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de cristal: Videncia",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4074,7 +4265,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lámpara mágica: Genio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -4084,7 +4275,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de cristal: Videncia",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4096,7 +4287,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lâmpada mágica: Gênio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -4106,7 +4297,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de Cristal: Vidência",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4118,7 +4309,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Wunderlampe: Dschinn",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -4128,7 +4319,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallkugel: Wahrsagen",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4140,7 +4331,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lampada magica: Genio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -4150,7 +4341,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Sfera di cristallo: Veggenza",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4172,7 +4363,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalbal: Waarsêery",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4194,7 +4385,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ክሪስታል ኳስ፡ ሟርት",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4216,7 +4407,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristal kürə: Fal",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4238,7 +4429,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Крыштальны шар: Варажба",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4260,7 +4451,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Кристална топка: Гадаене",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4282,7 +4473,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ক্রিস্টাল বল: ভাগ্যগণনা",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4304,7 +4495,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de cristall: Vidència",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4326,7 +4517,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Křišťálová koule: Věštění",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4348,7 +4539,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Krystalkugle: Spådom",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4370,7 +4561,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Κρυστάλλινη σφαίρα: Μαντεία",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4392,7 +4583,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallkuul: ennustused",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4414,7 +4605,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalezko bola: orakulua",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4436,7 +4627,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "گوی بلورین: فال و الهام",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4458,7 +4649,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallipallo: ennustukset",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4480,7 +4671,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bolang Kristal: Hula",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4502,7 +4693,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de cristal: videncia",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4524,7 +4715,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ક્રિસ્ટલ બોલ: ભવિષ્યવાણી",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4546,7 +4737,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "כדור בדולח: הגדת עתידות",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4568,7 +4759,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalna kugla: proricanje",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4590,7 +4781,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristálygömb: jóslatok",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4612,7 +4803,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Բյուրեղյա գունդ․ Գուշակություն",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4634,7 +4825,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalkúla: Spádómar",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4656,7 +4847,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ბროლის ბურთი: მკითხაობა",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4678,7 +4869,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Хрусталь шар: Бал ашу",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4700,7 +4891,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "បាល់គ្រីស្តាល់៖ ទស្សន៍ទាយ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4722,7 +4913,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ಸ್ಫಟಿಕ ಚೆಂಡು: ಭವಿಷ್ಯವಾಣಿ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4744,7 +4935,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Хрусталь шар: Төлгө",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4766,7 +4957,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ລູກແກ້ວ: ຄຳທຳນາຍ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4788,7 +4979,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Krištolo rutulys: Būrimas",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4810,7 +5001,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristāla lode: Zīlēšana",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4832,7 +5023,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Кристална топка: Гатање",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4854,7 +5045,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ക്രിസ്റ്റൽ ബോൾ: ദർശനം",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4876,7 +5067,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Болор бөмбөлөг: Мэргэ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4898,7 +5089,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "क्रिस्टल बॉल: संकेत",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4920,7 +5111,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola Kristal: Ramalan",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4942,7 +5133,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "သလင်းလုံး: ဗေဒင်",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4964,7 +5155,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Krystallkule: Spådom",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -4986,7 +5177,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "क्रिस्टल बल: सङ्केत",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5008,7 +5199,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallen bol: Orakel",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5030,7 +5221,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ਕ੍ਰਿਸਟਲ ਗੇਂਦ: ਸੰਕੇਤ",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5042,7 +5233,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Lâmpada mágica: Gênio",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -5052,7 +5243,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola de Cristal: Vidência",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5064,7 +5255,7 @@
           {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
-            "nom": "Lampe magique : Génie Voyance",
+            "nom": "Wunderlampe: Dschinn",
             "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
@@ -5074,7 +5265,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallkugel: Wahrsagen",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5096,7 +5287,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "පළිඟු බෝලය: පේන",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5118,7 +5309,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Krištáľová guľa: Veštenie",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5140,7 +5331,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristalna krogla: Vedeževanje",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5174,7 +5365,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Кристална кугла: Прорицање",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5196,7 +5387,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristallkula: Spådom",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5218,7 +5409,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Mpira wa Kioo: Utabiri",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5240,7 +5431,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "பளிங்குப் பந்து: ஆரூடம்",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5262,7 +5453,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "స్ఫటిక గోళం: జోస్యం",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5284,7 +5475,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "ลูกแก้วคริสตัล: ดูดวง",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5306,7 +5497,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Кришталева куля: Ворожіння",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5328,7 +5519,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "کرسٹل بال: فال بینی",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5350,7 +5541,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Quả cầu pha lê: Bói toán",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5372,7 +5563,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "水晶球：占卜",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5394,7 +5585,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "الكرة البلورية: العرافة",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5416,7 +5607,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Хрустальный шар: Гадание",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5438,7 +5629,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "水晶玉：占い",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5460,7 +5651,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "수정 구슬: 점술",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5482,7 +5673,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "क्रिस्टल बॉल: भविष्यवाणी",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5504,7 +5695,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kristal Küre: Fal",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5526,7 +5717,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Kryształowa kula: Wróżby",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5548,7 +5739,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Bola Kristal: Ramalan",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5570,7 +5761,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "Glob de cristal: Ghicire",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
@@ -5592,7 +5783,7 @@
           {
             "id": "boule",
             "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
+            "nom": "水晶球：占卜",
             "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
             "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
             "icone_locale": "assets/autopromo/boule.png",
