@@ -62,7 +62,7 @@
 <p>L'application peut vous présenter d'autres jeux de notre studio, notamment sur l'écran de secours quand aucune publicité Google n'est disponible. La liste est chargée depuis kuriocie23.github.io ; l'affichage et le toucher sont comptés dans des statistiques anonymes (Firebase, après votre consentement). Aucune donnée personnelle supplémentaire n'est transmise à un tiers pour cela. Un toucher vous ouvre la fiche du jeu sur Google Play.</p>
 
 <h2>3. Modération et réponses signalées</h2>
-<p>Seules les réponses signalées par l'utilisateur (bouton « Signaler cette réponse ») sont conservées pour modération, sans lien avec votre compte ni votre appareil, après suppression automatique des adresses e-mail et liens éventuels. Vos conversations ne sont pas archivées sur nos serveurs.</p>
+<p>Seules les réponses signalées par l'utilisateur (bouton « Signaler cette réponse ») sont conservées pour modération, sans lien avec votre compte ni votre appareil, après suppression automatique des adresses e-mail et liens éventuels. Sans compte Google, rien de vos conversations n'est gardé sur nos serveurs (seulement un cache technique anti-double-débit d'une durée maximale d'1 heure). Avec un compte Google (facultatif), les 200 derniers messages et un résumé par personnage sont stockés sur Cloudflare (<code>MemoireUser</code>) jusqu'à la suppression de votre compte (« Supprimer mon compte »).</p>
 <p>Par prudence, <strong>ne saisissez pas d'informations permettant de vous identifier</strong> (nom de famille, adresse, employeur, etc.).</p>
 
 <h2>4. Durée de conservation</h2>
@@ -72,7 +72,9 @@
 <li>Session invité : conservée tant que vous jouez sans compte ; désactivée lors de la fusion dans votre compte Google, puis effacée avec votre compte si vous le supprimez.</li>
 <li>Photo de la paume : non conservée (voir 2 ter).</li>
 <li>Réponses signalées par l'utilisateur : conservées pour modération, sans lien avec votre compte ni votre appareil.</li>
-<li>Historique et mémoire sur votre téléphone : jusqu'à la désinstallation de l'application.</li>
+<li>Historique et mémoire sur votre téléphone : jusqu'à la désinstallation de l'application ou la suppression de la discussion.</li>
+<li>Cache technique anti-double-débit (sans compte Google) : au maximum 1 heure sur le serveur.</li>
+<li>Mémoire synchronisée avec compte Google (<code>MemoireUser</code> sur Cloudflare : prénom, date, 200 derniers messages et résumé par personnage) : jusqu'à la suppression de votre compte via « Supprimer mon compte ».</li>
 </ul>
 
 <h2 id="suppression">5. Suppression de votre compte et vos droits</h2>
@@ -140,7 +142,7 @@
 <h2>2d. Promotion of our other games</h2>
 <p>The app may show other games from our studio, in particular on the fallback screen when no Google ad is available. The list is loaded from kuriocie23.github.io; views and taps are counted in anonymous statistics (Firebase, after your consent). No additional personal data is sent to a third party for this. A tap opens the game's page on Google Play.</p>
 <h2>3. Retention</h2>
-<p>Account, credits and purchase tokens: while your account exists, erased when you delete it (transaction data needed for accounting or anti-fraud may be kept as required by law). Device fingerprint: kept to prevent claiming the free credits several times. Guest session: kept while you play without an account; deactivated when it is merged into your Google account, and erased with your account if you delete it. Palm photo: not kept (see 2b). Only replies reported by the user are kept for moderation (not linked to your account or device). Conversations are not archived on our servers. History and memory on your phone: until you uninstall the app.</p>
+<p>Account, credits and purchase tokens: while your account exists, erased when you delete it (transaction data needed for accounting or anti-fraud may be kept as required by law). Device fingerprint: kept to prevent claiming the free credits several times. Guest session: kept while you play without an account; deactivated when it is merged into your Google account, and erased with your account if you delete it. Palm photo: not kept (see 2b). Only replies reported by the user are kept for moderation (not linked to your account or device). Without a Google account, nothing from your conversations is kept on our servers (only an anti-double-charge technical cache kept for at most 1 hour). With an optional Google account, the last 200 messages and a summary per psychic are stored on Cloudflare (<code>MemoireUser</code>) until you delete your account ("Delete my account"). History and memory on your phone: until you uninstall the app or clear the chat.</p>
 <h2 id="delete-account">4. Account deletion and your rights</h2>
 <p>In the app: <strong>Credits > Account > Delete my account</strong>. Your account and remaining credits are erased from the server (lost credits are not refundable). You can also write to us at <a href="mailto:kuriocie23@gmail.com">kuriocie23@gmail.com</a> to request account deletion or exercise your rights of access, rectification and erasure.</p>
 <h2>5. Minors</h2>
