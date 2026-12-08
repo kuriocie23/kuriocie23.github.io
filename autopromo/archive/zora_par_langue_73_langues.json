@@ -1,0 +1,3241 @@
+{
+  "jeux_zora_langues": [
+    "fr",
+    "en",
+    "es-ES",
+    "es-419",
+    "pt-BR",
+    "de",
+    "it",
+    "af",
+    "am",
+    "az",
+    "be",
+    "bg",
+    "bn",
+    "ca",
+    "cs",
+    "da",
+    "el",
+    "et",
+    "eu",
+    "fa",
+    "fi",
+    "fil",
+    "gl",
+    "gu",
+    "he",
+    "hr",
+    "hu",
+    "hy",
+    "is",
+    "ka",
+    "kk",
+    "km",
+    "kn",
+    "ky",
+    "lo",
+    "lt",
+    "lv",
+    "mk",
+    "ml",
+    "mn",
+    "mr",
+    "ms",
+    "my",
+    "nb",
+    "ne",
+    "nl",
+    "pa",
+    "pt-PT",
+    "rm",
+    "si",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "sw",
+    "ta",
+    "te",
+    "th",
+    "uk",
+    "ur",
+    "vi",
+    "zh-TW",
+    "zu",
+    "ar",
+    "ru",
+    "ja",
+    "ko",
+    "hi",
+    "tr",
+    "pl",
+    "id",
+    "ro",
+    "zh-CN"
+  ],
+  "sources_zora": {
+    "id": "zora",
+    "package": "com.zora.voyancegitane",
+    "nom": "Zora : Voyance & Tarot",
+    "published": true,
+    "par_langue": {
+      "fr": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "voixdesmorts",
+          "package": "com.kuriocie.voixdesmorts",
+          "nom": "La Voix des Morts",
+          "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_locale": "assets/autopromo/voixdesmorts.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+          "poids": 2
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Boule de cristal : Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "oracle",
+          "package": "com.kuriocie.oracle_animaux",
+          "nom": "Oracle des animaux",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/oracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/k8yUJwYV2jMHwmM1WjU2BWp_m7uIOyUM1XdEj_j4amDUkBGhbCl7IJUEtuLCfexRCSuidm8ViJZjKkU7Ua9C=s256-rw",
+          "icone_locale": "assets/autopromo/oracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.oracle_animaux",
+          "poids": 1
+        },
+        {
+          "id": "coeur",
+          "package": "com.kuriocie.coeurdescouleurs",
+          "nom": "Voyance Amour Couleur",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/coeur.png",
+          "icone_play": "https://play-lh.googleusercontent.com/AHTk8P0YZtPB3A_EZT5206mpJD9QGj6DRgP713G2GYEv3ZUncVWuPWNdapPwTs-lC3chlB22Rz1E0vefbguN=s256-rw",
+          "icone_locale": "assets/autopromo/coeur.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.coeurdescouleurs",
+          "poids": 1
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Voyance & Tarot : Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "en": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Psychic & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Magic Lamp: Ask the Genie",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Crystal Ball: Fortune Telling",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "es-ES": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Videncia y tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "voixdesmorts",
+          "package": "com.kuriocie.voixdesmorts",
+          "nom": "La Voz de los Muertos",
+          "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_locale": "assets/autopromo/voixdesmorts.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+          "poids": 2
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lámpara mágica: Genio",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Bola de cristal: Videncia",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Videncia y Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "es-419": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Videncia y tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "voixdesmorts",
+          "package": "com.kuriocie.voixdesmorts",
+          "nom": "La Voz de los Muertos",
+          "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_locale": "assets/autopromo/voixdesmorts.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+          "poids": 2
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lámpara mágica: Genio",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Bola de cristal: Videncia",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Videncia y Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "pt-BR": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Vidência e Tarô",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "voixdesmorts",
+          "package": "com.kuriocie.voixdesmorts",
+          "nom": "A Voz dos Mortos",
+          "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_locale": "assets/autopromo/voixdesmorts.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+          "poids": 2
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lâmpada mágica: Gênio",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Bola de Cristal: Vidência",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Vidência e Tarô: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "de": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Wahrsagen & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "voixdesmorts",
+          "package": "com.kuriocie.voixdesmorts",
+          "nom": "Die Stimme der Toten",
+          "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_locale": "assets/autopromo/voixdesmorts.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+          "poids": 2
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Wunderlampe: Dschinn",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristallkugel: Wahrsagen",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Wahrsager & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "it": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Tarocchi e oracolo",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "voixdesmorts",
+          "package": "com.kuriocie.voixdesmorts",
+          "nom": "La Voce dei Morti",
+          "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_locale": "assets/autopromo/voixdesmorts.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+          "poids": 2
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampada magica: Genio",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Sfera di cristallo: Veggenza",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Tarocchi: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "af": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristalbal: Waarsêery",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "am": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "ክሪስታል ኳስ፡ ሟርት",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "az": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristal kürə: Fal",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Fal və Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "be": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Крыштальны шар: Варажба",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "bg": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Кристална топка: Гадаене",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Гадаене и Таро: Нострадамус",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "bn": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "ক্রিস্টাল বল: ভাগ্যগণনা",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "ভবিষ্যৎ ও ট্যারো: নস্ত্রাদামুস",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ca": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Bola de cristall: Vidència",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Vidència i Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "cs": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Křišťálová koule: Věštění",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Věštění a Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "da": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Krystalkugle: Spådom",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Spådom & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "el": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Κρυστάλλινη σφαίρα: Μαντεία",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Μαντεία & Ταρώ: Νοστράδαμος",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "et": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristallkuul: ennustused",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Taro ja ennustus: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "eu": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristalezko bola: orakulua",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "fa": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "گوی بلورین: فال و الهام",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "فال و تاروت: نوستراداموس",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "fi": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristallipallo: ennustukset",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Ennustus & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "fil": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Bolang Kristal: Hula",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Hula at Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "gl": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Bola de cristal: videncia",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "gu": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "ક્રિસ્ટલ બોલ: ભવિષ્યવાણી",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "he": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "כדור בדולח: הגדת עתידות",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "hr": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristalna kugla: proricanje",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Gatanje i Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "hu": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristálygömb: jóslatok",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Jóslás és Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "hy": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Բյուրեղյա գունդ․ Գուշակություն",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Տարո և գուշակ: Նոստրադամուս",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "is": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristalkúla: Spádómar",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ka": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "ბროლის ბურთი: მკითხაობა",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "მკითხაობა: ნოსტრადამუსი",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "kk": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Хрусталь шар: Бал ашу",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Бал ашу және Таро: Нострадамус",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "km": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "បាល់គ្រីស្តាល់៖ ទស្សន៍ទាយ",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "kn": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "ಸ್ಫಟಿಕ ಚೆಂಡು: ಭವಿಷ್ಯವಾಣಿ",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ky": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Хрусталь шар: Төлгө",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "lo": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "ລູກແກ້ວ: ຄຳທຳນາຍ",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "lt": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Krištolo rutulys: Būrimas",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Būrimas ir Taro: Nostradamas",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "lv": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristāla lode: Zīlēšana",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Zīlēšana un Taro: Nostradams",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "mk": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Кристална топка: Гатање",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ml": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "ക്രിസ്റ്റൽ ബോൾ: ദർശനം",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "mn": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Болор бөмбөлөг: Мэргэ",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "mr": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "क्रिस्टल बॉल: संकेत",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "भविष्य व टॅरो: नॉस्त्राडेमस",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ms": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Bola Kristal: Ramalan",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Ramalan & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "my": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "သလင်းလုံး: ဗေဒင်",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "nb": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Krystallkule: Spådom",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Spådom & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ne": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "क्रिस्टल बल: सङ्केत",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "nl": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristallen bol: Orakel",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Tarot: Waarzegger Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "pa": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "ਕ੍ਰਿਸਟਲ ਗੇਂਦ: ਸੰਕੇਤ",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "pt-PT": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Vidência e Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "voixdesmorts",
+          "package": "com.kuriocie.voixdesmorts",
+          "nom": "A Voz dos Mortos",
+          "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_locale": "assets/autopromo/voixdesmorts.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+          "poids": 2
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lâmpada mágica: Gênio",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Bola de Cristal: Vidência",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Vidência e Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "rm": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Wahrsagen & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Wunderlampe: Dschinn",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristallkugel: Wahrsagen",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Wahrsager & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "si": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "පළිඟු බෝලය: පේන",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "sk": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Krištáľová guľa: Veštenie",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Veštenie a Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "sl": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristalna krogla: Vedeževanje",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Tarot, vedeževanje Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "sr": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Кристална кугла: Прорицање",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Гатање и Тарот: Нострадамус",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "sv": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristallkula: Spådom",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Spådom & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "sw": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Mpira wa Kioo: Utabiri",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Utabiri na Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ta": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "பளிங்குப் பந்து: ஆரூடம்",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "ஜோதிடம் & டாரட்: நாஸ்ட்ராடாமஸ்",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "te": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "స్ఫటిక గోళం: జోస్యం",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "th": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "ลูกแก้วคริสตัล: ดูดวง",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "ดูดวง & ไพ่ทาโรต์: นอสตราดามุส",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "uk": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Кришталева куля: Ворожіння",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Ворожіння і Таро: Нострадамус",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ur": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "کرسٹل بال: فال بینی",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "فال اور ٹیرو: ناسٹراڈیمس",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "vi": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Quả cầu pha lê: Bói toán",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Bói toán & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "zh-TW": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "水晶球：占卜",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "占卜與塔羅牌：Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "zu": [
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Ibhola lekristalu: Ukubhula",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ar": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: تاروت وعرافة",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "الكرة البلورية: العرافة",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "العرافة والتاروت: نوستراداموس",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ru": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Гадание и Таро",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Хрустальный шар: Гадание",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Гадание и Таро: Нострадамус",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ja": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle：占いとタロット",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "水晶玉：占い",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "恋愛占い・タロット：ノストラダムス",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ko": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: 점술과 타로",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "수정 구슬: 점술",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "타로 카드 운세: 노스트라다무스",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "hi": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "क्रिस्टल बॉल: भविष्यवाणी",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "भविष्य और टैरो: नास्त्रेदमस",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "tr": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle: Tarot ve Fal",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kristal Küre: Fal",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Fal ve Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "pl": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Kryształowa kula: Wróżby",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Wróżby i Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "id": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Bola Kristal: Ramalan",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Ramalan & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "ro": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle : Voyance & Tarot",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "Glob de cristal: Ghicire",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Ghicit și Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ],
+      "zh-CN": [
+        {
+          "id": "monoracle",
+          "package": "com.kuriocie.monoracle",
+          "nom": "Mon Oracle：占卜与塔罗",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/monoracle.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
+          "icone_locale": "assets/autopromo/monoracle.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
+          "poids": 4
+        },
+        {
+          "id": "voixdesmorts",
+          "package": "com.kuriocie.voixdesmorts",
+          "nom": "亡者之声",
+          "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+          "icone_locale": "assets/autopromo/voixdesmorts.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+          "poids": 2
+        },
+        {
+          "id": "genie",
+          "package": "com.kuriocie.lampe_genie",
+          "nom": "Lampe magique : Génie Voyance",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/genie.png",
+          "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
+          "icone_locale": "assets/autopromo/genie.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
+          "poids": 3
+        },
+        {
+          "id": "boule",
+          "package": "com.kuriocie.boule_voyance",
+          "nom": "水晶球：占卜",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+          "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+          "icone_locale": "assets/autopromo/boule.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
+          "poids": 3
+        },
+        {
+          "id": "nostradamus",
+          "package": "oracle2320.nostradamus_voyance",
+          "nom": "Psychic & Tarot: Nostradamus",
+          "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+          "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+          "icone_locale": "assets/autopromo/nostradamus.png",
+          "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+          "poids": 2
+        }
+      ]
+    }
+  }
+}
