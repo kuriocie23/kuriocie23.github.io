@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-04T11:18:43+01:00",
+  "updated_at": "2026-12-11T14:52:35+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -721,7 +721,7 @@
             "icone_play": "https://play-lh.googleusercontent.com/fiyptXo-sgDyc-KUXzQLjTatNNXLMrIzEqP3sJ2mLpxFbUw0l6WiVXtHixeri7qgluGufFDSjm5e1EQGsywNeg=s256-rw",
             "icone_locale": "assets/autopromo/zora.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.zora.voyancegitane",
-            "poids": 2
+            "poids": 4
           },
           {
             "id": "oracle",
