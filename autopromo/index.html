@@ -311,12 +311,15 @@
           </details>
           <div class="toolbar">
             <button class="btn" type="button" id="btnSave">Télécharger le JSON modifié</button>
+            <button class="btn" type="button" id="btnSaveOnline">Enregistrer en ligne</button>
             <button class="btn secondary" type="button" id="btnLoadRemote">Recharger config.json</button>
             <label class="btn secondary">
               Ouvrir un JSON
               <input type="file" id="fileConfig" accept="application/json,.json" hidden>
             </label>
+            <a href="#" id="forgetToken" style="font-size:12px;color:var(--muted)">Oublier le token</a>
             <span id="configMeta"></span>
+            <span id="saveStatus" style="font-size:13px;font-weight:650"></span>
           </div>
           <div class="card">
             <div class="filters">
@@ -955,6 +958,104 @@ $("fileConfig").addEventListener("change", async (ev) => {
 });
 $("source").addEventListener("change", remplirLangues);
 $("langue").addEventListener("change", rendreListe);
+function isoParisNow() {
+  const d = new Date();
+  const parts = {};
+  new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Europe/Paris",
+    year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit",
+    hourCycle: "h23",
+  }).formatToParts(d).forEach((p) => { parts[p.type] = p.value; });
+  const parisAsUtc = Date.UTC(
+    +parts.year, +parts.month - 1, +parts.day,
+    +parts.hour, +parts.minute, +parts.second
+  );
+  const utcSec = Math.floor(d.getTime() / 1000) * 1000;
+  const diffMin = Math.round((parisAsUtc - utcSec) / 60000);
+  const sign = diffMin >= 0 ? "+" : "-";
+  const abs = Math.abs(diffMin);
+  const hh = String(Math.floor(abs / 60)).padStart(2, "0");
+  const mm = String(abs % 60).padStart(2, "0");
+  return `${parts.year}-${parts.month}-${parts.day}T${parts.hour}:${parts.minute}:${parts.second}${sign}${hh}:${mm}`;
+}
+
+function utf8ToBase64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  for (let i = 0; i < bytes.length; i++) {
+    bin += String.fromCharCode(bytes[i]);
+  }
+  return btoa(bin);
+}
+
+const TOKEN_KEY = "autopromo_github_token";
+const GITHUB_CONTENTS_URL = "https://api.github.com/repos/kuriocie23/kuriocie23.github.io/contents/autopromo/config.json";
+
+$("btnSaveOnline").addEventListener("click", async () => {
+  if (!config) return;
+  let token = localStorage.getItem(TOKEN_KEY);
+  if (!token) {
+    token = prompt("Token GitHub (fine-grained, dépôt kuriocie23/kuriocie23.github.io, permission Contents: Read and write) :");
+    if (!token || !token.trim()) return;
+    token = token.trim();
+    localStorage.setItem(TOKEN_KEY, token);
+  }
+  const btn = $("btnSaveOnline");
+  const status = $("saveStatus");
+  btn.disabled = true;
+  status.style.color = "var(--muted)";
+  status.textContent = "Enregistrement…";
+  try {
+    const headers = {
+      "Authorization": "Bearer " + token,
+      "Accept": "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+    };
+    const getRes = await fetch(GITHUB_CONTENTS_URL + "?ref=main", { headers, cache: "no-store" });
+    if (!getRes.ok) {
+      const err = await getRes.json().catch(() => ({}));
+      throw new Error(err.message || ("GET HTTP " + getRes.status));
+    }
+    const getData = await getRes.json();
+    const out = { ...config, updated_at: isoParisNow() };
+    const text = JSON.stringify(out, null, 2) + "\n";
+    const putRes = await fetch(GITHUB_CONTENTS_URL, {
+      method: "PUT",
+      headers: { ...headers, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        message: "autopromo : mise à jour depuis la page",
+        content: utf8ToBase64(text),
+        sha: getData.sha,
+        branch: "main",
+      }),
+    });
+    if (!putRes.ok) {
+      const err = await putRes.json().catch(() => ({}));
+      throw new Error(err.message || ("PUT HTTP " + putRes.status));
+    }
+    dirty = false;
+    config.updated_at = out.updated_at;
+    $("configMeta").textContent = metaTexte();
+    $("configMeta").classList.remove("dirty");
+    status.style.color = "var(--ok)";
+    status.textContent = "Enregistré, en ligne d'ici 1 minute";
+  } catch (e) {
+    status.style.color = "var(--danger)";
+    status.textContent = "Erreur : " + e.message;
+  } finally {
+    btn.disabled = false;
+  }
+});
+
+$("forgetToken").addEventListener("click", (ev) => {
+  ev.preventDefault();
+  localStorage.removeItem(TOKEN_KEY);
+  const status = $("saveStatus");
+  status.style.color = "var(--muted)";
+  status.textContent = "Token oublié.";
+});
+
 $("btnSave").addEventListener("click", () => {
   if (!config) return;
   const out = { ...config };
