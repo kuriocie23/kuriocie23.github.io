@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-11T14:52:35+01:00",
+  "updated_at": "2026-12-11T15:05:29+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -701,7 +701,7 @@
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
             "icone_locale": "assets/autopromo/voixdesmorts.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
-            "poids": 2
+            "poids": 1
           },
           {
             "id": "genie",
