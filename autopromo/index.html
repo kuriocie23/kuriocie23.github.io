@@ -311,7 +311,7 @@
           </details>
           <div class="toolbar">
             <button class="btn" type="button" id="btnSave">Télécharger le JSON modifié</button>
-            <button class="btn" type="button" id="btnSaveOnline">Enregistrer en ligne</button>
+            <button class="btn secondary" type="button" id="btnSaveOnline" title="Secours si l’enregistrement automatique a échoué">Enregistrer en ligne</button>
             <button class="btn secondary" type="button" id="btnLoadRemote">Recharger config.json</button>
             <label class="btn secondary">
               Ouvrir un JSON
@@ -319,7 +319,7 @@
             </label>
             <a href="#" id="forgetToken" style="font-size:12px;color:var(--muted)">Oublier le token</a>
             <span id="configMeta"></span>
-            <span id="saveStatus" style="font-size:13px;font-weight:650"></span>
+            <span id="saveStatus" style="font-size:16px;font-weight:700"></span>
           </div>
           <div class="card">
             <div class="filters">
@@ -729,6 +729,7 @@ function setListe(arr) {
   config.sources[s].par_langue[l] = arr;
   dirty = true;
   rendreListe();
+  enregistrerEnLigne();
 }
 
 function sousTitreListe(g) {
@@ -937,15 +938,36 @@ async function chargerStatsDistant() {
   }
 }
 
+async function lireConfigGitHub(token) {
+  const headers = {
+    "Accept": "application/vnd.github.raw+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+  };
+  if (token) headers["Authorization"] = "Bearer " + token;
+  let r = await fetch(GITHUB_CONTENTS_URL + "?ref=main", { headers, cache: "no-store" });
+  if (r.status === 401 && token) {
+    delete headers["Authorization"];
+    r = await fetch(GITHUB_CONTENTS_URL + "?ref=main", { headers, cache: "no-store" });
+  }
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  return await r.json();
+}
+
 async function essayerFetch() {
+  const token = (localStorage.getItem(TOKEN_KEY) || "").replace(/[\r\n\s]+/g, "");
   try {
-    const r = await fetch("config.json", { cache: "no-store" });
-    if (!r.ok) throw new Error("HTTP " + r.status);
-    chargerObjet(await r.json(), "config.json");
+    const obj = await lireConfigGitHub(token);
+    chargerObjet(obj, "GitHub API");
   } catch (e) {
-    $("banner").className = "banner warn";
-    $("banner").textContent = "Impossible de lire config.json automatiquement (" + e.message +
-      "). Utilisez « Ouvrir un JSON » et choisissez le fichier à côté de cette page.";
+    try {
+      const r = await fetch("config.json", { cache: "no-store" });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      chargerObjet(await r.json(), "config.json");
+    } catch (e2) {
+      $("banner").className = "banner warn";
+      $("banner").textContent = "Impossible de lire config.json automatiquement (" + e2.message +
+        "). Utilisez « Ouvrir un JSON » et choisissez le fichier à côté de cette page.";
+    }
   }
   await chargerStatsDistant();
 }
@@ -992,20 +1014,51 @@ function utf8ToBase64(str) {
 const TOKEN_KEY = "autopromo_github_token";
 const GITHUB_CONTENTS_URL = "https://api.github.com/repos/kuriocie23/kuriocie23.github.io/contents/autopromo/config.json";
 
-$("btnSaveOnline").addEventListener("click", async () => {
+function heureParisHHMM() {
+  return new Intl.DateTimeFormat("fr-FR", {
+    timeZone: "Europe/Paris",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  }).format(new Date());
+}
+
+function messageErreurGitHub(status, apiMsg) {
+  if (status === 401) return "Token GitHub invalide ou expiré. Cliquez sur « Oublier le token » puis saisissez un token valide.";
+  if (status === 403) return "Accès refusé par GitHub : vérifiez que le token a la permission Contents (Read and write) sur ce dépôt.";
+  if (status === 404) return "Fichier autopromo/config.json introuvable sur GitHub.";
+  if (status === 409) return "Conflit de version sur GitHub, réessayez.";
+  return "Erreur lors de l’enregistrement" + (apiMsg ? " : " + apiMsg : " (HTTP " + status + ")") + ".";
+}
+
+let saveRunning = false;
+let savePending = false;
+
+async function enregistrerEnLigne() {
   if (!config) return;
-  let token = localStorage.getItem(TOKEN_KEY);
+  if (saveRunning) {
+    savePending = true;
+    return;
+  }
+  const status = $("saveStatus");
+  let token = (localStorage.getItem(TOKEN_KEY) || "").replace(/[\r\n\s]+/g, "");
   if (!token) {
-    token = prompt("Token GitHub (fine-grained, dépôt kuriocie23/kuriocie23.github.io, permission Contents: Read and write) :");
-    if (!token || !token.trim()) return;
-    token = token.trim();
+    const saisi = prompt("Token GitHub (fine-grained, dépôt kuriocie23/kuriocie23.github.io, permission Contents: Read and write) :");
+    if (!saisi || !saisi.trim()) {
+      status.style.color = "var(--danger)";
+      status.style.fontSize = "14px";
+      status.textContent = "Enregistrement annulé : aucun token GitHub saisi.";
+      return;
+    }
+    token = saisi.replace(/[\r\n\s]+/g, "");
     localStorage.setItem(TOKEN_KEY, token);
   }
   const btn = $("btnSaveOnline");
-  const status = $("saveStatus");
+  saveRunning = true;
   btn.disabled = true;
   status.style.color = "var(--muted)";
-  status.textContent = "Enregistrement…";
+  status.style.fontSize = "14px";
+  status.textContent = "Enregistrement en cours…";
   try {
     const headers = {
       "Authorization": "Bearer " + token,
@@ -1015,7 +1068,7 @@ $("btnSaveOnline").addEventListener("click", async () => {
     const getRes = await fetch(GITHUB_CONTENTS_URL + "?ref=main", { headers, cache: "no-store" });
     if (!getRes.ok) {
       const err = await getRes.json().catch(() => ({}));
-      throw new Error(err.message || ("GET HTTP " + getRes.status));
+      throw new Error(messageErreurGitHub(getRes.status, err.message));
     }
     const getData = await getRes.json();
     const out = { ...config, updated_at: isoParisNow() };
@@ -1032,27 +1085,38 @@ $("btnSaveOnline").addEventListener("click", async () => {
     });
     if (!putRes.ok) {
       const err = await putRes.json().catch(() => ({}));
-      throw new Error(err.message || ("PUT HTTP " + putRes.status));
+      throw new Error(messageErreurGitHub(putRes.status, err.message));
     }
-    dirty = false;
-    config.updated_at = out.updated_at;
-    $("configMeta").textContent = metaTexte();
-    $("configMeta").classList.remove("dirty");
+    const fresh = await lireConfigGitHub(token);
+    chargerObjet(fresh, "GitHub API");
     status.style.color = "var(--ok)";
-    status.textContent = "Enregistré, en ligne d'ici 1 minute";
+    status.style.fontSize = "18px";
+    status.textContent = "Enregistré à " + heureParisHHMM();
   } catch (e) {
     status.style.color = "var(--danger)";
-    status.textContent = "Erreur : " + e.message;
+    status.style.fontSize = "14px";
+    const msg = (e && e.message) ? String(e.message) : "Erreur inconnue";
+    status.textContent = /^(Token |Accès |Fichier |Conflit |Erreur )/.test(msg)
+      ? msg
+      : "Impossible de joindre GitHub : " + msg;
   } finally {
+    saveRunning = false;
     btn.disabled = false;
+    if (savePending) {
+      savePending = false;
+      enregistrerEnLigne();
+    }
   }
-});
+}
+
+$("btnSaveOnline").addEventListener("click", enregistrerEnLigne);
 
 $("forgetToken").addEventListener("click", (ev) => {
   ev.preventDefault();
   localStorage.removeItem(TOKEN_KEY);
   const status = $("saveStatus");
   status.style.color = "var(--muted)";
+  status.style.fontSize = "13px";
   status.textContent = "Token oublié.";
 });
 
