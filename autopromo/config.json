@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T16:09:46+01:00",
+  "updated_at": "2026-12-15T16:09:52+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -7172,6 +7172,16 @@
             "poids": 2
           },
           {
+            "id": "la_boule_du_voyant",
+            "package": "planetevoyance.la_boule_du_voyant",
+            "nom": "La Boule du Voyant",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/la_boule_du_voyant.png",
+            "icone_play": "https://toutes-les-applis.fr/icones/la_boule_du_voyant.png",
+            "icone_locale": "assets/autopromo/la_boule_du_voyant.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=planetevoyance.la_boule_du_voyant",
+            "poids": 2
+          },
+          {
             "id": "oracle",
             "package": "com.kuriocie.oracle_animaux",
             "nom": "Oracle des animaux",
@@ -7189,16 +7199,6 @@
             "icone_play": "https://play-lh.googleusercontent.com/AHTk8P0YZtPB3A_EZT5206mpJD9QGj6DRgP713G2GYEv3ZUncVWuPWNdapPwTs-lC3chlB22Rz1E0vefbguN=s256-rw",
             "icone_locale": "assets/autopromo/coeur.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.coeurdescouleurs",
-            "poids": 1
-          },
-          {
-            "id": "la_boule_du_voyant",
-            "package": "planetevoyance.la_boule_du_voyant",
-            "nom": "La Boule du Voyant",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/la_boule_du_voyant.png",
-            "icone_play": "https://toutes-les-applis.fr/icones/la_boule_du_voyant.png",
-            "icone_locale": "assets/autopromo/la_boule_du_voyant.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=planetevoyance.la_boule_du_voyant",
             "poids": 1
           },
           {
