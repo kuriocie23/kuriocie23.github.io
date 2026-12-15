@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T15:58:11+01:00",
+  "updated_at": "2026-12-15T15:58:45+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1175,7 +1175,7 @@
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZS7rQa08oM_2-l_MzSAb2F5orIW-AcB5L4FAteYkpbiwgX4wAsnoDWPhzvPBsjrHheflO-2hNp8rVoVRc3ULOybgr8Q1_u=s256-rw",
             "icone_locale": "assets/autopromo/monoracle.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
-            "poids": 5
+            "poids": 4
           },
           {
             "id": "genie",
