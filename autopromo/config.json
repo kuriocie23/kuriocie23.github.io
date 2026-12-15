@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T14:08:48+01:00",
+  "updated_at": "2026-12-15T14:08:53+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1168,16 +1168,6 @@
       "par_langue": {
         "fr": [
           {
-            "id": "voixdesmorts",
-            "package": "com.kuriocie.voixdesmorts",
-            "nom": "La Voix des Morts",
-            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
-            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
-            "icone_locale": "assets/autopromo/voixdesmorts.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
-            "poids": 1
-          },
-          {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
             "nom": "Mon Oracle : Voyance & Tarot",
@@ -1186,6 +1176,16 @@
             "icone_locale": "assets/autopromo/monoracle.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.monoracle",
             "poids": 4
+          },
+          {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voix des Morts",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 1
           },
           {
             "id": "genie",
