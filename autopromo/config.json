@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T16:06:21+01:00",
+  "updated_at": "2026-12-15T16:08:48+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1205,7 +1205,7 @@
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
             "icone_locale": "assets/autopromo/nostradamus.png",
             "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
-            "poids": 2
+            "poids": 3
           },
           {
             "id": "multivoyance",
