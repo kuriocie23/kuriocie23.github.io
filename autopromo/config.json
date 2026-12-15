@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T16:10:02+01:00",
+  "updated_at": "2026-12-15T16:10:11+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1238,6 +1238,16 @@
             "poids": 2
           },
           {
+            "id": "amour_voyance",
+            "package": "labonneaventure.amour_voyance",
+            "nom": "Amour Voyance",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/amour_voyance.png",
+            "icone_play": "https://toutes-les-applis.fr/icones/amour_voyance.png",
+            "icone_locale": "assets/autopromo/amour_voyance.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=labonneaventure.amour_voyance",
+            "poids": 2
+          },
+          {
             "id": "voixdesmorts",
             "package": "com.kuriocie.voixdesmorts",
             "nom": "La Voix des Morts",
@@ -1265,16 +1275,6 @@
             "icone_play": "https://toutes-les-applis.fr/icones/amour_voyance_couleur.png",
             "icone_locale": "assets/autopromo/amour_voyance_couleur.png",
             "lien_play": "https://play.google.com/store/apps/details?id=planetevoyance.amour_voyance_couleur",
-            "poids": 1
-          },
-          {
-            "id": "amour_voyance",
-            "package": "labonneaventure.amour_voyance",
-            "nom": "Amour Voyance",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/amour_voyance.png",
-            "icone_play": "https://toutes-les-applis.fr/icones/amour_voyance.png",
-            "icone_locale": "assets/autopromo/amour_voyance.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=labonneaventure.amour_voyance",
             "poids": 1
           },
           {
