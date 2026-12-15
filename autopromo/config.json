@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T16:08:48+01:00",
+  "updated_at": "2026-12-15T16:08:55+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1208,6 +1208,16 @@
             "poids": 3
           },
           {
+            "id": "la_boule_du_voyant",
+            "package": "planetevoyance.la_boule_du_voyant",
+            "nom": "La Boule du Voyant",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/la_boule_du_voyant.png",
+            "icone_play": "https://toutes-les-applis.fr/icones/la_boule_du_voyant.png",
+            "icone_locale": "assets/autopromo/la_boule_du_voyant.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=planetevoyance.la_boule_du_voyant",
+            "poids": 3
+          },
+          {
             "id": "multivoyance",
             "package": "oracle2320.multivoyance",
             "nom": "Nostradamus Multi Voyance",
@@ -1215,6 +1225,16 @@
             "icone_play": "https://toutes-les-applis.fr/icones/multivoyance.png",
             "icone_locale": "assets/autopromo/multivoyance.png",
             "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.multivoyance",
+            "poids": 2
+          },
+          {
+            "id": "coeur",
+            "package": "com.kuriocie.coeurdescouleurs",
+            "nom": "Voyance Amour Couleur",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/coeur.png",
+            "icone_play": "https://play-lh.googleusercontent.com/AHTk8P0YZtPB3A_EZT5206mpJD9QGj6DRgP713G2GYEv3ZUncVWuPWNdapPwTs-lC3chlB22Rz1E0vefbguN=s256-rw",
+            "icone_locale": "assets/autopromo/coeur.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.coeurdescouleurs",
             "poids": 2
           },
           {
@@ -1235,26 +1255,6 @@
             "icone_play": "https://play-lh.googleusercontent.com/k8yUJwYV2jMHwmM1WjU2BWp_m7uIOyUM1XdEj_j4amDUkBGhbCl7IJUEtuLCfexRCSuidm8ViJZjKkU7Ua9C=s256-rw",
             "icone_locale": "assets/autopromo/oracle.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.oracle_animaux",
-            "poids": 1
-          },
-          {
-            "id": "coeur",
-            "package": "com.kuriocie.coeurdescouleurs",
-            "nom": "Voyance Amour Couleur",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/coeur.png",
-            "icone_play": "https://play-lh.googleusercontent.com/AHTk8P0YZtPB3A_EZT5206mpJD9QGj6DRgP713G2GYEv3ZUncVWuPWNdapPwTs-lC3chlB22Rz1E0vefbguN=s256-rw",
-            "icone_locale": "assets/autopromo/coeur.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.coeurdescouleurs",
-            "poids": 1
-          },
-          {
-            "id": "la_boule_du_voyant",
-            "package": "planetevoyance.la_boule_du_voyant",
-            "nom": "La Boule du Voyant",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/la_boule_du_voyant.png",
-            "icone_play": "https://toutes-les-applis.fr/icones/la_boule_du_voyant.png",
-            "icone_locale": "assets/autopromo/la_boule_du_voyant.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=planetevoyance.la_boule_du_voyant",
             "poids": 1
           },
           {
