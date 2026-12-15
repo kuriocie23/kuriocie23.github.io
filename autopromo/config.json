@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T16:03:42+01:00",
+  "updated_at": "2026-12-15T16:05:38+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -7132,16 +7132,6 @@
             "poids": 4
           },
           {
-            "id": "boule",
-            "package": "com.kuriocie.boule_voyance",
-            "nom": "Boule de cristal : Voyance",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
-            "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
-            "icone_locale": "assets/autopromo/boule.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
-            "poids": 3
-          },
-          {
             "id": "zora",
             "package": "com.zora.voyancegitane",
             "nom": "Zora : Voyance & Tarot",
@@ -7149,6 +7139,16 @@
             "icone_play": "https://play-lh.googleusercontent.com/fiyptXo-sgDyc-KUXzQLjTatNNXLMrIzEqP3sJ2mLpxFbUw0l6WiVXtHixeri7qgluGufFDSjm5e1EQGsywNeg=s256-rw",
             "icone_locale": "assets/autopromo/zora.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.zora.voyancegitane",
+            "poids": 4
+          },
+          {
+            "id": "boule",
+            "package": "com.kuriocie.boule_voyance",
+            "nom": "Boule de cristal : Voyance",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/boule.png",
+            "icone_play": "https://play-lh.googleusercontent.com/KJBFl5vMSAZaKKDmFjn8n2CYM9mCsE7CCPuzQMtw4NbEI586clphxgRtNOKAf7IzQWb2-PvzQrT8PX5kDFR17A=s256-rw",
+            "icone_locale": "assets/autopromo/boule.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.boule_voyance",
             "poids": 3
           },
           {
