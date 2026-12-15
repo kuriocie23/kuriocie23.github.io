@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T16:08:59+01:00",
+  "updated_at": "2026-12-15T16:09:30+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1168,6 +1168,16 @@
       "par_langue": {
         "fr": [
           {
+            "id": "nostradamus",
+            "package": "oracle2320.nostradamus_voyance",
+            "nom": "Voyance & Tarot : Nostradamus",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+            "icone_locale": "assets/autopromo/nostradamus.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+            "poids": 4
+          },
+          {
             "id": "genie",
             "package": "com.kuriocie.lampe_genie",
             "nom": "Lampe magique : Génie Voyance",
@@ -1185,16 +1195,6 @@
             "icone_play": "https://play-lh.googleusercontent.com/fiyptXo-sgDyc-KUXzQLjTatNNXLMrIzEqP3sJ2mLpxFbUw0l6WiVXtHixeri7qgluGufFDSjm5e1EQGsywNeg=s256-rw",
             "icone_locale": "assets/autopromo/zora.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.zora.voyancegitane",
-            "poids": 3
-          },
-          {
-            "id": "nostradamus",
-            "package": "oracle2320.nostradamus_voyance",
-            "nom": "Voyance & Tarot : Nostradamus",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
-            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
-            "icone_locale": "assets/autopromo/nostradamus.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
             "poids": 3
           },
           {
