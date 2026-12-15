@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T16:09:33+01:00",
+  "updated_at": "2026-12-15T16:09:46+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1185,7 +1185,7 @@
             "icone_play": "https://toutes-les-applis.fr/icones/la_boule_du_voyant.png",
             "icone_locale": "assets/autopromo/la_boule_du_voyant.png",
             "lien_play": "https://play.google.com/store/apps/details?id=planetevoyance.la_boule_du_voyant",
-            "poids": 3
+            "poids": 4
           },
           {
             "id": "genie",
