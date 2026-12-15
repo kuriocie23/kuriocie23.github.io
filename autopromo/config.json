@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T14:09:32+01:00",
+  "updated_at": "2026-12-15T14:09:37+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1325,7 +1325,7 @@
             "icone_play": "https://toutes-les-applis.fr/icones/multivoyance.png",
             "icone_locale": "assets/autopromo/multivoyance.png",
             "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.multivoyance",
-            "poids": 2
+            "poids": 1
           },
           {
             "id": "talismans",
