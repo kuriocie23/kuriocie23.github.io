@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T16:09:52+01:00",
+  "updated_at": "2026-12-15T16:09:57+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -7142,6 +7142,26 @@
             "poids": 3
           },
           {
+            "id": "nostradamus",
+            "package": "oracle2320.nostradamus_voyance",
+            "nom": "Voyance & Tarot : Nostradamus",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+            "icone_locale": "assets/autopromo/nostradamus.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+            "poids": 3
+          },
+          {
+            "id": "la_boule_du_voyant",
+            "package": "planetevoyance.la_boule_du_voyant",
+            "nom": "La Boule du Voyant",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/la_boule_du_voyant.png",
+            "icone_play": "https://toutes-les-applis.fr/icones/la_boule_du_voyant.png",
+            "icone_locale": "assets/autopromo/la_boule_du_voyant.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=planetevoyance.la_boule_du_voyant",
+            "poids": 3
+          },
+          {
             "id": "zora",
             "package": "com.zora.voyancegitane",
             "nom": "Zora : Voyance & Tarot",
@@ -7159,26 +7179,6 @@
             "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
             "icone_locale": "assets/autopromo/voixdesmorts.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
-            "poids": 2
-          },
-          {
-            "id": "nostradamus",
-            "package": "oracle2320.nostradamus_voyance",
-            "nom": "Voyance & Tarot : Nostradamus",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
-            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
-            "icone_locale": "assets/autopromo/nostradamus.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
-            "poids": 2
-          },
-          {
-            "id": "la_boule_du_voyant",
-            "package": "planetevoyance.la_boule_du_voyant",
-            "nom": "La Boule du Voyant",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/la_boule_du_voyant.png",
-            "icone_play": "https://toutes-les-applis.fr/icones/la_boule_du_voyant.png",
-            "icone_locale": "assets/autopromo/la_boule_du_voyant.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=planetevoyance.la_boule_du_voyant",
             "poids": 2
           },
           {
