@@ -503,29 +503,41 @@
       .preview { position: static; }
     }
     @media (max-width: 640px) {
-      .head { padding: 8px 14px 12px; }
-      .head-left { gap: 10px; width: 100%; justify-content: space-between; }
-      .head-right { width: 100%; justify-content: space-between; }
+      .head { padding: 10px 14px; gap: 8px; }
+      .head-left { display: contents; }
+      .brand { order: 1; padding: 0; }
+      .head-right { order: 2; width: auto; }
+      nav { order: 3; width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); }
+      nav button { text-align: center; padding: 6px 8px; }
       .wrap { padding: 16px 14px 48px; }
       .card { padding: 14px; }
       .kpis { grid-template-columns: 1fr; }
       .kpi { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
       .kpi .val { font-size: 24px; }
       ol.jeux li {
-        grid-template-columns: 26px 42px minmax(0, 1fr);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px 12px;
         padding: 12px;
       }
+      ol.jeux li .game-info {
+        flex: 1 1 calc(100% - 104px);
+        min-width: 0;
+      }
       ol.jeux li .poids-wrap {
-        grid-column: 1 / 4;
+        flex: 1 1 auto;
         flex-direction: row;
         align-items: center;
-        justify-content: space-between;
-        padding-top: 8px;
+        justify-content: flex-start;
+        gap: 8px;
+        padding-top: 10px;
         border-top: 1px dashed var(--line);
       }
       ol.jeux li .arrow {
-        grid-column: 1 / 4;
-        justify-content: flex-end;
+        flex: none;
+        padding-top: 10px;
+        border-top: 1px dashed var(--line);
       }
       .qui { min-width: 140px; }
     }
@@ -1062,7 +1074,7 @@ function rendreListe() {
   const parts = calculerParts(games);
   const nomSource = (config.sources[s] && config.sources[s].nom) || nomCourt(s);
   $("listTitle").textContent = nomSource + " · " + nomLangue(l);
-  $("listSub").textContent = "Langue " + nomLangue(l) + " (" + l + "). Chaque jeu est tiré au hasard selon son poids pour la pub maison (part = poids ÷ total). La liste est triée par part d’affichage. " + nomCourt(s) + " n’est jamais montré.";
+  $("listSub").textContent = "Langue " + nomLangue(l) + " (" + l + "). Chaque jeu est tiré au hasard selon son poids pour la pub maison (part = poids ÷ total). La liste est triée par part d’affichage. " + nomCourt(s) + " n’apparaît jamais dans sa propre liste.";
 
   const ol = $("liste");
   ol.innerHTML = "";
