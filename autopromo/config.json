@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T14:11:04+01:00",
+  "updated_at": "2026-12-15T14:26:25+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1168,16 +1168,6 @@
       "par_langue": {
         "fr": [
           {
-            "id": "voixdesmorts",
-            "package": "com.kuriocie.voixdesmorts",
-            "nom": "La Voix des Morts",
-            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
-            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
-            "icone_locale": "assets/autopromo/voixdesmorts.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
-            "poids": 1
-          },
-          {
             "id": "monoracle",
             "package": "com.kuriocie.monoracle",
             "nom": "Mon Oracle : Voyance & Tarot",
@@ -1195,7 +1185,7 @@
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
-            "poids": 3
+            "poids": 4
           },
           {
             "id": "zora",
@@ -1206,6 +1196,36 @@
             "icone_locale": "assets/autopromo/zora.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.zora.voyancegitane",
             "poids": 3
+          },
+          {
+            "id": "nostradamus",
+            "package": "oracle2320.nostradamus_voyance",
+            "nom": "Voyance & Tarot : Nostradamus",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
+            "icone_locale": "assets/autopromo/nostradamus.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
+            "poids": 2
+          },
+          {
+            "id": "multivoyance",
+            "package": "oracle2320.multivoyance",
+            "nom": "Nostradamus Multi Voyance",
+            "icone": "https://kuriocie23.github.io/autopromo/icons/multivoyance.png",
+            "icone_play": "https://toutes-les-applis.fr/icones/multivoyance.png",
+            "icone_locale": "assets/autopromo/multivoyance.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.multivoyance",
+            "poids": 2
+          },
+          {
+            "id": "voixdesmorts",
+            "package": "com.kuriocie.voixdesmorts",
+            "nom": "La Voix des Morts",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecpha_cbQvpLIxY_l3nluBgWk6w7MP-cpWeVqwxw7ZU-cwGvhx0YjSW4_dUPyR_ygahpkLLpHWvjIaJdMwxcsLstS-nsZ38w=s256-rw",
+            "icone_locale": "assets/autopromo/voixdesmorts.png",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.voixdesmorts",
+            "poids": 1
           },
           {
             "id": "oracle",
@@ -1226,16 +1246,6 @@
             "icone_locale": "assets/autopromo/coeur.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.coeurdescouleurs",
             "poids": 1
-          },
-          {
-            "id": "nostradamus",
-            "package": "oracle2320.nostradamus_voyance",
-            "nom": "Voyance & Tarot : Nostradamus",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/nostradamus.png",
-            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphYdQNd-y9vXWL86qfbY5R36_hiCBLFgO6yoOurZg3d6x2Oc8zFBZLIvar13K4_dxOym2-rdrZr5PzXW6tuNcE3TkDmXUA=s256-rw",
-            "icone_locale": "assets/autopromo/nostradamus.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.nostradamus_voyance",
-            "poids": 2
           },
           {
             "id": "la_boule_du_voyant",
@@ -1316,16 +1326,6 @@
             "icone_locale": "assets/autopromo/esmeralda.png",
             "lien_play": "https://play.google.com/store/apps/details?id=planetevoyance.esmeralda",
             "poids": 1
-          },
-          {
-            "id": "multivoyance",
-            "package": "oracle2320.multivoyance",
-            "nom": "Nostradamus Multi Voyance",
-            "icone": "https://kuriocie23.github.io/autopromo/icons/multivoyance.png",
-            "icone_play": "https://toutes-les-applis.fr/icones/multivoyance.png",
-            "icone_locale": "assets/autopromo/multivoyance.png",
-            "lien_play": "https://play.google.com/store/apps/details?id=oracle2320.multivoyance",
-            "poids": 2
           },
           {
             "id": "talismans",
