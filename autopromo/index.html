@@ -1027,9 +1027,11 @@ function setListe(arr, options = {}) {
   const l = $("langue").value;
   const sorted = options.keepOrder ? arr.slice() : trierParPoids(arr);
   config.sources[s].par_langue[l] = sorted;
+  config.updated_at = new Date().toISOString();
+  lastLocalEditAt = Date.now();
   dirty = true;
   rendreListe();
-  enregistrerEnLigne();
+  planifierEnregistrement();
 }
 
 function sousTitreListe(g) {
@@ -1329,25 +1331,50 @@ async function lireConfigGitHub() {
   return await r.json();
 }
 
-async function essayerFetch() {
+function peutAppliquerConfigDistante(obj, force) {
+  if (!obj || !obj.sources) return false;
+  if (!config) return true;
+  if (saveRunning || savePending || saveTimer) return false;
+  const now = Date.now();
+  if (now - lastLocalEditAt < 120000) return false;
+  if (lastSaveAt && (now - lastSaveAt < 120000)) return false;
+  const remoteTs = Date.parse(obj.updated_at || "");
+  const localTs = Date.parse(lastSaveUpdatedAt || config.updated_at || "");
+  if (!Number.isNaN(remoteTs) && !Number.isNaN(localTs) && remoteTs <= localTs) {
+    return false;
+  }
+  return force || (!Number.isNaN(remoteTs) && (Number.isNaN(localTs) || remoteTs > localTs));
+}
+
+async function essayerFetch(force = false) {
+  if (!force && config && (saveRunning || savePending || saveTimer || (Date.now() - lastLocalEditAt < 120000))) {
+    return;
+  }
   try {
     const obj = await lireConfigGitHub();
-    chargerObjet(obj, "GitHub API");
+    if (peutAppliquerConfigDistante(obj, force)) {
+      chargerObjet(obj, "GitHub API");
+    }
   } catch (e) {
     try {
       const r = await fetch("config.json?_=" + Date.now(), { cache: "no-store" });
       if (!r.ok) throw new Error("HTTP " + r.status);
-      chargerObjet(await r.json(), "config.json");
+      const obj = await r.json();
+      if (peutAppliquerConfigDistante(obj, force)) {
+        chargerObjet(obj, "config.json");
+      }
     } catch (e2) {
-      $("banner").className = "banner warn";
-      $("banner").textContent = "Impossible de lire config.json automatiquement (" + e2.message +
-        "). Utilisez « Importer JSON » et choisissez le fichier à côté de cette page.";
+      if (!config) {
+        $("banner").className = "banner warn";
+        $("banner").textContent = "Impossible de lire config.json automatiquement (" + e2.message +
+          "). Utilisez « Importer JSON » et choisissez le fichier à côté de cette page.";
+      }
     }
   }
   await chargerStatsDistant();
 }
 
-$("btnLoadRemote").addEventListener("click", essayerFetch);
+$("btnLoadRemote").addEventListener("click", () => essayerFetch(true));
 $("fileConfig").addEventListener("change", async (ev) => {
   const f = ev.target.files[0];
   if (!f) return;
@@ -1375,16 +1402,35 @@ function setSavePill(state, text) {
   txt.textContent = text;
 }
 
+let lastLocalEditAt = 0;
+let lastSaveAt = 0;
+let lastSaveUpdatedAt = "";
 let saveRunning = false;
 let savePending = false;
+let saveTimer = null;
+
+function planifierEnregistrement() {
+  if (saveTimer) clearTimeout(saveTimer);
+  setSavePill("is-saving", "Enregistrement…");
+  saveTimer = setTimeout(() => {
+    saveTimer = null;
+    enregistrerEnLigne();
+  }, 220);
+}
 
 async function enregistrerEnLigne() {
   if (!config) return;
+  if (saveTimer) {
+    clearTimeout(saveTimer);
+    saveTimer = null;
+  }
   if (saveRunning) {
     savePending = true;
     return;
   }
   const btn = $("btnSaveOnline");
+  const saveStartedAt = Date.now();
+  const sentUpdatedAt = config.updated_at || new Date().toISOString();
   saveRunning = true;
   btn.disabled = true;
   setSavePill("is-saving", "Enregistrement…");
@@ -1398,15 +1444,18 @@ async function enregistrerEnLigne() {
     if (!res.ok) {
       throw new Error(data.erreur || ("Erreur lors de l’enregistrement (HTTP " + res.status + ")."));
     }
-    try {
-      const fresh = await lireConfigGitHub();
-      if (fresh && fresh.sources) {
-        chargerObjet(fresh, "GitHub API");
-      }
-    } catch (_) {
+    if (!savePending && lastLocalEditAt <= saveStartedAt) {
       dirty = false;
+      lastSaveAt = Date.now();
+      lastSaveUpdatedAt = (data && data.updated_at) || sentUpdatedAt;
+      config.updated_at = lastSaveUpdatedAt;
+      const meta = $("configMeta");
+      if (meta) {
+        meta.textContent = metaTexte();
+        meta.classList.remove("dirty");
+      }
+      setSavePill("is-ok", "Enregistré · " + heureParisHHMM());
     }
-    setSavePill("is-ok", "Enregistré · " + heureParisHHMM());
   } catch (e) {
     const msg = (e && e.message) ? String(e.message) : "Erreur inconnue";
     setSavePill("is-error", msg.startsWith("Failed to fetch")
