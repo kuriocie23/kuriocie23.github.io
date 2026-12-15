@@ -1,7 +1,7 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-15T14:26:25+01:00",
+  "updated_at": "2026-12-15T14:26:46+01:00",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
@@ -1185,7 +1185,7 @@
             "icone_play": "https://play-lh.googleusercontent.com/chAVnJQBjiy-Oubj5IiDPLGGwVXb9pHAbbhJEfkklsWohx6eeOMWLew4zNlyQcQekzNlEO7lBJ_SIYOClbBxeQ=s256-rw",
             "icone_locale": "assets/autopromo/genie.png",
             "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.lampe_genie",
-            "poids": 4
+            "poids": 3
           },
           {
             "id": "zora",
