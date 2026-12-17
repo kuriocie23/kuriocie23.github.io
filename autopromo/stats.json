@@ -1,11 +1,11 @@
 {
-  "periode": "2020-01-01 → 2026-12-16",
+  "periode": "2020-01-01 → 2026-12-17",
   "source": "API Google Analytics Data (GA4), projet Firebase kuriocie-jeux",
   "evenements": [
     "cross_promo_view",
     "cross_promo_click"
   ],
-  "genere_le": "2026-12-16 17:37 CET",
+  "genere_le": "2026-12-17 13:14 CET",
   "ventile": true,
   "lignes": [
     {
@@ -13,7 +13,7 @@
       "jeu_cible": "(non renseigné)",
       "langue": "fr",
       "emplacement": "",
-      "vues": 10919,
+      "vues": 11814,
       "clics": 0
     },
     {
@@ -21,15 +21,15 @@
       "jeu_cible": "(non renseigné)",
       "langue": "(non renseigné)",
       "emplacement": "",
-      "vues": 10725,
-      "clics": 1212
+      "vues": 10856,
+      "clics": 1240
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "(non renseigné)",
       "langue": "pt-BR",
       "emplacement": "",
-      "vues": 1569,
+      "vues": 1707,
       "clics": 0
     },
     {
@@ -37,7 +37,7 @@
       "jeu_cible": "(non renseigné)",
       "langue": "es-419",
       "emplacement": "",
-      "vues": 787,
+      "vues": 799,
       "clics": 0
     },
     {
@@ -45,7 +45,7 @@
       "jeu_cible": "(non renseigné)",
       "langue": "en",
       "emplacement": "",
-      "vues": 642,
+      "vues": 701,
       "clics": 0
     },
     {
@@ -53,39 +53,39 @@
       "jeu_cible": "boule",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 281,
-      "clics": 54
+      "vues": 300,
+      "clics": 51
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "zora",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 281,
-      "clics": 29
+      "vues": 300,
+      "clics": 36
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "coeur",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 281,
-      "clics": 19
+      "vues": 300,
+      "clics": 24
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "oracle",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 281,
-      "clics": 12
+      "vues": 300,
+      "clics": 18
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "(non renseigné)",
       "langue": "it",
       "emplacement": "",
-      "vues": 185,
+      "vues": 196,
       "clics": 0
     },
     {
@@ -93,23 +93,23 @@
       "jeu_cible": "coeur",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 126,
-      "clics": 2
+      "vues": 137,
+      "clics": 6
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "zora",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 126,
-      "clics": 2
+      "vues": 137,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 126,
+      "vues": 137,
       "clics": 0
     },
     {
@@ -117,7 +117,7 @@
       "jeu_cible": "oracle",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 126,
+      "vues": 137,
       "clics": 0
     },
     {
@@ -125,7 +125,7 @@
       "jeu_cible": "(non renseigné)",
       "langue": "pt-PT",
       "emplacement": "",
-      "vues": 121,
+      "vues": 132,
       "clics": 0
     },
     {
@@ -133,7 +133,7 @@
       "jeu_cible": "monoracle",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 97,
+      "vues": 119,
       "clics": 5
     },
     {
@@ -141,23 +141,23 @@
       "jeu_cible": "voixdesmorts",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 95,
-      "clics": 7
+      "vues": 116,
+      "clics": 8
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "nostradamus",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 86,
-      "clics": 4
+      "vues": 105,
+      "clics": 6
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "(non renseigné)",
       "langue": "ko",
       "emplacement": "",
-      "vues": 86,
+      "vues": 96,
       "clics": 0
     },
     {
@@ -165,31 +165,39 @@
       "jeu_cible": "boule",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 84,
-      "clics": 28
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "de",
-      "emplacement": "",
-      "vues": 82,
-      "clics": 0
+      "vues": 95,
+      "clics": 32
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "monoracle",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 75,
-      "clics": 4
+      "vues": 84,
+      "clics": 9
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "hu",
+      "emplacement": "",
+      "vues": 80,
+      "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "voixdesmorts",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 66,
+      "vues": 73,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "de",
+      "emplacement": "",
+      "vues": 68,
       "clics": 0
     },
     {
@@ -197,23 +205,23 @@
       "jeu_cible": "boule",
       "langue": "fr",
       "emplacement": "plus_de_jeux",
-      "vues": 54,
-      "clics": 6
+      "vues": 64,
+      "clics": 12
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "coeur",
       "langue": "fr",
       "emplacement": "plus_de_jeux",
-      "vues": 54,
-      "clics": 6
+      "vues": 64,
+      "clics": 12
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "zora",
       "langue": "fr",
       "emplacement": "plus_de_jeux",
-      "vues": 54,
+      "vues": 64,
       "clics": 5
     },
     {
@@ -221,39 +229,31 @@
       "jeu_cible": "oracle",
       "langue": "fr",
       "emplacement": "plus_de_jeux",
-      "vues": 54,
-      "clics": 0
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "hu",
-      "emplacement": "",
-      "vues": 47,
-      "clics": 0
+      "vues": 64,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "pt-BR",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 44,
-      "clics": 0
+      "vues": 57,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "sphinx_voyance",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 39,
-      "clics": 2
+      "vues": 57,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "amour_voyance",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 39,
+      "vues": 57,
       "clics": 0
     },
     {
@@ -261,7 +261,7 @@
       "jeu_cible": "amour_voyance_couleur",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 39,
+      "vues": 57,
       "clics": 0
     },
     {
@@ -269,7 +269,7 @@
       "jeu_cible": "amour_voyance_symbole",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 39,
+      "vues": 57,
       "clics": 0
     },
     {
@@ -277,7 +277,7 @@
       "jeu_cible": "esmeralda",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 39,
+      "vues": 57,
       "clics": 0
     },
     {
@@ -285,15 +285,7 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 39,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal_magique",
-      "langue": "fr",
-      "emplacement": "reviens_demain",
-      "vues": 39,
+      "vues": 57,
       "clics": 0
     },
     {
@@ -301,7 +293,7 @@
       "jeu_cible": "la_boule_du_voyant",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 39,
+      "vues": 57,
       "clics": 0
     },
     {
@@ -309,7 +301,7 @@
       "jeu_cible": "multivoyance",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 39,
+      "vues": 57,
       "clics": 0
     },
     {
@@ -317,7 +309,15 @@
       "jeu_cible": "talismans",
       "langue": "fr",
       "emplacement": "reviens_demain",
-      "vues": 39,
+      "vues": 57,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "pt-BR",
+      "emplacement": "reviens_demain",
+      "vues": 50,
       "clics": 0
     },
     {
@@ -325,23 +325,39 @@
       "jeu_cible": "boule",
       "langue": "es-419",
       "emplacement": "reviens_demain",
-      "vues": 29,
-      "clics": 24
+      "vues": 49,
+      "clics": 31
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "genie",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 33,
+      "clics": 16
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "boule",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 33,
+      "clics": 8
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "zora",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 33,
+      "clics": 0
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "(non renseigné)",
       "langue": "ar",
       "emplacement": "",
-      "vues": 29,
-      "clics": 0
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "fa",
-      "emplacement": "",
-      "vues": 24,
+      "vues": 31,
       "clics": 0
     },
     {
@@ -349,7 +365,7 @@
       "jeu_cible": "monoracle",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 24,
+      "vues": 31,
       "clics": 0
     },
     {
@@ -357,23 +373,23 @@
       "jeu_cible": "voixdesmorts",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 22,
-      "clics": 6
+      "vues": 28,
+      "clics": 9
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 28,
+      "clics": 8
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "(non renseigné)",
-      "langue": "mk",
+      "langue": "ro",
       "emplacement": "",
-      "vues": 22,
-      "clics": 0
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "sr",
-      "emplacement": "",
-      "vues": 22,
+      "vues": 28,
       "clics": 0
     },
     {
@@ -381,7 +397,23 @@
       "jeu_cible": "nostradamus",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 22,
+      "vues": 28,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "fa",
+      "emplacement": "",
+      "vues": 26,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "voixdesmorts",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 25,
       "clics": 0
     },
     {
@@ -389,31 +421,39 @@
       "jeu_cible": "la_boule_de_cristal_magique",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 21,
-      "clics": 17
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "pt-BR",
-      "emplacement": "reviens_demain",
-      "vues": 21,
-      "clics": 2
+      "vues": 23,
+      "clics": 5
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "multivoyance",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 21,
-      "clics": 2
+      "vues": 23,
+      "clics": 3
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "mk",
+      "emplacement": "",
+      "vues": 23,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "sr",
+      "emplacement": "",
+      "vues": 23,
+      "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "amour_voyance",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 21,
+      "vues": 23,
       "clics": 0
     },
     {
@@ -421,7 +461,7 @@
       "jeu_cible": "amour_voyance_couleur",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 21,
+      "vues": 23,
       "clics": 0
     },
     {
@@ -429,7 +469,7 @@
       "jeu_cible": "amour_voyance_symbole",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 21,
+      "vues": 23,
       "clics": 0
     },
     {
@@ -437,7 +477,7 @@
       "jeu_cible": "esmeralda",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 21,
+      "vues": 23,
       "clics": 0
     },
     {
@@ -445,7 +485,15 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 21,
+      "vues": 23,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "pt-BR",
+      "emplacement": "reviens_demain",
+      "vues": 23,
       "clics": 0
     },
     {
@@ -453,7 +501,7 @@
       "jeu_cible": "sphinx_voyance",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 21,
+      "vues": 23,
       "clics": 0
     },
     {
@@ -461,16 +509,24 @@
       "jeu_cible": "talismans",
       "langue": "pt-BR",
       "emplacement": "reviens_demain",
-      "vues": 21,
+      "vues": 23,
       "clics": 0
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "monoracle",
+      "jeu_cible": "boule",
+      "langue": "pt-BR",
+      "emplacement": "plus_de_jeux",
+      "vues": 22,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
       "langue": "es-419",
-      "emplacement": "reviens_demain",
+      "emplacement": "plus_de_jeux",
       "vues": 20,
-      "clics": 7
+      "clics": 6
     },
     {
       "jeu_source": "boule",
@@ -481,43 +537,75 @@
       "clics": 0
     },
     {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "ro",
-      "emplacement": "",
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
+      "vues": 19,
+      "clics": 8
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 19,
+      "clics": 6
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 19,
+      "clics": 5
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
+      "vues": 19,
+      "clics": 3
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
       "vues": 19,
       "clics": 0
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "pt-BR",
-      "emplacement": "plus_de_jeux",
-      "vues": 18,
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
+      "vues": 19,
       "clics": 0
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "voixdesmorts",
-      "langue": "es-419",
+      "jeu_cible": "esmeralda",
+      "langue": "tr",
       "emplacement": "reviens_demain",
-      "vues": 18,
+      "vues": 19,
       "clics": 0
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "en",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "tr",
       "emplacement": "reviens_demain",
-      "vues": 17,
-      "clics": 10
+      "vues": 19,
+      "clics": 0
     },
     {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "bg",
-      "emplacement": "",
-      "vues": 17,
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
+      "vues": 19,
       "clics": 0
     },
     {
@@ -525,64 +613,144 @@
       "jeu_cible": "monoracle",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 16,
+      "vues": 19,
       "clics": 0
     },
     {
-      "jeu_source": "monoracle",
-      "jeu_cible": "boule",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 15,
-      "clics": 7
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
+      "vues": 19,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "multivoyance",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
+      "vues": 19,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
+      "vues": 19,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "sphinx_voyance",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
+      "vues": 19,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "talismans",
+      "langue": "tr",
+      "emplacement": "reviens_demain",
+      "vues": 19,
+      "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
-      "langue": "es-419",
-      "emplacement": "plus_de_jeux",
-      "vues": 15,
-      "clics": 4
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "genie",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 15,
-      "clics": 4
+      "langue": "en",
+      "emplacement": "reviens_demain",
+      "vues": 18,
+      "clics": 10
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "coeur",
       "langue": "ro",
       "emplacement": "menu",
-      "vues": 15,
-      "clics": 4
+      "vues": 18,
+      "clics": 9
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "boule",
       "langue": "ro",
       "emplacement": "menu",
-      "vues": 15,
-      "clics": 2
+      "vues": 18,
+      "clics": 6
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "genie",
       "langue": "ro",
       "emplacement": "menu",
-      "vues": 15,
-      "clics": 2
+      "vues": 18,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "oracle",
       "langue": "ro",
       "emplacement": "menu",
+      "vues": 18,
+      "clics": 3
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "tr",
+      "emplacement": "",
+      "vues": 18,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 16,
+      "clics": 6
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "bg",
+      "emplacement": "",
+      "vues": 16,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "sl",
+      "emplacement": "",
+      "vues": 16,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "voixdesmorts",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 16,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "voixdesmorts",
+      "langue": "pt-BR",
+      "emplacement": "plus_de_jeux",
+      "vues": 16,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "hu",
+      "emplacement": "reviens_demain",
       "vues": 15,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -593,179 +761,27 @@
       "clics": 0
     },
     {
-      "jeu_source": "monoracle",
-      "jeu_cible": "zora",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "pt-BR",
+      "emplacement": "pub_maison",
       "vues": 15,
       "clics": 0
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 7
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 5
-    },
-    {
-      "jeu_source": "genie",
       "jeu_cible": "monoracle",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 14,
-      "clics": 4
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "tr",
+      "langue": "hu",
       "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 2
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_couleur",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "esmeralda",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal_magique",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "multivoyance",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
+      "vues": 15,
       "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "nostradamus",
-      "langue": "tr",
+      "langue": "hu",
       "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "sphinx_voyance",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "talismans",
-      "langue": "tr",
-      "emplacement": "reviens_demain",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "voixdesmorts",
-      "langue": "pt-BR",
-      "emplacement": "plus_de_jeux",
-      "vues": 14,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "hr",
-      "emplacement": "reviens_demain",
-      "vues": 12,
-      "clics": 2
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 12,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "sl",
-      "emplacement": "",
-      "vues": 12,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "hr",
-      "emplacement": "reviens_demain",
-      "vues": 12,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "hr",
-      "emplacement": "reviens_demain",
-      "vues": 12,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "voixdesmorts",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 12,
+      "vues": 15,
       "clics": 0
     },
     {
@@ -773,7 +789,7 @@
       "jeu_cible": "genie",
       "langue": "en",
       "emplacement": "plus_de_jeux",
-      "vues": 11,
+      "vues": 14,
       "clics": 16
     },
     {
@@ -781,199 +797,167 @@
       "jeu_cible": "boule",
       "langue": "en",
       "emplacement": "plus_de_jeux",
-      "vues": 11,
-      "clics": 9
+      "vues": 14,
+      "clics": 8
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "genie",
       "langue": "fr",
       "emplacement": "menu",
-      "vues": 11,
-      "clics": 4
+      "vues": 14,
+      "clics": 6
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "boule",
+      "langue": "sl",
+      "emplacement": "plus_de_jeux",
+      "vues": 14,
+      "clics": 5
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "voixdesmorts",
       "langue": "es-419",
       "emplacement": "plus_de_jeux",
-      "vues": 11,
-      "clics": 2
+      "vues": 14,
+      "clics": 3
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "genie",
+      "langue": "sl",
+      "emplacement": "plus_de_jeux",
+      "vues": 14,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "boule",
       "langue": "fr",
       "emplacement": "menu",
-      "vues": 11,
-      "clics": 2
+      "vues": 14,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "coeur",
       "langue": "fr",
       "emplacement": "menu",
-      "vues": 11,
-      "clics": 2
+      "vues": 14,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "oracle",
       "langue": "fr",
       "emplacement": "menu",
-      "vues": 11,
-      "clics": 2
+      "vues": 14,
+      "clics": 3
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "es-419",
+      "emplacement": "pub_maison",
+      "vues": 14,
+      "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "monoracle",
       "langue": "es-419",
       "emplacement": "plus_de_jeux",
-      "vues": 11,
+      "vues": 14,
       "clics": 0
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "genie",
+      "langue": "en",
+      "emplacement": "pub_maison",
+      "vues": 13,
+      "clics": 5
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
-      "langue": "hu",
-      "emplacement": "reviens_demain",
-      "vues": 10,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "tr",
-      "emplacement": "",
-      "vues": 10,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_couleur",
       "langue": "hr",
       "emplacement": "reviens_demain",
-      "vues": 10,
+      "vues": 13,
+      "clics": 3
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "hr",
+      "emplacement": "reviens_demain",
+      "vues": 13,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "hr",
+      "emplacement": "reviens_demain",
+      "vues": 13,
       "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
-      "langue": "pt-BR",
-      "emplacement": "pub_maison",
-      "vues": 10,
-      "clics": 0
+      "langue": "sl",
+      "emplacement": "reviens_demain",
+      "vues": 12,
+      "clics": 6
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "ro",
+      "emplacement": "reviens_demain",
+      "vues": 12,
+      "clics": 6
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "la_boule_du_voyant",
-      "langue": "hr",
+      "langue": "sl",
       "emplacement": "reviens_demain",
-      "vues": 10,
-      "clics": 0
+      "vues": 12,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "monoracle",
-      "langue": "hu",
+      "langue": "sl",
       "emplacement": "reviens_demain",
-      "vues": 10,
-      "clics": 0
+      "vues": 12,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "nostradamus",
-      "langue": "hu",
-      "emplacement": "reviens_demain",
-      "vues": 10,
-      "clics": 0
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "boule",
       "langue": "sl",
-      "emplacement": "plus_de_jeux",
-      "vues": 9,
-      "clics": 5
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "genie",
-      "langue": "sl",
-      "emplacement": "plus_de_jeux",
-      "vues": 9,
-      "clics": 2
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "coeur",
-      "langue": "bg",
-      "emplacement": "menu",
-      "vues": 9,
-      "clics": 2
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "oracle",
-      "langue": "bg",
-      "emplacement": "menu",
-      "vues": 9,
-      "clics": 2
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "de",
       "emplacement": "reviens_demain",
-      "vues": 9,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "es-419",
-      "emplacement": "pub_maison",
-      "vues": 9,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "es-419",
-      "emplacement": "plus_de_jeux",
-      "vues": 9,
-      "clics": 0
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "boule",
-      "langue": "bg",
-      "emplacement": "menu",
-      "vues": 9,
-      "clics": 0
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "genie",
-      "langue": "bg",
-      "emplacement": "menu",
-      "vues": 9,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "ro",
-      "emplacement": "reviens_demain",
-      "vues": 8,
-      "clics": 4
+      "vues": 12,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "amour_voyance_couleur",
       "langue": "hu",
       "emplacement": "reviens_demain",
-      "vues": 8,
+      "vues": 12,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "sl",
+      "emplacement": "reviens_demain",
+      "vues": 12,
       "clics": 0
     },
     {
@@ -981,7 +965,7 @@
       "jeu_cible": "boule",
       "langue": "ro",
       "emplacement": "reviens_demain",
-      "vues": 8,
+      "vues": 12,
       "clics": 0
     },
     {
@@ -989,7 +973,7 @@
       "jeu_cible": "esmeralda",
       "langue": "hu",
       "emplacement": "reviens_demain",
-      "vues": 8,
+      "vues": 12,
       "clics": 0
     },
     {
@@ -997,7 +981,7 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "hu",
       "emplacement": "reviens_demain",
-      "vues": 8,
+      "vues": 12,
       "clics": 0
     },
     {
@@ -1005,7 +989,7 @@
       "jeu_cible": "la_boule_de_cristal_magique",
       "langue": "hu",
       "emplacement": "reviens_demain",
-      "vues": 8,
+      "vues": 12,
       "clics": 0
     },
     {
@@ -1013,7 +997,7 @@
       "jeu_cible": "la_boule_du_voyant",
       "langue": "hu",
       "emplacement": "reviens_demain",
-      "vues": 8,
+      "vues": 12,
       "clics": 0
     },
     {
@@ -1021,7 +1005,7 @@
       "jeu_cible": "multivoyance",
       "langue": "hu",
       "emplacement": "reviens_demain",
-      "vues": 8,
+      "vues": 12,
       "clics": 0
     },
     {
@@ -1029,7 +1013,7 @@
       "jeu_cible": "nostradamus",
       "langue": "ro",
       "emplacement": "reviens_demain",
-      "vues": 8,
+      "vues": 12,
       "clics": 0
     },
     {
@@ -1037,143 +1021,55 @@
       "jeu_cible": "sphinx_voyance",
       "langue": "hu",
       "emplacement": "reviens_demain",
-      "vues": 8,
+      "vues": 12,
       "clics": 0
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "oracle",
-      "langue": "it",
-      "emplacement": "menu",
-      "vues": 7,
-      "clics": 7
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
-      "clics": 5
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "genie",
-      "langue": "en",
-      "emplacement": "pub_maison",
-      "vues": 7,
-      "clics": 5
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "coeur",
-      "langue": "it",
-      "emplacement": "menu",
-      "vues": 7,
-      "clics": 4
+      "vues": 11,
+      "clics": 8
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "amour_voyance",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
-      "clics": 2
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "de",
-      "emplacement": "reviens_demain",
-      "vues": 7,
-      "clics": 2
+      "vues": 11,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "monoracle",
       "langue": "fa",
       "emplacement": "reviens_demain",
-      "vues": 7,
-      "clics": 2
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "de",
-      "emplacement": "reviens_demain",
-      "vues": 7,
-      "clics": 2
+      "vues": 11,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
-      "jeu_cible": "boule",
-      "langue": "it",
+      "jeu_cible": "coeur",
+      "langue": "bg",
       "emplacement": "menu",
-      "vues": 7,
-      "clics": 2
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "genie",
-      "langue": "it",
-      "emplacement": "menu",
-      "vues": 7,
-      "clics": 2
+      "vues": 11,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "oracle",
-      "langue": "sl",
+      "langue": "bg",
       "emplacement": "menu",
-      "vues": 7,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "id",
-      "emplacement": "",
-      "vues": 7,
-      "clics": 0
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "nb",
-      "emplacement": "",
-      "vues": 7,
-      "clics": 0
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "ru",
-      "emplacement": "",
-      "vues": 7,
-      "clics": 0
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "vi",
-      "emplacement": "",
-      "vues": 7,
-      "clics": 0
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "zh-TW",
-      "emplacement": "",
-      "vues": 7,
-      "clics": 0
+      "vues": 11,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "amour_voyance_couleur",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1181,15 +1077,15 @@
       "jeu_cible": "amour_voyance_symbole",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 7,
+      "langue": "de",
+      "emplacement": "reviens_demain",
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1197,7 +1093,7 @@
       "jeu_cible": "boule",
       "langue": "fa",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1205,7 +1101,7 @@
       "jeu_cible": "boule",
       "langue": "uk",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1213,7 +1109,7 @@
       "jeu_cible": "esmeralda",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1221,7 +1117,7 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1229,7 +1125,7 @@
       "jeu_cible": "la_boule_de_cristal_magique",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1237,7 +1133,7 @@
       "jeu_cible": "la_boule_du_voyant",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1245,15 +1141,7 @@
       "jeu_cible": "monoracle",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1261,7 +1149,7 @@
       "jeu_cible": "multivoyance",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1269,15 +1157,15 @@
       "jeu_cible": "nostradamus",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "nostradamus",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 7,
+      "langue": "es-419",
+      "emplacement": "plus_de_jeux",
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1285,7 +1173,7 @@
       "jeu_cible": "nostradamus",
       "langue": "fa",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1293,7 +1181,7 @@
       "jeu_cible": "sphinx_voyance",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
       "clics": 0
     },
     {
@@ -1301,87 +1189,143 @@
       "jeu_cible": "talismans",
       "langue": "ar",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 11,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "boule",
+      "langue": "bg",
+      "emplacement": "menu",
+      "vues": 11,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "genie",
+      "langue": "bg",
+      "emplacement": "menu",
+      "vues": 11,
       "clics": 0
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "voixdesmorts",
-      "langue": "de",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "hr",
       "emplacement": "reviens_demain",
-      "vues": 7,
+      "vues": 10,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "hr",
+      "emplacement": "reviens_demain",
+      "vues": 10,
       "clics": 0
     },
     {
       "jeu_source": "monoracle",
-      "jeu_cible": "genie",
-      "langue": "ro",
-      "emplacement": "pub_maison",
-      "vues": 7,
-      "clics": 0
-    },
-    {
-      "jeu_source": "zora",
       "jeu_cible": "boule",
-      "langue": "sl",
-      "emplacement": "menu",
-      "vues": 7,
-      "clics": 0
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "coeur",
-      "langue": "sl",
-      "emplacement": "menu",
-      "vues": 7,
-      "clics": 0
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "genie",
-      "langue": "sl",
-      "emplacement": "menu",
-      "vues": 7,
-      "clics": 0
+      "langue": "en",
+      "emplacement": "pub_maison",
+      "vues": 9,
+      "clics": 6
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "sl",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "zh-TW",
       "emplacement": "reviens_demain",
-      "vues": 6,
-      "clics": 4
+      "vues": 9,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "monoracle",
-      "langue": "sl",
+      "langue": "zh-TW",
       "emplacement": "reviens_demain",
-      "vues": 6,
-      "clics": 2
+      "vues": 9,
+      "clics": 3
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "genie",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 9,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "sl",
+      "jeu_cible": "amour_voyance",
+      "langue": "es-419",
       "emplacement": "reviens_demain",
-      "vues": 6,
-      "clics": 2
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "fa",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "amour_voyance_couleur",
       "langue": "ro",
       "emplacement": "reviens_demain",
-      "vues": 6,
+      "vues": 9,
       "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "amour_voyance_couleur",
-      "langue": "sl",
+      "langue": "zh-TW",
       "emplacement": "reviens_demain",
-      "vues": 6,
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_symbole",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "zh-TW",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "esmeralda",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "esmeralda",
+      "langue": "fa",
+      "emplacement": "reviens_demain",
+      "vues": 9,
       "clics": 0
     },
     {
@@ -1389,7 +1333,31 @@
       "jeu_cible": "esmeralda",
       "langue": "ro",
       "emplacement": "reviens_demain",
-      "vues": 6,
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "esmeralda",
+      "langue": "zh-TW",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "fa",
+      "emplacement": "reviens_demain",
+      "vues": 9,
       "clics": 0
     },
     {
@@ -1397,7 +1365,31 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "ro",
       "emplacement": "reviens_demain",
-      "vues": 6,
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "zh-TW",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "fa",
+      "emplacement": "reviens_demain",
+      "vues": 9,
       "clics": 0
     },
     {
@@ -1405,7 +1397,31 @@
       "jeu_cible": "la_boule_de_cristal_magique",
       "langue": "ro",
       "emplacement": "reviens_demain",
-      "vues": 6,
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "zh-TW",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "fa",
+      "emplacement": "reviens_demain",
+      "vues": 9,
       "clics": 0
     },
     {
@@ -1413,15 +1429,23 @@
       "jeu_cible": "la_boule_du_voyant",
       "langue": "ro",
       "emplacement": "reviens_demain",
-      "vues": 6,
+      "vues": 9,
       "clics": 0
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "sl",
+      "jeu_cible": "multivoyance",
+      "langue": "es-419",
       "emplacement": "reviens_demain",
-      "vues": 6,
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "multivoyance",
+      "langue": "fa",
+      "emplacement": "reviens_demain",
+      "vues": 9,
       "clics": 0
     },
     {
@@ -1429,7 +1453,39 @@
       "jeu_cible": "multivoyance",
       "langue": "ro",
       "emplacement": "reviens_demain",
-      "vues": 6,
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "multivoyance",
+      "langue": "zh-TW",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "zh-TW",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "sphinx_voyance",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "sphinx_voyance",
+      "langue": "fa",
+      "emplacement": "reviens_demain",
+      "vues": 9,
       "clics": 0
     },
     {
@@ -1437,6 +1493,606 @@
       "jeu_cible": "sphinx_voyance",
       "langue": "ro",
       "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "sphinx_voyance",
+      "langue": "zh-TW",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "talismans",
+      "langue": "es-419",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "talismans",
+      "langue": "zh-TW",
+      "emplacement": "reviens_demain",
+      "vues": 9,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "oracle",
+      "langue": "it",
+      "emplacement": "menu",
+      "vues": 8,
+      "clics": 8
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "coeur",
+      "langue": "it",
+      "emplacement": "menu",
+      "vues": 8,
+      "clics": 6
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 3
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "de",
+      "emplacement": "reviens_demain",
+      "vues": 8,
+      "clics": 3
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "uk",
+      "emplacement": "reviens_demain",
+      "vues": 8,
+      "clics": 3
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "de",
+      "emplacement": "reviens_demain",
+      "vues": 8,
+      "clics": 3
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 3
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "boule",
+      "langue": "it",
+      "emplacement": "menu",
+      "vues": 8,
+      "clics": 3
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "genie",
+      "langue": "it",
+      "emplacement": "menu",
+      "vues": 8,
+      "clics": 3
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "oracle",
+      "langue": "sl",
+      "emplacement": "menu",
+      "vues": 8,
+      "clics": 3
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "id",
+      "emplacement": "",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "nb",
+      "emplacement": "",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "ru",
+      "emplacement": "",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "vi",
+      "emplacement": "",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "zh-TW",
+      "emplacement": "",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "uk",
+      "emplacement": "reviens_demain",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_symbole",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "esmeralda",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "uk",
+      "emplacement": "reviens_demain",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "uk",
+      "emplacement": "reviens_demain",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "multivoyance",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "uk",
+      "emplacement": "reviens_demain",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "sphinx_voyance",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "talismans",
+      "langue": "fr",
+      "emplacement": "plus_de_jeux",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "voixdesmorts",
+      "langue": "de",
+      "emplacement": "reviens_demain",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "genie",
+      "langue": "ro",
+      "emplacement": "pub_maison",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "boule",
+      "langue": "sl",
+      "emplacement": "menu",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "coeur",
+      "langue": "sl",
+      "emplacement": "menu",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "genie",
+      "langue": "sl",
+      "emplacement": "menu",
+      "vues": 8,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "sr",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 3
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "sr",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 3
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "genie",
+      "langue": "es-ES",
+      "emplacement": "plus_de_jeux",
+      "vues": 6,
+      "clics": 3
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "coeur",
+      "langue": "el",
+      "emplacement": "menu",
+      "vues": 6,
+      "clics": 3
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "coeur",
+      "langue": "nl",
+      "emplacement": "menu",
+      "vues": 6,
+      "clics": 3
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "genie",
+      "langue": "nl",
+      "emplacement": "menu",
+      "vues": 6,
+      "clics": 3
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "(non renseigné)",
+      "langue": "el",
+      "emplacement": "",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "sr",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "ar",
+      "emplacement": "plus_de_jeux",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "it",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "sr",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "esmeralda",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "sr",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "it",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "pt-BR",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "multivoyance",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "sr",
+      "emplacement": "reviens_demain",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "sphinx_voyance",
+      "langue": "fa",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "voixdesmorts",
+      "langue": "pt-BR",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "boule",
+      "langue": "es-419",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "boule",
+      "langue": "es-ES",
+      "emplacement": "plus_de_jeux",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "boule",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "coeur",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "zora",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "boule",
+      "langue": "el",
+      "emplacement": "menu",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "boule",
+      "langue": "nl",
+      "emplacement": "menu",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "genie",
+      "langue": "el",
+      "emplacement": "menu",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "oracle",
+      "langue": "el",
+      "emplacement": "menu",
+      "vues": 6,
+      "clics": 0
+    },
+    {
+      "jeu_source": "zora",
+      "jeu_cible": "oracle",
+      "langue": "nl",
+      "emplacement": "menu",
       "vues": 6,
       "clics": 0
     },
@@ -1457,28 +2113,12 @@
       "clics": 5
     },
     {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "uk",
-      "emplacement": "reviens_demain",
-      "vues": 5,
-      "clics": 2
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "fa",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 2
-    },
-    {
       "jeu_source": "monoracle",
       "jeu_cible": "oracle",
       "langue": "fr",
       "emplacement": "pub_maison",
       "vues": 5,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "zora",
@@ -1486,7 +2126,7 @@
       "langue": "hu",
       "emplacement": "menu",
       "vues": 5,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -1506,137 +2146,9 @@
     },
     {
       "jeu_source": "genie",
-      "jeu_cible": "amour_voyance",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_couleur",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_couleur",
-      "langue": "uk",
-      "emplacement": "reviens_demain",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_symbole",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "fa",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "esmeralda",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal_magique",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal_magique",
-      "langue": "uk",
-      "emplacement": "reviens_demain",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "uk",
-      "emplacement": "reviens_demain",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
       "jeu_cible": "monoracle",
       "langue": "es-419",
       "emplacement": "pub_maison",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "fa",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "multivoyance",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "uk",
-      "emplacement": "reviens_demain",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "sphinx_voyance",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "talismans",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
       "vues": 5,
       "clics": 0
     },
@@ -1662,462 +2174,6 @@
       "langue": "hu",
       "emplacement": "menu",
       "vues": 5,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal",
-      "langue": "sr",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 2
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "sr",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 2
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 2
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "boule",
-      "langue": "en",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 2
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "genie",
-      "langue": "es-ES",
-      "emplacement": "plus_de_jeux",
-      "vues": 4,
-      "clics": 2
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "genie",
-      "langue": "fr",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 2
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "coeur",
-      "langue": "nl",
-      "emplacement": "menu",
-      "vues": 4,
-      "clics": 2
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "genie",
-      "langue": "nl",
-      "emplacement": "menu",
-      "vues": 4,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "(non renseigné)",
-      "langue": "el",
-      "emplacement": "",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_couleur",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_couleur",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_couleur",
-      "langue": "fa",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_couleur",
-      "langue": "sr",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_couleur",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "amour_voyance_symbole",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "it",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "sr",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "esmeralda",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "esmeralda",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "esmeralda",
-      "langue": "fa",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "esmeralda",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal",
-      "langue": "fa",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal_magique",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal_magique",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal_magique",
-      "langue": "fa",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_de_cristal_magique",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "fa",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "sr",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "la_boule_du_voyant",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "it",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "monoracle",
-      "langue": "pt-BR",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "multivoyance",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "multivoyance",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "multivoyance",
-      "langue": "fa",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "multivoyance",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "sr",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "nostradamus",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "sphinx_voyance",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "sphinx_voyance",
-      "langue": "fa",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "sphinx_voyance",
-      "langue": "fa",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "sphinx_voyance",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "talismans",
-      "langue": "es-419",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "talismans",
-      "langue": "zh-TW",
-      "emplacement": "reviens_demain",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "voixdesmorts",
-      "langue": "pt-BR",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "boule",
-      "langue": "es-ES",
-      "emplacement": "plus_de_jeux",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "boule",
-      "langue": "fr",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "coeur",
-      "langue": "fr",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "zora",
-      "langue": "fr",
-      "emplacement": "pub_maison",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "boule",
-      "langue": "nl",
-      "emplacement": "menu",
-      "vues": 4,
-      "clics": 0
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "oracle",
-      "langue": "nl",
-      "emplacement": "menu",
-      "vues": 4,
       "clics": 0
     },
     {
@@ -2125,7 +2181,7 @@
       "jeu_cible": "boule",
       "langue": "id",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 5
     },
     {
@@ -2133,7 +2189,7 @@
       "jeu_cible": "boule",
       "langue": "bg",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 5
     },
     {
@@ -2141,103 +2197,127 @@
       "jeu_cible": "oracle",
       "langue": "es-ES",
       "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 5
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
       "langue": "el",
       "emplacement": "reviens_demain",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
       "langue": "es-ES",
       "emplacement": "pub_maison",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "boule",
+      "langue": "ka",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "monoracle",
       "langue": "bg",
       "emplacement": "reviens_demain",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "boule",
+      "langue": "ro",
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "monoracle",
       "jeu_cible": "genie",
       "langue": "ru",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "boule",
       "langue": "es-ES",
       "emplacement": "menu",
-      "vues": 2,
-      "clics": 2
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "coeur",
-      "langue": "el",
-      "emplacement": "menu",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "coeur",
       "langue": "es-ES",
       "emplacement": "menu",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "coeur",
       "langue": "ka",
       "emplacement": "menu",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "genie",
       "langue": "es-ES",
       "emplacement": "menu",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "genie",
       "langue": "ka",
       "emplacement": "menu",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "zora",
       "jeu_cible": "genie",
       "langue": "pl",
       "emplacement": "menu",
-      "vues": 2,
-      "clics": 2
+      "vues": 3,
+      "clics": 3
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "(non renseigné)",
       "langue": "kk",
       "emplacement": "",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2245,7 +2325,7 @@
       "jeu_cible": "amour_voyance",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2253,7 +2333,7 @@
       "jeu_cible": "amour_voyance",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2261,7 +2341,7 @@
       "jeu_cible": "amour_voyance",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2269,7 +2349,15 @@
       "jeu_cible": "amour_voyance",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2277,7 +2365,7 @@
       "jeu_cible": "amour_voyance_couleur",
       "langue": "bg",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2285,7 +2373,23 @@
       "jeu_cible": "amour_voyance_couleur",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2293,7 +2397,15 @@
       "jeu_cible": "amour_voyance_couleur",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_couleur",
+      "langue": "ka",
+      "emplacement": "reviens_demain",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2301,7 +2413,7 @@
       "jeu_cible": "amour_voyance_couleur",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2309,7 +2421,15 @@
       "jeu_cible": "amour_voyance_couleur",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_symbole",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2317,7 +2437,15 @@
       "jeu_cible": "amour_voyance_symbole",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "amour_voyance_symbole",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2325,7 +2453,7 @@
       "jeu_cible": "amour_voyance_symbole",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2333,15 +2461,15 @@
       "jeu_cible": "amour_voyance_symbole",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
       "langue": "ar",
-      "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2349,7 +2477,7 @@
       "jeu_cible": "boule",
       "langue": "bg",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2357,23 +2485,15 @@
       "jeu_cible": "boule",
       "langue": "en",
       "emplacement": "pub_maison",
-      "vues": 2,
-      "clics": 0
-    },
-    {
-      "jeu_source": "genie",
-      "jeu_cible": "boule",
-      "langue": "es-ES",
-      "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
       "jeu_source": "genie",
       "jeu_cible": "boule",
       "langue": "es-ES",
-      "emplacement": "reviens_demain",
-      "vues": 2,
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2381,7 +2501,15 @@
       "jeu_cible": "boule",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "esmeralda",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2389,7 +2517,7 @@
       "jeu_cible": "esmeralda",
       "langue": "bg",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2397,7 +2525,23 @@
       "jeu_cible": "esmeralda",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "esmeralda",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "esmeralda",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2405,7 +2549,7 @@
       "jeu_cible": "esmeralda",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2413,7 +2557,7 @@
       "jeu_cible": "esmeralda",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2421,7 +2565,15 @@
       "jeu_cible": "esmeralda",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2429,7 +2581,7 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "bg",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2437,7 +2589,23 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2445,7 +2613,15 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal",
+      "langue": "ka",
+      "emplacement": "reviens_demain",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2453,7 +2629,7 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2461,7 +2637,15 @@
       "jeu_cible": "la_boule_de_cristal",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2469,7 +2653,7 @@
       "jeu_cible": "la_boule_de_cristal_magique",
       "langue": "bg",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2477,7 +2661,23 @@
       "jeu_cible": "la_boule_de_cristal_magique",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_de_cristal_magique",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2485,7 +2685,7 @@
       "jeu_cible": "la_boule_de_cristal_magique",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2493,7 +2693,7 @@
       "jeu_cible": "la_boule_de_cristal_magique",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2501,7 +2701,15 @@
       "jeu_cible": "la_boule_de_cristal_magique",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2509,7 +2717,7 @@
       "jeu_cible": "la_boule_du_voyant",
       "langue": "bg",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2517,7 +2725,23 @@
       "jeu_cible": "la_boule_du_voyant",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2525,7 +2749,15 @@
       "jeu_cible": "la_boule_du_voyant",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "la_boule_du_voyant",
+      "langue": "ka",
+      "emplacement": "reviens_demain",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2533,7 +2765,7 @@
       "jeu_cible": "la_boule_du_voyant",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2541,7 +2773,15 @@
       "jeu_cible": "la_boule_du_voyant",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2549,7 +2789,7 @@
       "jeu_cible": "monoracle",
       "langue": "el",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2557,7 +2797,23 @@
       "jeu_cible": "monoracle",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "monoracle",
+      "langue": "ka",
+      "emplacement": "reviens_demain",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2565,7 +2821,15 @@
       "jeu_cible": "monoracle",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "multivoyance",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2573,7 +2837,7 @@
       "jeu_cible": "multivoyance",
       "langue": "bg",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2581,7 +2845,23 @@
       "jeu_cible": "multivoyance",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "multivoyance",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "multivoyance",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2589,7 +2869,7 @@
       "jeu_cible": "multivoyance",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2597,7 +2877,7 @@
       "jeu_cible": "multivoyance",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2605,7 +2885,15 @@
       "jeu_cible": "multivoyance",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2613,7 +2901,7 @@
       "jeu_cible": "nostradamus",
       "langue": "bg",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2621,7 +2909,7 @@
       "jeu_cible": "nostradamus",
       "langue": "el",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2629,7 +2917,15 @@
       "jeu_cible": "nostradamus",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2637,7 +2933,15 @@
       "jeu_cible": "nostradamus",
       "langue": "it",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "nostradamus",
+      "langue": "ka",
+      "emplacement": "reviens_demain",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2645,7 +2949,7 @@
       "jeu_cible": "nostradamus",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2653,7 +2957,15 @@
       "jeu_cible": "nostradamus",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "sphinx_voyance",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2661,7 +2973,23 @@
       "jeu_cible": "sphinx_voyance",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "sphinx_voyance",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "sphinx_voyance",
+      "langue": "fa",
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2669,7 +2997,7 @@
       "jeu_cible": "sphinx_voyance",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2677,7 +3005,7 @@
       "jeu_cible": "sphinx_voyance",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2685,7 +3013,15 @@
       "jeu_cible": "sphinx_voyance",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "talismans",
+      "langue": "ar",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2693,7 +3029,15 @@
       "jeu_cible": "talismans",
       "langue": "en",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "talismans",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2701,7 +3045,7 @@
       "jeu_cible": "talismans",
       "langue": "fr",
       "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2709,7 +3053,7 @@
       "jeu_cible": "talismans",
       "langue": "pl",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2717,7 +3061,15 @@
       "jeu_cible": "talismans",
       "langue": "pt-BR",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "genie",
+      "jeu_cible": "voixdesmorts",
+      "langue": "es-ES",
+      "emplacement": "reviens_demain",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2725,7 +3077,7 @@
       "jeu_cible": "voixdesmorts",
       "langue": "it",
       "emplacement": "reviens_demain",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2733,7 +3085,7 @@
       "jeu_cible": "boule",
       "langue": "de",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2741,15 +3093,7 @@
       "jeu_cible": "boule",
       "langue": "de",
       "emplacement": "pub_maison",
-      "vues": 2,
-      "clics": 0
-    },
-    {
-      "jeu_source": "monoracle",
-      "jeu_cible": "boule",
-      "langue": "es-419",
-      "emplacement": "pub_maison",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2757,7 +3101,7 @@
       "jeu_cible": "boule",
       "langue": "fa",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2765,7 +3109,7 @@
       "jeu_cible": "boule",
       "langue": "nb",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2773,7 +3117,7 @@
       "jeu_cible": "boule",
       "langue": "ru",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2781,7 +3125,7 @@
       "jeu_cible": "genie",
       "langue": "bg",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2789,7 +3133,15 @@
       "jeu_cible": "genie",
       "langue": "de",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
+      "clics": 0
+    },
+    {
+      "jeu_source": "monoracle",
+      "jeu_cible": "genie",
+      "langue": "es-419",
+      "emplacement": "pub_maison",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2797,7 +3149,7 @@
       "jeu_cible": "genie",
       "langue": "fa",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2805,15 +3157,15 @@
       "jeu_cible": "genie",
       "langue": "nb",
       "emplacement": "plus_de_jeux",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
-      "jeu_source": "zora",
-      "jeu_cible": "boule",
-      "langue": "el",
-      "emplacement": "menu",
-      "vues": 2,
+      "jeu_source": "monoracle",
+      "jeu_cible": "genie",
+      "langue": "ro",
+      "emplacement": "plus_de_jeux",
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2821,7 +3173,7 @@
       "jeu_cible": "boule",
       "langue": "ka",
       "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2829,7 +3181,7 @@
       "jeu_cible": "boule",
       "langue": "pl",
       "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2837,7 +3189,7 @@
       "jeu_cible": "boule",
       "langue": "pt-PT",
       "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2845,7 +3197,7 @@
       "jeu_cible": "coeur",
       "langue": "pl",
       "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2853,15 +3205,7 @@
       "jeu_cible": "coeur",
       "langue": "pt-PT",
       "emplacement": "menu",
-      "vues": 2,
-      "clics": 0
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "genie",
-      "langue": "el",
-      "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2869,15 +3213,7 @@
       "jeu_cible": "genie",
       "langue": "pt-PT",
       "emplacement": "menu",
-      "vues": 2,
-      "clics": 0
-    },
-    {
-      "jeu_source": "zora",
-      "jeu_cible": "oracle",
-      "langue": "el",
-      "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2885,7 +3221,7 @@
       "jeu_cible": "oracle",
       "langue": "ka",
       "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2893,7 +3229,7 @@
       "jeu_cible": "oracle",
       "langue": "pl",
       "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2901,7 +3237,7 @@
       "jeu_cible": "oracle",
       "langue": "pt-PT",
       "emplacement": "menu",
-      "vues": 2,
+      "vues": 3,
       "clics": 0
     },
     {
@@ -2910,7 +3246,7 @@
       "langue": "fr",
       "emplacement": "",
       "vues": 0,
-      "clics": 394
+      "clics": 390
     },
     {
       "jeu_source": "boule",
@@ -2918,7 +3254,7 @@
       "langue": "fr",
       "emplacement": "",
       "vues": 0,
-      "clics": 336
+      "clics": 355
     },
     {
       "jeu_source": "boule",
@@ -2926,7 +3262,7 @@
       "langue": "fr",
       "emplacement": "",
       "vues": 0,
-      "clics": 290
+      "clics": 329
     },
     {
       "jeu_source": "boule",
@@ -2934,7 +3270,7 @@
       "langue": "(non renseigné)",
       "emplacement": "",
       "vues": 0,
-      "clics": 127
+      "clics": 135
     },
     {
       "jeu_source": "boule",
@@ -2942,7 +3278,7 @@
       "langue": "fr",
       "emplacement": "",
       "vues": 0,
-      "clics": 117
+      "clics": 131
     },
     {
       "jeu_source": "boule",
@@ -2950,7 +3286,7 @@
       "langue": "en",
       "emplacement": "",
       "vues": 0,
-      "clics": 67
+      "clics": 73
     },
     {
       "jeu_source": "boule",
@@ -2958,7 +3294,7 @@
       "langue": "es-419",
       "emplacement": "",
       "vues": 0,
-      "clics": 43
+      "clics": 45
     },
     {
       "jeu_source": "boule",
@@ -2966,7 +3302,7 @@
       "langue": "fr",
       "emplacement": "decouvrir",
       "vues": 0,
-      "clics": 22
+      "clics": 41
     },
     {
       "jeu_source": "boule",
@@ -2974,7 +3310,23 @@
       "langue": "fr",
       "emplacement": "decouvrir",
       "vues": 0,
-      "clics": 17
+      "clics": 29
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "pt-BR",
+      "emplacement": "decouvrir",
+      "vues": 0,
+      "clics": 16
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "oracle",
+      "langue": "fr",
+      "emplacement": "carte_vision_3",
+      "vues": 0,
+      "clics": 16
     },
     {
       "jeu_source": "boule",
@@ -2982,15 +3334,39 @@
       "langue": "it",
       "emplacement": "",
       "vues": 0,
-      "clics": 11
+      "clics": 14
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "genie",
       "langue": "pt-BR",
-      "emplacement": "decouvrir",
+      "emplacement": "plus_de_jeux",
       "vues": 0,
-      "clics": 11
+      "clics": 14
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "fr",
+      "emplacement": "carte_vision_3",
+      "vues": 0,
+      "clics": 13
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "pt-BR",
+      "emplacement": "pub_maison",
+      "vues": 0,
+      "clics": 13
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "zora",
+      "langue": "fr",
+      "emplacement": "carte_fin_visions",
+      "vues": 0,
+      "clics": 13
     },
     {
       "jeu_source": "boule",
@@ -3003,26 +3379,26 @@
     {
       "jeu_source": "boule",
       "jeu_cible": "genie",
-      "langue": "fr",
+      "langue": "pt-BR",
       "emplacement": "carte_vision_3",
       "vues": 0,
-      "clics": 10
+      "clics": 9
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "genie",
-      "langue": "pt-BR",
-      "emplacement": "pub_maison",
+      "langue": "ro",
+      "emplacement": "plus_de_jeux",
       "vues": 0,
       "clics": 9
     },
     {
       "jeu_source": "boule",
-      "jeu_cible": "zora",
+      "jeu_cible": "coeur",
       "langue": "fr",
-      "emplacement": "carte_fin_visions",
+      "emplacement": "pub_maison",
       "vues": 0,
-      "clics": 9
+      "clics": 8
     },
     {
       "jeu_source": "boule",
@@ -3030,7 +3406,15 @@
       "langue": "ko",
       "emplacement": "carte_vision_3",
       "vues": 0,
-      "clics": 7
+      "clics": 8
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "ro",
+      "emplacement": "carte_fin_visions",
+      "vues": 0,
+      "clics": 8
     },
     {
       "jeu_source": "boule",
@@ -3038,12 +3422,12 @@
       "langue": "fr",
       "emplacement": "decouvrir",
       "vues": 0,
-      "clics": 7
+      "clics": 8
     },
     {
       "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "pt-BR",
+      "jeu_cible": "coeur",
+      "langue": "fr",
       "emplacement": "plus_de_jeux",
       "vues": 0,
       "clics": 6
@@ -3051,8 +3435,72 @@
     {
       "jeu_source": "boule",
       "jeu_cible": "genie",
-      "langue": "ro",
+      "langue": "de",
+      "emplacement": "decouvrir",
+      "vues": 0,
+      "clics": 6
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "en",
+      "emplacement": "carte_fin_visions",
+      "vues": 0,
+      "clics": 6
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "fr",
+      "emplacement": "carte_fin_visions",
+      "vues": 0,
+      "clics": 6
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "fr",
       "emplacement": "plus_de_jeux",
+      "vues": 0,
+      "clics": 6
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 0,
+      "clics": 6
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "hu",
+      "emplacement": "carte_fin_visions",
+      "vues": 0,
+      "clics": 6
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "ko",
+      "emplacement": "decouvrir",
+      "vues": 0,
+      "clics": 6
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "tr",
+      "emplacement": "plus_de_jeux",
+      "vues": 0,
+      "clics": 6
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "zora",
+      "langue": "fr",
+      "emplacement": "pub_maison",
       "vues": 0,
       "clics": 6
     },
@@ -3090,6 +3538,14 @@
     },
     {
       "jeu_source": "boule",
+      "jeu_cible": "oracle",
+      "langue": "fr",
+      "emplacement": "pub_maison",
+      "vues": 0,
+      "clics": 5
+    },
+    {
+      "jeu_source": "boule",
       "jeu_cible": "zora",
       "langue": "fr",
       "emplacement": "carte_vision_3",
@@ -3100,9 +3556,41 @@
       "jeu_source": "boule",
       "jeu_cible": "coeur",
       "langue": "fr",
+      "emplacement": "carte_vision_3",
+      "vues": 0,
+      "clics": 3
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "ar",
+      "emplacement": "carte_vision_3",
+      "vues": 0,
+      "clics": 3
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "ar",
+      "emplacement": "decouvrir",
+      "vues": 0,
+      "clics": 3
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "ar",
       "emplacement": "plus_de_jeux",
       "vues": 0,
-      "clics": 4
+      "clics": 3
+    },
+    {
+      "jeu_source": "boule",
+      "jeu_cible": "genie",
+      "langue": "bg",
+      "emplacement": "plus_de_jeux",
+      "vues": 0,
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3110,119 +3598,7 @@
       "langue": "de",
       "emplacement": "",
       "vues": 0,
-      "clics": 4
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "de",
-      "emplacement": "decouvrir",
-      "vues": 0,
-      "clics": 4
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "en",
-      "emplacement": "carte_fin_visions",
-      "vues": 0,
-      "clics": 4
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "fr",
-      "emplacement": "carte_fin_visions",
-      "vues": 0,
-      "clics": 4
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "hu",
-      "emplacement": "carte_fin_visions",
-      "vues": 0,
-      "clics": 4
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "ko",
-      "emplacement": "decouvrir",
-      "vues": 0,
-      "clics": 4
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "pt-BR",
-      "emplacement": "carte_vision_3",
-      "vues": 0,
-      "clics": 4
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "zora",
-      "langue": "fr",
-      "emplacement": "pub_maison",
-      "vues": 0,
-      "clics": 4
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "coeur",
-      "langue": "fr",
-      "emplacement": "carte_vision_3",
-      "vues": 0,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "coeur",
-      "langue": "fr",
-      "emplacement": "pub_maison",
-      "vues": 0,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "ar",
-      "emplacement": "carte_vision_3",
-      "vues": 0,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "ar",
-      "emplacement": "decouvrir",
-      "vues": 0,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "ar",
-      "emplacement": "plus_de_jeux",
-      "vues": 0,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "bg",
-      "emplacement": "carte_fin_visions",
-      "vues": 0,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "bg",
-      "emplacement": "plus_de_jeux",
-      "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3230,7 +3606,7 @@
       "langue": "en",
       "emplacement": "pub_maison",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3238,7 +3614,7 @@
       "langue": "es-419",
       "emplacement": "plus_de_jeux",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3246,7 +3622,7 @@
       "langue": "fa",
       "emplacement": "carte_fin_visions",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3254,23 +3630,7 @@
       "langue": "fa",
       "emplacement": "decouvrir",
       "vues": 0,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "fr",
-      "emplacement": "plus_de_jeux",
-      "vues": 0,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "genie",
-      "langue": "fr",
-      "emplacement": "pub_maison",
-      "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3278,7 +3638,7 @@
       "langue": "ka",
       "emplacement": "carte_fin_visions",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3286,7 +3646,7 @@
       "langue": "ko",
       "emplacement": "carte_fin_visions",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3294,15 +3654,15 @@
       "langue": "mk",
       "emplacement": "decouvrir",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "genie",
-      "langue": "ro",
+      "langue": "pt-BR",
       "emplacement": "carte_fin_visions",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3310,7 +3670,7 @@
       "langue": "ro",
       "emplacement": "carte_vision_3",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3318,7 +3678,7 @@
       "langue": "ro",
       "emplacement": "decouvrir",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3326,7 +3686,7 @@
       "langue": "sl",
       "emplacement": "carte_fin_visions",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3334,7 +3694,7 @@
       "langue": "sr",
       "emplacement": "carte_fin_visions",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3342,7 +3702,7 @@
       "langue": "sr",
       "emplacement": "pub_maison",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3350,15 +3710,15 @@
       "langue": "tr",
       "emplacement": "carte_fin_visions",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "genie",
       "langue": "tr",
-      "emplacement": "plus_de_jeux",
+      "emplacement": "pub_maison",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3366,15 +3726,15 @@
       "langue": "vi",
       "emplacement": "carte_fin_visions",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
       "jeu_cible": "oracle",
       "langue": "fr",
-      "emplacement": "carte_vision_3",
+      "emplacement": "carte_fin_visions",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "boule",
@@ -3382,15 +3742,7 @@
       "langue": "fr",
       "emplacement": "decouvrir",
       "vues": 0,
-      "clics": 2
-    },
-    {
-      "jeu_source": "boule",
-      "jeu_cible": "oracle",
-      "langue": "fr",
-      "emplacement": "pub_maison",
-      "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "monoracle",
@@ -3398,7 +3750,7 @@
       "langue": "ar",
       "emplacement": "plus_de_jeux",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     },
     {
       "jeu_source": "monoracle",
@@ -3406,7 +3758,7 @@
       "langue": "ar",
       "emplacement": "plus_de_jeux",
       "vues": 0,
-      "clics": 2
+      "clics": 3
     }
   ]
 }
