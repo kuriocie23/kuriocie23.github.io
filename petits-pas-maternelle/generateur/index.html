@@ -29,8 +29,9 @@
   <meta name="theme-color" content="#B84A39">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Petits Pas Maternelle","url":"https://kuriocie23.github.io/petits-pas-maternelle","slogan":"Apprendre, pas à pas."}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://kuriocie23.github.io/petits-pas-maternelle/"},{"@type":"ListItem","position":2,"name":"Générateur","item":"https://kuriocie23.github.io/petits-pas-maternelle/generateur/"}]}</script>
-  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-BpnuRfba.js"></script>
-  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-BRP6rPcX.css">
+  <script data-goatcounter="https://kuriocie.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-CNCQXjVB.js"></script>
+  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-CJLRspQ6.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -75,16 +76,16 @@
         <div class="control-group">
           <label for="gen-type">Type d’exercice</label>
           <select id="gen-type">
-            <option value="t01-tracer">Tracer</option>
-            <option value="t02-relier">Relier image et mot</option>
-            <option value="t03-intrus">Entourer l’intrus</option>
-            <option value="t04-denombrer" selected>Dénombrer et colorier</option>
-            <option value="t05-suite">Suite logique</option>
-            <option value="t06-labyrinthe">Labyrinthe</option>
-            <option value="t07-lettre-cible">Lettre cible</option>
-            <option value="t08-compter-syllabes">Compter les syllabes</option>
+            <option value="t01-tracer">Geste graphique (tracés)</option>
+            <option value="t02-relier">Relier &amp; associer</option>
+            <option value="t03-intrus">Chasser l’intrus</option>
+            <option value="t04-denombrer" selected>Dénombrer &amp; décomposer</option>
+            <option value="t05-suite">Algorithme &amp; suite logique</option>
+            <option value="t06-labyrinthe">Labyrinthe &amp; repérage spatial</option>
+            <option value="t07-lettre-cible">Principe alphabétique (lettre cible)</option>
+            <option value="t08-compter-syllabes">Phonologie (compter les syllabes)</option>
             <option value="t09-comparer">Comparer des quantités</option>
-            <option value="t10-trier">Trier (vivant / non vivant)</option>
+            <option value="t10-trier">Trier &amp; classer (vivant / propriété)</option>
           </select>
         </div>
         <div class="control-group">
@@ -107,37 +108,24 @@
       </div>
 
       <div class="generator-toolbar no-print">
+        <button id="btn-download-pdf" type="button" class="btn btn-primary">📥 Télécharger cette fiche (PDF A4)</button>
+        <button id="btn-download-pack" type="button" class="btn btn-secondary">📚 Télécharger la série (4 fiches en 1 PDF)</button>
+        <button id="btn-print-sheet" type="button" class="btn btn-secondary">🖨️ Imprimer</button>
         <button id="btn-new-variant" type="button" class="btn btn-secondary">🔄 Nouvelle variante</button>
-        <button id="btn-print-sheet" type="button" class="btn btn-primary">🖨️ Imprimer / Enregistrer en PDF</button>
         <label class="checkbox-label">
           <input id="chk-answer-key" type="checkbox"> Ajouter le corrigé
         </label>
         <label class="checkbox-label">
           <input id="chk-adult-note" type="checkbox" checked> Afficher la note adulte
         </label>
+        <span id="pdf-status" class="filter-count-text" role="status" aria-live="polite"></span>
       </div>
 
       <article class="worksheet-sheet">
-        <div class="worksheet-header-screen">
-          <div>
-            <strong id="ws-title">Dénombrer et colorier</strong><br>
-            <span id="ws-meta">MS • Dénombrer et colorier • Niveau standard • Variante #205</span>
-          </div>
-          <div>
-            Prénom : _____________________<br>
-            Date : _______________________
-          </div>
-        </div>
-        <p id="ws-consigne" class="worksheet-consigne-print">Regarde le chiffre au début de chaque ligne et colorie exactement ce nombre de dessins.</p>
         <div id="ws-svg-container"></div>
-        <div id="ws-footer-note" class="worksheet-footer-print"><strong>Note adulte :</strong> Objectif : construire le cardinal d’une collection en reliant chiffre et quantité. Étayage : compter chaque dessin à voix haute en le pointant du doigt.<br><small>Petits Pas Maternelle — Fiche gratuite à imprimer</small></div>
       </article>
 
       <article id="ws-answer-sheet" class="worksheet-sheet worksheet-answer-key" hidden>
-        <div class="worksheet-header-screen">
-          <strong>Corrigé</strong>
-          <span>Petits Pas Maternelle</span>
-        </div>
         <div id="ws-answer-svg"></div>
       </article>
     </section>
@@ -155,7 +143,7 @@
         <a href="/petits-pas-maternelle/mentions-legales/">Mentions légales</a>
         <a href="/petits-pas-maternelle/credits/">Crédits</a>
       </div>
-      <p>Petits Pas Maternelle — Aligné programme 2026 (cycle 1). Zéro publicité, zéro cookie, zéro traceur.</p>
+      <p>Petits Pas Maternelle — Aligné programme 2026 (cycle 1). Zéro publicité, zéro cookie, respectueux de la vie privée (RGPD).</p>
     </div>
   </footer>
 </body>
