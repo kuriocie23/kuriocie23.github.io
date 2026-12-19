@@ -1,0 +1,17 @@
+{
+  "name": "Petits Pas Maternelle",
+  "short_name": "Petits Pas",
+  "description": "Fiches A4 imprimables et jeux interactifs pour la maternelle (PS, MS, GS).",
+  "start_url": "/petits-pas-maternelle/",
+  "display": "standalone",
+  "background_color": "#FFF9EF",
+  "theme_color": "#1F6F6A",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/petits-pas-maternelle/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
