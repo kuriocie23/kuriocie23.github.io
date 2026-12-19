@@ -31,8 +31,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://kuriocie23.github.io/petits-pas-maternelle/"},{"@type":"ListItem","position":2,"name":"Fiches","item":"https://kuriocie23.github.io/petits-pas-maternelle/fiches/"},{"@type":"ListItem","position":3,"name":"PS","item":"https://kuriocie23.github.io/petits-pas-maternelle/fiches/ps/"},{"@type":"ListItem","position":4,"name":"Nombres, décomposition et algorithmes","item":"https://kuriocie23.github.io/petits-pas-maternelle/fiches/ps/structurer-sa-pensee/"},{"@type":"ListItem","position":5,"name":"Dénombrer de 1 à 3","item":"https://kuriocie23.github.io/petits-pas-maternelle/fiches/ps/structurer-sa-pensee/denombrer-1-a-3/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Fiche PS : Dénombrer de 1 à 3","description":"L'enfant colorie exactement le nombre d'objets indiqué (de 1 à 3).","educationalLevel":"Petite Section","learningResourceType":"Fiche imprimable A4","inLanguage":"fr","isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"student"}}</script>
   <script data-goatcounter="https://kuriocie.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-CNCQXjVB.js"></script>
-  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-CJLRspQ6.css">
+  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-BwyYD334.js"></script>
+  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-CkRg4ttc.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -76,49 +76,58 @@
             data-seed="101"
             data-note1="Objectif : construire le cardinal des petites quantités jusqu'à 3."
             data-note2="Étayage : associer le mot-nombre, les doigts et les objets pointés.">
+            
             <div class="series-selector no-print" id="series-selector" role="group" aria-label="Série progressive de 4 fiches">
+              
               <button type="button" class="series-card is-active" data-series-btn="1" aria-pressed="true">
                 <span class="series-badge">Fiche 1</span>
-                <strong>Découvrir &amp; observer</strong>
-                <small>Manipuler et repérer la notion pas à pas</small>
+                <strong>1. Maison du nombre</strong>
+                <small>Décomposer et colorier la quantité</small>
               </button>
               <button type="button" class="series-card" data-series-btn="2" aria-pressed="false">
                 <span class="series-badge">Fiche 2</span>
-                <strong>Relier &amp; associer</strong>
-                <small>Mettre en correspondance images et repères</small>
+                <strong>2. Relier quantités et dés</strong>
+                <small>Associer collection, dé et chiffre</small>
               </button>
               <button type="button" class="series-card" data-series-btn="3" aria-pressed="false">
                 <span class="series-badge">Fiche 3</span>
-                <strong>Trier &amp; chasser l’intrus</strong>
-                <small>Comparer, discriminer et justifier son choix</small>
+                <strong>3. Compléter la collection</strong>
+                <small>Comparer et repérer l’intrus</small>
               </button>
               <button type="button" class="series-card" data-series-btn="4" aria-pressed="false">
                 <span class="series-badge">Fiche 4</span>
-                <strong>Défi &amp; autonomie</strong>
-                <small>Double consigne pour consolider l’acquis</small>
+                <strong>4. Défi décomposition</strong>
+                <small>Double défi sur les quantités</small>
               </button>
             </div>
 
             <div class="generator-toolbar no-print">
-              <button id="btn-download-pdf" type="button" class="btn btn-primary">📥 Télécharger cette fiche (PDF A4)</button>
-              <button id="btn-download-pack" type="button" class="btn btn-secondary">📚 Télécharger la série complète (4 fiches en 1 PDF)</button>
-              <button id="btn-print-sheet" type="button" class="btn btn-secondary">🖨️ Imprimer</button>
-              <button id="btn-new-variant" type="button" class="btn btn-secondary">🔄 Nouvelle variante</button>
-              <label class="checkbox-label">
-                <input id="chk-answer-key" type="checkbox"> Ajouter le corrigé
-              </label>
-              <label class="checkbox-label">
-                <input id="chk-adult-note" type="checkbox" checked> Afficher la note adulte
-              </label>
-              <div class="control-group">
-                <label for="gen-niveau">Niveau</label>
-                <select id="gen-niveau">
-                  <option value="facile">Facile</option>
-                  <option value="standard" selected>Standard</option>
-                  <option value="defi">Défi</option>
-                </select>
+              <div class="toolbar-primary">
+                <button id="btn-download-pdf" type="button" class="btn btn-primary">📥 Télécharger cette fiche (PDF A4)</button>
+                <button id="btn-download-pack" type="button" class="btn btn-secondary">📚 Télécharger la série complète (4 fiches en 1 PDF)</button>
+                <button id="btn-print-sheet" type="button" class="btn btn-secondary">🖨️ Imprimer</button>
               </div>
-              <span id="pdf-status" class="filter-count-text" role="status" aria-live="polite"></span>
+              <div class="toolbar-secondary">
+                <button id="btn-new-variant" type="button" class="btn btn-secondary btn-compact">🔄 Nouvelle variante</button>
+                <div class="control-group control-inline">
+                  <label for="gen-niveau">Niveau</label>
+                  <select id="gen-niveau">
+                    <option value="facile">Facile</option>
+                    <option value="standard" selected>Standard</option>
+                    <option value="defi">Défi</option>
+                  </select>
+                </div>
+                <label class="checkbox-label">
+                  <input id="chk-eco-ink" type="checkbox"> 🖤 Mode N&amp;B éco encre
+                </label>
+                <label class="checkbox-label">
+                  <input id="chk-answer-key" type="checkbox"> Corrigé
+                </label>
+                <label class="checkbox-label">
+                  <input id="chk-adult-note" type="checkbox" checked> Note adulte
+                </label>
+                <span id="pdf-status" class="filter-count-text" role="status" aria-live="polite"></span>
+              </div>
             </div>
 
             <article class="worksheet-sheet" aria-label="Aperçu de la fiche A4 imprimable">
