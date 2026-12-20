@@ -541,6 +541,8 @@
       }
       .qui { min-width: 140px; }
     }
+      .taux-na { color: var(--muted); white-space: nowrap; cursor: help; }
+    .taux-na small { font-size: 11px; }
   </style>
 </head>
 <body>
@@ -682,6 +684,7 @@
                 </div>
               </div>
             </div>
+            <p class="callout" id="biaisNote">⚠️ Taux à lire avec prudence, en attente des mises à jour des applis : <strong>La Boule</strong> n’envoie pas le nom du jeu affiché avec ses affichages (ils tombent dans « (non renseigné) »), donc les jeux qu’elle fait cliquer (Génie, Cœur, Zora, Oracle…) ont des clics sans affichages — leur taux est marqué « — vues manquantes ». <strong>Le Génie</strong> compte un affichage pour chaque jeu de sa liste alors qu’il n’en montre qu’un (« Reviens demain ») ou peu (« Pub maison ») : les affichages des jeux partenaires sont gonflés et leur taux sous-estimé.</p>
             <h2 id="detailTitle" style="margin-top:20px; margin-bottom:10px">Détail</h2>
             <div class="table-scroll">
               <table>
@@ -1609,8 +1612,17 @@ function ligneClicsBouleSansVues(r) {
 
 function tauxTexte(vues, clics) {
   const v = +vues || 0, c = +clics || 0;
-  if (!v) return "—";
+  if (!v || c > v) return "—";
   return ((100 * c) / v).toFixed(1).replace(".", ",") + " %";
+}
+
+// Taux non calculable : clics sans affichages (vues de la Boule non attribuées).
+function tauxCellule(vues, clics) {
+  const v = +vues || 0, c = +clics || 0;
+  if (c > 0 && (!v || c > v)) {
+    return "<span class='taux-na' title='Taux non calculable : clics sans affichages correspondants (vues manquantes sur La Boule, en attente de sa mise à jour).'>— <small>vues manquantes</small></span>";
+  }
+  return tauxTexte(v, c);
 }
 
 function fmtNum(n) {
@@ -1641,7 +1653,7 @@ function remplirAgg(id, lignes, cle) {
     const label = cle === "langue" ? celluleLangue(r.nom) : celluleJeu(r.nom, cle, null);
     const gap = estNonRenseigne(r.nom) || r.nom === "(tous)" || r.nom === "(toutes)";
     return "<tr" + (gap ? " class='gap'" : "") + "><td>" + label + "</td><td class='num'>" + fmtNum(r.vues) +
-      "</td><td class='num'>" + fmtNum(r.clics) + "</td><td class='num'>" + tauxTexte(r.vues, r.clics) + "</td></tr>";
+      "</td><td class='num'>" + fmtNum(r.clics) + "</td><td class='num'>" + tauxCellule(r.vues, r.clics) + "</td></tr>";
   }).join("");
 }
 
@@ -1697,12 +1709,12 @@ function lignesTableauDetail(lignes) {
         (etoile ? " <span class='star' title='Affichages comptés dans la ligne « Jeu promu non envoyé »'>*</span>" : "") +
         "</td><td>" + celluleLangue(r.langue) + "</td><td>" + celluleEmplacement(r.emplacement) +
         "</td><td class='num'>" + fmtNum(v) + "</td><td class='num'>" + fmtNum(c) +
-        "</td><td class='num'>" + tauxTexte(v, c) + "</td></tr>";
+        "</td><td class='num'>" + tauxCellule(v, c) + "</td></tr>";
     }
     const nomSous = estNonRenseigne(src) ? "Anciennes mesures" : nomCourt(resoudreId(src));
     html += "<tr class='subtotal'><td colspan='4'>Sous-total · " + escapeHtml(nomSous) +
       "</td><td class='num'>" + fmtNum(sv) + "</td><td class='num'>" + fmtNum(sc) +
-      "</td><td class='num'>" + tauxTexte(sv, sc) + "</td></tr>";
+      "</td><td class='num'>" + tauxCellule(sv, sc) + "</td></tr>";
   }
   return { html, aNoteBoule };
 }
