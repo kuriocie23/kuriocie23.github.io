@@ -10,10 +10,10 @@
         <text x="249" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">2</text>
         <text x="322" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">3</text>
         <g transform="translate(156, 98) scale(0.4)">
-      <path d="M36 54 Q46 28 54 18 Q62 32 66 56" fill="none" stroke="#5A3A24" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M49 55 Q42 32 54 18" fill="none" stroke="#5A3A24" stroke-width="2.6" stroke-linecap="round"/>
       <path d="M54 18 Q66 13 70 22 Q60 26 54 18 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.8"/>
-      <circle cx="34" cy="66" r="14" fill="#D62828" stroke="#5A3A24" stroke-width="1.7"/>
-      <circle cx="66" cy="68" r="14" fill="#D62828" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="49" cy="65" r="23" fill="#D62828" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="40" cy="56" r="5" fill="#fff"/>
     </g>
         <g transform="translate(229, 98) scale(0.4)">
       <path d="M32 32 Q50 18 68 32 L50 38 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>

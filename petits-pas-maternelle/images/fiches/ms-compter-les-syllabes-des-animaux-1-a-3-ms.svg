@@ -4,12 +4,12 @@
   
         <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
         <g transform="translate(152, 56) scale(0.62)">
-      <circle cx="78" cy="56" r="10" fill="#95D5B2" stroke="#5A3A24" stroke-width="1.7"/>
-      <circle cx="81" cy="54" r="2" fill="#5A3A24"/>
+      <circle cx="80" cy="50" r="15" fill="#95D5B2" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="83" cy="46" r="3" fill="#5A3A24"/>
       <rect x="28" y="68" width="10" height="12" rx="4" fill="#95D5B2" stroke="#5A3A24" stroke-width="2"/>
       <rect x="56" y="68" width="10" height="12" rx="4" fill="#95D5B2" stroke="#5A3A24" stroke-width="2"/>
-      <path d="M22 66 A26 26 0 0 1 74 66 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.7"/>
-      <circle cx="48" cy="53" r="8" fill="none" stroke="#5A3A24" stroke-width="1.8"/>
+      <path d="M12 66 Q16 9 55 31 Q73 39 74 66 Q46 74 12 66 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.7"/>
+      <path d="M29 36 L36 46 L33 57 L18 61 M36 46 L50 44 L57 56 L49 69 M33 57 L49 69 M50 44 L55 31 M57 56 L71 53 M80 55 Q85 60 93 55" fill="none" stroke="#5A3A24" stroke-width="1.8"/>
     </g>
         <text x="285" y="96" text-anchor="middle" font-size="20" font-weight="700" fill="#1F2A36">TORTUE</text>
         <circle cx="242" cy="148" r="16" fill="#1F2937"/>

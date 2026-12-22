@@ -12,12 +12,12 @@
       <path d="M48 28 Q42 16 36 16 M52 28 Q58 16 64 16" fill="none" stroke="#231F20" stroke-width="2" stroke-linecap="round"/>
     </g>
         <g transform="translate(266, 64) scale(0.72)">
-      <circle cx="78" cy="56" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
-      <circle cx="81" cy="54" r="2" fill="#231F20"/>
+      <circle cx="80" cy="50" r="15" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="83" cy="46" r="3" fill="#231F20"/>
       <rect x="28" y="68" width="10" height="12" rx="4" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
       <rect x="56" y="68" width="10" height="12" rx="4" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
-      <path d="M22 66 A26 26 0 0 1 74 66 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
-      <circle cx="48" cy="53" r="8" fill="none" stroke="#231F20" stroke-width="1.8"/>
+      <path d="M12 66 Q16 9 55 31 Q73 39 74 66 Q46 74 12 66 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <path d="M29 36 L36 46 L33 57 L18 61 M36 46 L50 44 L57 56 L49 69 M33 57 L49 69 M50 44 L55 31 M57 56 L71 53 M80 55 Q85 60 93 55" fill="none" stroke="#231F20" stroke-width="1.8"/>
     </g>
         <line x1="156" y1="168" x2="342" y2="168" stroke="#1F2937" stroke-width="2" stroke-dasharray="6 4"/>
       

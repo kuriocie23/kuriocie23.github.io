@@ -4,12 +4,12 @@
   
         <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
         <g transform="translate(146, 86) scale(0.48)">
-      <circle cx="78" cy="56" r="10" fill="#95D5B2" stroke="#5A3A24" stroke-width="1.7"/>
-      <circle cx="81" cy="54" r="2" fill="#5A3A24"/>
+      <circle cx="80" cy="50" r="15" fill="#95D5B2" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="83" cy="46" r="3" fill="#5A3A24"/>
       <rect x="28" y="68" width="10" height="12" rx="4" fill="#95D5B2" stroke="#5A3A24" stroke-width="2"/>
       <rect x="56" y="68" width="10" height="12" rx="4" fill="#95D5B2" stroke="#5A3A24" stroke-width="2"/>
-      <path d="M22 66 A26 26 0 0 1 74 66 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.7"/>
-      <circle cx="48" cy="53" r="8" fill="none" stroke="#5A3A24" stroke-width="1.8"/>
+      <path d="M12 66 Q16 9 55 31 Q73 39 74 66 Q46 74 12 66 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.7"/>
+      <path d="M29 36 L36 46 L33 57 L18 61 M36 46 L50 44 L57 56 L49 69 M33 57 L49 69 M50 44 L55 31 M57 56 L71 53 M80 55 Q85 60 93 55" fill="none" stroke="#5A3A24" stroke-width="1.8"/>
     </g>
         <g transform="translate(200, 86) scale(0.48)">
       <path d="M70 78 Q90 72 86 52" fill="none" stroke="#F4A261" stroke-width="8" stroke-linecap="round"/>
@@ -25,12 +25,12 @@
       <path d="M26 41 L37 42 M26 46 L37 45 M63 42 L74 41 M63 45 L74 46" stroke="#5A3A24" stroke-width="1.6" stroke-linecap="round"/>
     </g>
         <g transform="translate(254, 86) scale(0.48)">
-      <circle cx="78" cy="56" r="10" fill="#95D5B2" stroke="#5A3A24" stroke-width="1.7"/>
-      <circle cx="81" cy="54" r="2" fill="#5A3A24"/>
+      <circle cx="80" cy="50" r="15" fill="#95D5B2" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="83" cy="46" r="3" fill="#5A3A24"/>
       <rect x="28" y="68" width="10" height="12" rx="4" fill="#95D5B2" stroke="#5A3A24" stroke-width="2"/>
       <rect x="56" y="68" width="10" height="12" rx="4" fill="#95D5B2" stroke="#5A3A24" stroke-width="2"/>
-      <path d="M22 66 A26 26 0 0 1 74 66 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.7"/>
-      <circle cx="48" cy="53" r="8" fill="none" stroke="#5A3A24" stroke-width="1.8"/>
+      <path d="M12 66 Q16 9 55 31 Q73 39 74 66 Q46 74 12 66 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.7"/>
+      <path d="M29 36 L36 46 L33 57 L18 61 M36 46 L50 44 L57 56 L49 69 M33 57 L49 69 M50 44 L55 31 M57 56 L71 53 M80 55 Q85 60 93 55" fill="none" stroke="#5A3A24" stroke-width="1.8"/>
     </g>
         <rect x="308" y="84" width="48" height="52" rx="10" fill="#FFF3D6" stroke="#1F2937" stroke-width="2.5" stroke-dasharray="5 4"/>
         <text x="332" y="120" text-anchor="middle" font-size="28" font-weight="700" fill="#1F2937">?</text>

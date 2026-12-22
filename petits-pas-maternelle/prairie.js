@@ -28,7 +28,7 @@ function model(t,l,r,seed=0){
  const needed=[[1,2,1,3],[2,3,1,2],[3,2,3,1]][l][r]
  const left=l===2?5-needed:needed
  const motif=[[0,1],[0,0,1],[0,2,1]][l].map(x=>(x+r+seed)%3)
- const sequence=Array.from({length:6},(_,i)=>motif[i%motif.length])
+ const sequence=Array.from({length:8},(_,i)=>motif[i%motif.length])
  const gap=[1,2,2][l]
  const prompt=[`Touche ${nums[n]} poisson${n>1?'s':''} dans la mare.`,l===2?'Ajoute des pois pour en avoir cinq en tout.':'Mets autant de pois sur l’aile vide que sur l’autre.', 'Touche les fleurs pour continuer la suite.'][t]
  return {round:r,n,count,cols,left,needed,sequence,gap,prompt}
@@ -41,9 +41,9 @@ function draw(t,m,picks,paper=false){
  return group(x,y,1,(picks.includes(i)?dot(0,0,61,'#fff9c9')+`<circle r="60" fill="none" stroke="#146457" stroke-width="6" stroke-dasharray="10 5"/>`:'')+art)
  }))
  if(t===1)return scene(t,group(330,206,1.26,lady+repeat(left,i=>dot(...(left===4?[[-46,-49],[-71,-4],[-39,36],[-59,80]]:spots)[i],left===4?17:20,ink))+repeat(3,i=>picks.includes(i)?dot(-spots[i][0],spots[i][1],20,ink):paper?'':`<circle cx="${-spots[i][0]}" cy="${spots[i][1]}" r="21" fill="none" stroke="white" stroke-width="3" stroke-dasharray="4 5"/>`)))
- return scene(t,`<path d="M80 154Q90 62 256 73T567 90Q660 187 546 250" fill="none" stroke="#a58044" stroke-width="4" stroke-dasharray="6 12"/>`+group(87,92,1.05,bee)+repeat(6,i=>{
- const code=i<6-gap?sequence[i]:picks[i-6+gap]
- return group(79+100*i,201+i%2*52,.91,`<path d="M0 0Q-17 74 0 142M-6 101Q-56 104 -48 60Q-10 73 -6 101M-6 119Q19 68 45 89Q41 120 -6 119" stroke="#478459" stroke-width="7" fill="#79b85b"/>`+(code===undefined?`<circle r="49" fill="white" stroke="#8e734d" stroke-width="3" stroke-dasharray="6 7"/>`:blossom(code)))
+ return scene(t,`<path d="M80 154Q90 62 256 73T567 90Q660 187 546 250" fill="none" stroke="#a58044" stroke-width="4" stroke-dasharray="6 12"/>`+group(87,92,1.05,bee)+repeat(8,i=>{
+ const code=i<8-gap?sequence[i]:picks[i-8+gap]
+ return group(52+79*i,183+i%2*60,.73,`<path d="M0 0Q-17 74 0 142M-6 101Q-56 104 -48 60Q-10 73 -6 101M-6 119Q19 68 45 89Q41 120 -6 119" stroke="#478459" stroke-width="7" fill="#79b85b"/>`+(code===undefined?`<circle r="49" fill="white" stroke="#8e734d" stroke-width="3" stroke-dasharray="6 7"/>`:blossom(code)))
  }))
 }
 function paper(t,l,r,key=false){
@@ -96,7 +96,7 @@ if(garden){
  }
  const n=t===0?m.n:t===1?m.needed:m.gap
  if(picks.length!==n)return status(picks.length>n?'Il y en a trop. Touche un élément pour le retirer.':t===2?'Il reste des fleurs à placer.':t===1&&level===2?'Compte les deux ailes. Il en manque encore.':'Il en manque encore. Compte doucement.')
- if(t===2&&picks.some((v,i)=>v!==m.sequence[6-n+i]))return status('Écoute le début. '+m.sequence.slice(0,level===0?2:3).map(i=>fruits[i]).join(', ')+'. Reprends le même ordre.')
+ if(t===2&&picks.some((v,i)=>v!==m.sequence[8-n+i]))return status('Écoute le début. '+m.sequence.slice(0,level===0?2:3).map(i=>fruits[i]).join(', ')+'. Reprends le même ordre.')
  done=true;paint();q('[data-a=help]').hidden=true;q('.steps .now').className='passed';q('[data-a=check]').textContent=r===3?'Changer de jeu':'Continuer'
  status((r===3?'Quatre défis réussis ! ':'Bravo ! ')+[`Tu as trouvé ${nums[n]} poisson${n>1?'s':''}.`,`${m.left} et ${n}, ça fait ${n+m.left}.`,'La suite est complète.'][t])
  }
