@@ -14,7 +14,7 @@ function speak(s){if(!voice||!window.speechSynthesis)return; speechSynthesis.can
 function show(){
  const a=data[i],q=i<0?'Choisis une image.':l===1&&!hidden&&!won?'Regarde bien chaque détail.':a[[1,8,11][l]];
  const yes=l===1?9:12,options=[yes,yes+1].sort(()=>Math.random()-.5);
- const message=won?['Bien vu ! '+a[7],a[9]+' ! Regarde à nouveau pour vérifier.',a[14]][l]:'';
+ const message=won?['Bien vu ! '+['Voici les croissants.','Ce sont les bottes rouges.','Voici les fraises.','C’est le camion rouge.','C’est le livre ouvert.','Voici la valise jaune.'][i],a[9]+' ! Regarde à nouveau pour vérifier.',a[14]][l]:'';
  root.innerHTML=`<div class="vbar">${i>=0?'<button data-home>‹ Images</button>':''}${levels.map((x,j)=>`<button data-l="${j}" aria-pressed="${l===j}">${x}</button>`).join('')}</div>
  ${i<0?`<h2>${['Montre le détail','Le jeu de mémoire','Mène l’enquête'][l]}</h2><p>${['Écoute, puis touche le bon endroit dans l’image.','Observe la scène. Cache-la et réponds de mémoire.','Choisis une explication et montre un indice pour la défendre.'][l]}</p><div class="vcards">${data.map(([name],j)=>`<button data-i="${j}"><img alt="" src="${img(j)}">${name}</button>`).join('')}</div>`:
  `<div class="vbar"><strong>${i+1}/6 · ${a[0]}</strong><button data-read>Écouter</button></div><h2 tabindex="-1">${q}</h2>
