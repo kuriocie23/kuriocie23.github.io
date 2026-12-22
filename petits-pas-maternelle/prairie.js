@@ -30,7 +30,7 @@ function model(t,l,r,seed=0){
  const motif=[[0,1],[0,0,1],[0,2,1]][l].map(x=>(x+r+seed)%3)
  const sequence=Array.from({length:6},(_,i)=>motif[i%motif.length])
  const gap=[1,2,2][l]
- const prompt=[`Touche ${nums[n]} poisson${n>1?'s':''} dans la mare.`,l===2?'Ajoute des pois sur l’aile vide pour faire cinq en tout.':'Mets autant de pois sur l’aile vide que sur l’autre.', 'Continue la suite. Choisis les fleurs dans l’ordre.'][t]
+ const prompt=[`Touche ${nums[n]} poisson${n>1?'s':''} dans la mare.`,l===2?'Ajoute des pois pour en avoir cinq en tout.':'Mets autant de pois sur l’aile vide que sur l’autre.', 'Touche les fleurs pour continuer la suite.'][t]
  return {round:r,n,count,cols,left,needed,sequence,gap,prompt}
 }
 function draw(t,m,picks,paper=false){
@@ -48,7 +48,8 @@ function draw(t,m,picks,paper=false){
 }
 function paper(t,l,r,key=false){
  const m=model(t,l,r)
- const prompt=r?[`Cette fois, entoure ${m.n} poissons. Puis compte ceux qui restent.`,l===2?'Il faut encore 5 pois en tout. Combien dois-tu en ajouter ?':'À toi de compléter la seconde aile. Vérifie les deux côtés.', 'Observe les signes. Dessine la suite.'][t]:[`Entoure ${m.n} poisson${m.n>1?'s':''} dans la mare.`,l===2?'Dessine les pois manquants pour en avoir 5 en tout.':'Dessine autant de pois sur l’aile vide que sur l’autre.', 'Dessine les signes manquants au centre des fleurs.'][t]
+ if(l===2&&t===1&&r)m.needed=4-m.left
+ const prompt=r?[`Cette fois, entoure ${m.n} poissons. Puis compte ceux qui restent.`,l===2?'Complète cette coccinelle pour obtenir 4 pois en tout.':'À toi de compléter la seconde aile. Vérifie les deux côtés.', 'Continue la suite dans les cercles en pointillés.'][t]:[`Entoure ${m.n} poisson${m.n>1?'s':''} dans la mare.`,l===2?'Dessine les pois manquants pour en avoir 5 en tout.':'Dessine autant de pois sur l’aile vide que sur l’autre.', 'Dessine le signe qui manque dans chaque cercle vide.'][t]
  return `<article><b>${r===0?'1':'2'}</b> ${prompt}${draw(t,m,key?(t===2?m.sequence.slice(-m.gap):Array.from({length:t===0?m.n:m.needed},(_,i)=>i)):[],true)}</article>`
 }
 if(garden){
@@ -83,7 +84,7 @@ if(garden){
  if('l'in d||'t'in d){level=Number(d.l??level);t=Number(d.t??t);history.replaceState(null,'','#'+levels[level]+'-'+t);r=0;done=false;picks=[];start();return}
  const m=model(t,level,r,seed)
  const status=msg=>{q('[role=status]').textContent=msg;if(spoken)say(msg)}
- if(d.a==='help'){status(t===0?'Pose un doigt sur un poisson à la fois. Dis chaque nombre à voix haute.':t===1?(level===2?'Lève cinq doigts. Baisse un doigt pour chaque pois déjà dessiné.':'Montre un pois à gauche. Mets-en un à droite. Recommence pour chacun.'):'Observe le cœur des fleurs. Répète ce groupe de signes. '+m.sequence.slice(0,level===0?2:3).map(i=>['point','croix','triangle'][i]).join(', ')+'.');return}
+ if(d.a==='help'){status(t===0?'Compte chaque poisson une seule fois.':t===1?(level===2?'Lève cinq doigts. Baisse un doigt par pois.':'Un pois à droite pour chaque pois à gauche.'):'Répète ces signes. '+m.sequence.slice(0,level===0?2:3).map(i=>['point','croix','triangle'][i]).join(', ')+'.');return}
  if(d.a==='hear'){spoken=true;say(done?q('[role=status]').textContent:q('.task').textContent);return}
  if(done){if(++r===4){r=0;seed++;t=(t+1)%3;history.replaceState(null,'','#'+levels[level]+'-'+t)}picks=[];done=false;start();q('[data-a=hear]').focus({preventScroll:true});return}
  if(d.a==='undo'){picks.pop();paint();return}
