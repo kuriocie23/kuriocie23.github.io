@@ -76,7 +76,7 @@ if(garden){
  <section class=" meadow-game"><div class="meadow-caption"><strong>${titles[t]}</strong><span>${r+1} / 4</span></div>
  <div class="steps" aria-hidden="true">${repeat(4,i=>`<i class="${i<r?'passed':i===r?'now':''}"></i>`)}</div>
  <p class="task"></p><div class="field"></div><div class="tools"></div><p role="status"></p><div class="meadow-tabs"><button data-a="hear">Écouter</button><button data-a="undo">Annuler</button><button data-a="check">Vérifier</button></div><button data-a="help">Un indice</button></section>
- <div class="meadow-tabs"><a href="../carnet-${levels[level]}.pdf#page=${t+1}">Carnet ${levels[level]} · couleur</a><a href="../carnet-${levels[level]}-eco.pdf#page=${t+1}">Noir et blanc</a><a href="../carnet-${levels[level]}-reponses.pdf#page=${t+1}">Corrigé</a></div>`
+ <details class="adult-tools"><summary>Espace adulte · imprimer le carnet</summary><div class="meadow-tabs"><a href="../carnet-${levels[level]}.pdf#page=${t+1}">Carnet ${levels[level]} · couleur</a><a href="../carnet-${levels[level]}-eco.pdf#page=${t+1}">Noir et blanc</a><a href="../carnet-${levels[level]}-reponses.pdf#page=${t+1}">Corrigé</a></div></details>`
  q('.task').textContent=model(t,level,r,seed).prompt
  if(!window.speechSynthesis)q('[data-a=hear]').hidden=true
  paint()
