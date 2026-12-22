@@ -11,12 +11,49 @@ const root=document.querySelector('#ville'),levels=['PS','MS','GS'];
 let l=Math.max(0,levels.indexOf(location.hash.slice(1))),i=-1,hidden=false,won=false,voice=false;
 const img=k=>'../images/fiche-ville'+k+'.webp';
 function speak(s){if(!voice||!window.speechSynthesis)return; speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(s);u.lang='fr-FR';u.rate=.88;speechSynthesis.speak(u)}
+function puzzle(scene){
+ const cols=l===2?3:2,rows=l===0?1:2,n=cols*rows;
+ let order=Array.from({length:n},(_,k)=>k),selected=-1,preview=false;
+ do {
+  for(let k=n-1;k>0;k--){
+   const j=Math.floor(Math.random()*(k+1));
+   [order[k],order[j]]=[order[j],order[k]]
+  }
+ }while(order.some((v,k)=>v===k))
+ const task='Touche deux morceaux pour échanger leurs places.';
+ voice=true;
+ function paint(){
+ const complete=order.every((v,k)=>v===k),done=complete||preview;
+ const label=complete?'Bravo ! '+data[scene][14].split('. ').pop():preview?'Observe bien le modèle.':selected<0?task:'Choisis un autre morceau.';
+ root.innerHTML=`<div class="vbar"><button data-return>‹ Images</button><strong>${levels[l]} · ${scene+1} / 6</strong><button data-voice>Écouter</button></div><h2>${data[scene][0]}</h2><p role="status">${label}</p>
+ <div style="max-width:560px;margin:12px auto;display:grid;grid-template-columns:repeat(${cols},1fr);aspect-ratio:620/412;overflow:hidden;border-radius:16px">
+ ${done?`<img style="grid-column:1/-1" alt="${data[scene][0]}" src="${img(scene)}">`:order.map((v,k)=>`<button data-tile="${k}" aria-label="Morceau ${k+1}" aria-pressed="${selected===k}" style="background:url('${img(scene)}') ${v%cols*100/(cols-1)}% ${rows===1?0:Math.floor(v/cols)*100}% / ${cols*100}% ${rows*100}%;border:2px solid white;padding:0;border-radius:5px;${selected===k?'box-shadow:inset 0 0 0 5px #ffd03e;outline:0':''}"></button>`).join('')}</div>
+ <div class="vbar">${complete?'<button data-again>Rejouer</button>':`<button data-preview>${preview?'Reprendre':'Voir le modèle'}</button>`}<button data-skip>${scene===5?'Terminer':'Autre scène →'}</button></div>`;
+ root.onclick=e=>{
+  const d=e.target.closest('button')?.dataset;if(!d)return;
+  if('voice'in d){speak(label);return}
+  if('return'in d||('skip'in d&&scene===5)){show();return}
+  if('skip'in d||'again'in d){puzzle(scene+Number('skip'in d));return}
+  if('preview'in d)preview=!preview;
+  if('tile'in d){
+   const k=+d.tile;
+   if(selected<0)selected=k;
+   else{[order[k],order[selected]]=[order[selected],order[k]];selected=-1}
+  }
+  paint()
+ };
+ if(complete||preview)speak(label)
+ }
+ paint();speak(task);root.scrollIntoView({block:'start'})
+}
+
+
 function show(){
  const a=data[i],q=i<0?'Choisis une image.':l===1&&!hidden&&!won?'Regarde bien chaque détail.':a[[1,8,11][l]];
  const yes=l===1?9:12,options=[yes,yes+1].sort(()=>Math.random()-.5);
  const message=won?['Bien vu ! '+['Voici les croissants.','Ce sont les bottes rouges.','Voici les fraises.','C’est le camion rouge.','C’est le livre ouvert.','Voici la valise jaune.'][i],a[9]+' ! Regarde à nouveau pour vérifier.',a[14]][l]:'';
  root.innerHTML=`<div class="vbar">${i>=0?'<button data-home>‹ Images</button>':''}${levels.map((x,j)=>`<button data-l="${j}" aria-pressed="${l===j}">${x}</button>`).join('')}</div>
- ${i<0?`<h2>${['Montre le détail','Le jeu de mémoire','Mène l’enquête'][l]}</h2><p>${['Écoute, puis touche le bon endroit dans l’image.','Observe la scène. Cache-la et réponds de mémoire.','Choisis une explication et montre un indice pour la défendre.'][l]}</p><div class="vcards">${data.map(([name],j)=>`<button data-i="${j}"><img alt="" src="${img(j)}">${name}</button>`).join('')}</div>`:
+ ${i<0?`<h2>${['Montre le détail','Le jeu de mémoire','Mène l’enquête'][l]}</h2><p>${['Écoute, puis touche le bon endroit dans l’image.','Observe la scène. Cache-la et réponds de mémoire.','Choisis une explication et montre un indice pour la défendre.'][l]}</p><button data-puzzle style="margin-bottom:14px;background:#17665e;color:white">Puzzle · ${[2,4,6][l]} pièces</button><div class="vcards">${data.map(([name],j)=>`<button data-i="${j}"><img alt="" src="${img(j)}">${name}</button>`).join('')}</div>`:
  `<div class="vbar"><strong>${i+1}/6 · ${a[0]}</strong><button data-read>Écouter</button></div><h2 tabindex="-1">${q}</h2>
  ${hidden?'<button data-hide>Revoir la scène</button>':`<div class="vpic"><img src="${img(i)}" alt="${a[0]}">${!l?`<button data-zone aria-label="${a[1]}" style="left:${a[3]-a[5]}%;top:${a[4]-a[6]}%;width:${2*a[5]}%;height:${2*a[6]}%" aria-pressed="${won}"></button>`:''}</div>`}
  ${won?`<p role="status">${message}</p><button data-next>${i===5?'Retour aux images':'Image suivante →'}</button>`:
@@ -29,7 +66,7 @@ function show(){
  const b=e.target.closest('button');
  if(!b){if(!won&&!l&&e.target.closest('.vpic'))hint();return}
  const d=b.dataset;
- if('read'in d){voice=true;read();return}
+ if('puzzle'in d){puzzle(0);return}if('read'in d){voice=true;read();return}
  if('hint'in d||d.answer==='false'){hint();return}
  if('zone'in d||d.answer==='true'){if(won)return;won=true;hidden=false}
  else if('hide'in d)hidden=!hidden;
@@ -39,3 +76,5 @@ function show(){
 }
 show()
 })()
+
+
