@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Repérage spatial : sur/sous, dedans/dehors">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+        <rect x="180" y="120" width="138" height="14" rx="4" fill="#B5651D"/>
+        <rect x="192" y="134" width="12" height="44" fill="#8D4E15"/>
+        <rect x="294" y="134" width="12" height="44" fill="#8D4E15"/>
+        <g transform="translate(224, 68) scale(0.52)">
+      <circle cx="50" cy="54" r="26" fill="#F77F00" stroke="#5A3A24" stroke-width="1.7"/>
+      <path d="M50 28 Q62 18 66 28 Q58 34 50 28 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>
+    </g>
+        <text x="249" y="194" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">Sur / Sous</text>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <path d="M50 54 V86" stroke="#231F20" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M50 72 Q66 64 68 74 Q58 80 50 72 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="50" cy="24" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="66" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="52" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="34" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="38" r="9" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">GS</text>
+</svg>

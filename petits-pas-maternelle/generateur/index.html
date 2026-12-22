@@ -27,11 +27,11 @@
   <link rel="preload" as="font" type="font/woff2" href="/petits-pas-maternelle/fonts/atkinson-hyperlegible-latin-400-normal.woff2" crossorigin>
   
   <meta name="theme-color" content="#B84A39">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Petits Pas Maternelle","url":"https://kuriocie23.github.io/petits-pas-maternelle","slogan":"Apprendre, pas à pas."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Petits Pas Maternelle","url":"https://kuriocie23.github.io/petits-pas-maternelle/","slogan":"Apprendre, pas à pas."}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://kuriocie23.github.io/petits-pas-maternelle/"},{"@type":"ListItem","position":2,"name":"Générateur","item":"https://kuriocie23.github.io/petits-pas-maternelle/generateur/"}]}</script>
-  <script data-goatcounter="https://kuriocie.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-BwyYD334.js"></script>
-  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-CkRg4ttc.css">
+  <script type="module" crossorigin src="/petits-pas-maternelle/assets/jspdf-vendor-B2zLDrtF.js"></script>
+  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-g8fNBXuf.js"></script>
+  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-BWytuWd5.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -48,7 +48,7 @@
       <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
       <nav id="primary-nav" class="primary-nav" aria-label="Navigation principale">
         <ul class="nav-list">
-          <li><a class="nav-link" href="/petits-pas-maternelle/">Accueil</a></li><li><a class="nav-link" href="/petits-pas-maternelle/fiches/">Fiches A4</a></li><li><a class="nav-link" href="/petits-pas-maternelle/jeux/">Jeux</a></li><li><a class="nav-link" href="/petits-pas-maternelle/generateur/" aria-current="page">Générateur</a></li><li><a class="nav-link" href="/petits-pas-maternelle/parents/">Parents</a></li><li><a class="nav-link" href="/petits-pas-maternelle/enseignants/">Enseignants</a></li>
+          <li><a class="nav-link" href="/petits-pas-maternelle/">Accueil</a></li><li><a class="nav-link" href="/petits-pas-maternelle/fiches/">Fiches A4</a></li><li><a class="nav-link" href="/petits-pas-maternelle/jeux/">Jeux</a></li><li><a class="nav-link" href="/petits-pas-maternelle/generateur/" aria-current="page">Générateur</a></li><li><a class="nav-link" href="/petits-pas-maternelle/enseignants/">Enseignants</a></li>
         </ul>
       </nav>
     </div>
@@ -76,16 +76,31 @@
         <div class="control-group">
           <label for="gen-type">Type d’exercice</label>
           <select id="gen-type">
-            <option value="t01-tracer">Geste graphique (tracés)</option>
-            <option value="t02-relier">Relier &amp; associer</option>
-            <option value="t03-intrus">Chasser l’intrus</option>
-            <option value="t04-denombrer" selected>Dénombrer &amp; décomposer</option>
-            <option value="t05-suite">Algorithme &amp; suite logique</option>
-            <option value="t06-labyrinthe">Labyrinthe &amp; repérage spatial</option>
-            <option value="t07-lettre-cible">Principe alphabétique (lettre cible)</option>
-            <option value="t08-compter-syllabes">Phonologie (compter les syllabes)</option>
-            <option value="t09-comparer">Comparer des quantités</option>
-            <option value="t10-trier">Trier &amp; classer (vivant / propriété)</option>
+            <option value="t01-tracer">01. Geste graphique dans un dessin</option>
+            <option value="t02-relier">02. Relier &amp; associer</option>
+            <option value="t03-intrus">03. Chasser l’intrus</option>
+            <option value="t04-denombrer" selected>04. Dénombrer &amp; décomposer</option>
+            <option value="t05-suite">05. Algorithme &amp; suite logique</option>
+            <option value="t06-labyrinthe">06. Labyrinthe scénarisé</option>
+            <option value="t07-lettre-cible">07. Lettre cible (26 lettres)</option>
+            <option value="t08-compter-syllabes">08. Compter les syllabes</option>
+            <option value="t09-comparer">09. Comparer des quantités</option>
+            <option value="t10-trier">10. Trier &amp; classer</option>
+            <option value="t11-coloriage-code">11. Coloriage codé / magique</option>
+            <option value="t12-tableau-double-entree">12. Tableau à double entrée</option>
+            <option value="t13-quadrillage">13. Reproduction sur quadrillage</option>
+            <option value="t14-ecriture-guidee">14. Écriture guidée (interlignes)</option>
+            <option value="t15-completer-collection">15. Compléter une collection</option>
+            <option value="t16-frise-numerique">16. Frise numérique à trous</option>
+            <option value="t17-points-a-relier">17. Points à relier numérotés</option>
+            <option value="t18-images-sequentielles">18. Images séquentielles</option>
+            <option value="t19-jeu-des-ombres">19. Jeu des ombres</option>
+            <option value="t20-paires-jumelles">20. Paires jumelles</option>
+            <option value="t21-cinq-differences">21. Jeu des 5 différences</option>
+            <option value="t22-localiser-syllabe">22. Localiser une syllabe</option>
+            <option value="t23-rimes-et-petits">23. Rimes &amp; animal et son petit</option>
+            <option value="t24-reperage-spatial">24. Repérage spatial (sur/sous…)</option>
+            <option value="t25-addition-partage">25. Additions illustrées &amp; partage</option>
           </select>
         </div>
         <div class="control-group">
@@ -103,6 +118,8 @@
             <option value="fruits" selected>Fruits</option>
             <option value="vehicules">Véhicules</option>
             <option value="maison">Maison</option>
+            <option value="nature">Nature</option>
+            <option value="ecole">École</option>
           </select>
         </div>
       </div>
@@ -120,9 +137,6 @@
           </label>
           <label class="checkbox-label">
             <input id="chk-answer-key" type="checkbox"> Corrigé
-          </label>
-          <label class="checkbox-label">
-            <input id="chk-adult-note" type="checkbox" checked> Note adulte
           </label>
           <span id="pdf-status" class="filter-count-text" role="status" aria-live="polite"></span>
         </div>
@@ -145,12 +159,14 @@
         <a href="/petits-pas-maternelle/programme/ps/">Programme PS</a>
         <a href="/petits-pas-maternelle/programme/ms/">Programme MS</a>
         <a href="/petits-pas-maternelle/programme/gs/">Programme GS</a>
+        <a href="/petits-pas-maternelle/parents/">Guide parents</a>
         <a href="/petits-pas-maternelle/a-propos/">À propos</a>
+        <a href="mailto:petitspasmaternelle@gmail.com">Contact</a>
         <a href="/petits-pas-maternelle/confidentialite/">Confidentialité</a>
         <a href="/petits-pas-maternelle/mentions-legales/">Mentions légales</a>
         <a href="/petits-pas-maternelle/credits/">Crédits</a>
       </div>
-      <p>Petits Pas Maternelle — Aligné programme 2026 (cycle 1). Zéro publicité, zéro cookie, respectueux de la vie privée (RGPD).</p>
+      <p>Petits Pas Maternelle — Fiches A4 imprimables et jeux éducatifs. Zéro publicité, zéro cookie, zéro traceur.</p>
     </div>
   </footer>
 </body>

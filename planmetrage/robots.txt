@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuriocie23.github.io/planmetrage/sitemap.xml

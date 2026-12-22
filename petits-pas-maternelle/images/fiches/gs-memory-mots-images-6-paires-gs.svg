@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Mémory mots et images à découper (6 paires)">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="0" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.2"/>
+        <g transform="translate(154, 64) scale(0.72)">
+      <circle cx="34" cy="56" r="13" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="66" cy="56" r="13" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="50" cy="48" r="16" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="38" cy="70" r="13" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="62" cy="70" r="13" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="50" cy="68" r="15" fill="#FFFFFF"/>
+      <ellipse cx="50" cy="44" rx="14" ry="13" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="45" cy="42" r="2.2" fill="#231F20"/><circle cx="55" cy="42" r="2.2" fill="#231F20"/>
+      <path d="M46 49 Q50 52 54 49" fill="none" stroke="#231F20" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M40 83 V91 M60 83 V91" stroke="#231F20" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+        <g transform="translate(266, 64) scale(0.72)">
+      <path d="M70 78 Q90 72 86 52" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+      <path d="M70 78 Q90 72 86 52" fill="none" stroke="#231F20" stroke-width="1.8" stroke-linecap="round"/>
+      <ellipse cx="50" cy="70" rx="22" ry="18" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <ellipse cx="50" cy="72" rx="12" ry="11" fill="#FFFFFF"/>
+      <polygon points="30,36 25,14 43,26" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="70,36 75,14 57,26" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="50" cy="40" r="20" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="42" cy="37" r="2.8" fill="#231F20"/><circle cx="58" cy="37" r="2.8" fill="#231F20"/>
+      <polygon points="47,43 53,43 50,47" fill="#FFFFFF" stroke="#231F20" stroke-width="1.4"/>
+      <path d="M44 49 Q50 53 56 49" fill="none" stroke="#231F20" stroke-width="2" stroke-linecap="round"/>
+      <path d="M26 41 L37 42 M26 46 L37 45 M63 42 L74 41 M63 45 L74 46" stroke="#231F20" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+        <line x1="156" y1="168" x2="342" y2="168" stroke="#1F2937" stroke-width="2" stroke-dasharray="6 4"/>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <path d="M50 54 V86" stroke="#231F20" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M50 72 Q66 64 68 74 Q58 80 50 72 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="50" cy="24" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="66" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="52" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="34" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="38" r="9" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">GS</text>
+</svg>

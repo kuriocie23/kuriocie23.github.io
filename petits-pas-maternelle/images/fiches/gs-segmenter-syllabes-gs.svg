@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Segmenter des mots en syllabes">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+        <g transform="translate(152, 56) scale(0.62)">
+      <circle cx="34" cy="56" r="13" fill="#FAF6F0" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="66" cy="56" r="13" fill="#FAF6F0" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="50" cy="48" r="16" fill="#FAF6F0" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="38" cy="70" r="13" fill="#FAF6F0" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="62" cy="70" r="13" fill="#FAF6F0" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="50" cy="68" r="15" fill="#FAF6F0"/>
+      <ellipse cx="50" cy="44" rx="14" ry="13" fill="#4A3B32" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="45" cy="42" r="2.2" fill="#FFF"/><circle cx="55" cy="42" r="2.2" fill="#FFF"/>
+      <path d="M46 49 Q50 52 54 49" fill="none" stroke="#FFF" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M40 83 V91 M60 83 V91" stroke="#5A3A24" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+        <text x="285" y="96" text-anchor="middle" font-size="20" font-weight="700" fill="#1F2A36">MOUTON</text>
+        <circle cx="242" cy="148" r="16" fill="#1F2937"/>
+        <circle cx="286" cy="148" r="16" fill="#1F2937"/>
+        <circle cx="330" cy="148" r="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <path d="M50 54 V86" stroke="#231F20" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M50 72 Q66 64 68 74 Q58 80 50 72 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="50" cy="24" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="66" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="52" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="34" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="38" r="9" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">GS</text>
+</svg>

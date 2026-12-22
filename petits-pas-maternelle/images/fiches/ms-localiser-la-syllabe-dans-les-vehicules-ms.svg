@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Localiser la syllabe dans les véhicules">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+        <g transform="translate(152, 62) scale(0.58)">
+      <polygon points="42,46 58,20 66,20 56,46" fill="#4EA8DE" stroke="#5A3A24" stroke-width="1.7" stroke-linejoin="round"/>
+      <polygon points="42,54 58,80 66,80 56,54" fill="#4EA8DE" stroke="#5A3A24" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M16 50 Q16 42 30 42 H74 L86 34 V66 L74 58 H30 Q16 58 16 50 Z" fill="#FFFFFF" stroke="#5A3A24" stroke-width="1.7" stroke-linejoin="round"/>
+      <circle cx="32" cy="50" r="3" fill="#4EA8DE" stroke="#5A3A24" stroke-width="1.2"/>
+      <circle cx="44" cy="50" r="3" fill="#4EA8DE" stroke="#5A3A24" stroke-width="1.2"/>
+    </g>
+        <text x="285" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="#1F2A36">AVION</text>
+        <rect x="218" y="126" width="40" height="28" rx="8" fill="#1F2937"/>
+        <rect x="264" y="126" width="40" height="28" rx="8" fill="#FDF3EE" stroke="#1F2937" stroke-width="2"/>
+        <rect x="310" y="126" width="40" height="28" rx="8" fill="#FDF3EE" stroke="#1F2937" stroke-width="2"/>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <rect x="22" y="20" width="56" height="62" rx="5" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <rect x="28" y="20" width="44" height="58" rx="3" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <line x1="36" y1="36" x2="64" y2="36" stroke="#231F20" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="36" y1="48" x2="64" y2="48" stroke="#231F20" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">MS</text>
+</svg>

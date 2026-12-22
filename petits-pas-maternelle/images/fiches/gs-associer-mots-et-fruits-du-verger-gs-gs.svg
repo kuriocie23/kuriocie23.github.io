@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Associer mots et fruits du verger (GS)">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+        <g transform="translate(150, 50) scale(0.54)">
+      <circle cx="50" cy="54" r="26" fill="#F77F00" stroke="#5A3A24" stroke-width="1.7"/>
+      <path d="M50 28 Q62 18 66 28 Q58 34 50 28 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>
+    </g>
+        <g transform="translate(150, 128) scale(0.54)">
+      <path d="M22 58 Q18 52 24 46 Q38 30 62 34 Q78 36 82 44 Q84 52 76 58 Q62 72 38 68 Q26 66 22 58 Z" fill="#FFE066" stroke="#5A3A24" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M56 32 Q66 20 72 28 Q64 36 56 32 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.8"/>
+    </g>
+        <circle cx="214" cy="77" r="6" fill="#1F2937"/>
+        <circle cx="214" cy="155" r="6" fill="#1F2937"/>
+        <line x1="214" y1="77" x2="288" y2="155" stroke="#1F2937" stroke-width="3" stroke-dasharray="6 4"/>
+        <line x1="214" y1="155" x2="288" y2="77" stroke="#2E6F40" stroke-width="3"/>
+        <circle cx="288" cy="77" r="6" fill="#1F2937"/>
+        <circle cx="288" cy="155" r="6" fill="#1F2937"/>
+        <g transform="translate(296, 50) scale(0.54)">
+      <path d="M22 58 Q18 52 24 46 Q38 30 62 34 Q78 36 82 44 Q84 52 76 58 Q62 72 38 68 Q26 66 22 58 Z" fill="#FFE066" stroke="#5A3A24" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M56 32 Q66 20 72 28 Q64 36 56 32 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.8"/>
+    </g>
+        <g transform="translate(296, 128) scale(0.54)">
+      <circle cx="50" cy="54" r="26" fill="#F77F00" stroke="#5A3A24" stroke-width="1.7"/>
+      <path d="M50 28 Q62 18 66 28 Q58 34 50 28 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>
+    </g>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <path d="M50 54 V86" stroke="#231F20" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M50 72 Q66 64 68 74 Q58 80 50 72 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="50" cy="24" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="66" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="52" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="34" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="38" r="9" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">GS</text>
+</svg>

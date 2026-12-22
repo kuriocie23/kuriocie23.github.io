@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Ordonner une histoire en 5 images et dicter">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+        <rect x="146" y="64" width="60" height="92" rx="10" fill="#EEF7F0" stroke="#1F2937" stroke-width="2"/>
+        <rect x="219" y="64" width="60" height="92" rx="10" fill="#EEF7F0" stroke="#1F2937" stroke-width="2"/>
+        <rect x="292" y="64" width="60" height="92" rx="10" fill="#EEF7F0" stroke="#1F2937" stroke-width="2"/>
+        <text x="176" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">1</text>
+        <text x="249" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">2</text>
+        <text x="322" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2937">3</text>
+        <g transform="translate(156, 98) scale(0.4)">
+      <path d="M36 54 Q46 28 54 18 Q62 32 66 56" fill="none" stroke="#5A3A24" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M54 18 Q66 13 70 22 Q60 26 54 18 Z" fill="#52B788" stroke="#5A3A24" stroke-width="1.8"/>
+      <circle cx="34" cy="66" r="14" fill="#D62828" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="66" cy="68" r="14" fill="#D62828" stroke="#5A3A24" stroke-width="1.7"/>
+    </g>
+        <g transform="translate(229, 98) scale(0.4)">
+      <path d="M32 32 Q50 18 68 32 L50 38 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>
+      <path d="M28 36 Q50 28 72 36 Q74 68 50 84 Q26 68 28 36 Z" fill="#E63946" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="42" cy="50" r="1.8" fill="#5A3A24"/><circle cx="58" cy="50" r="1.8" fill="#5A3A24"/><circle cx="50" cy="64" r="1.8" fill="#5A3A24"/>
+    </g>
+        <g transform="translate(302, 98) scale(0.4)">
+      <path d="M50 24 V14" stroke="#5A3A24" stroke-width="3" stroke-linecap="round"/>
+      <path d="M50 24 Q62 24 64 42 Q76 56 72 72 Q66 84 50 84 Q34 84 28 72 Q24 56 36 42 Q38 24 50 24 Z" fill="#BADC58" stroke="#5A3A24" stroke-width="1.7"/>
+    </g>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <path d="M50 54 V86" stroke="#231F20" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M50 72 Q66 64 68 74 Q58 80 50 72 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="50" cy="24" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="66" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="52" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="34" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="38" r="9" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">GS</text>
+</svg>
