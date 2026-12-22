@@ -15,15 +15,15 @@
  if(!pages.length)return
  const dialog=document.createElement('dialog')
  dialog.className='reader'
- dialog.innerHTML=`<div><button aria-label="Fiche précédente">←</button><strong></strong><button aria-label="Fiche suivante">→</button><button autofocus>Fermer</button></div><img alt=""><div><a download>PDF</a><a download>Corrigé</a><a>Personnaliser</a></div>`
+ dialog.innerHTML=`<div><button aria-label="Fiche précédente">←</button><strong></strong><button aria-label="Fiche suivante">→</button><button autofocus>Fermer</button></div><img alt=""><div><a download>PDF</a><a download>Corrigé</a><a>Personnaliser</a><a download>Éco</a></div>`
  document.body.append(dialog)
  const [prev,next,quit]=dialog.querySelectorAll('button')
- const [pdf,key,edit]=dialog.querySelectorAll('a')
+ const [pdf,key,edit,eco]=dialog.querySelectorAll('a')
  let active
  const image=dialog.querySelector('img')
  function show(page){
  active=page;image.src=page.img.src;image.alt=page.title
- pdf.href=page.file;key.href=page.key;edit.href=page.link.href
+ eco.href=page.file.replace('/pdfs/','/pdfs/eco/');eco.title='Économie d’encre · les couleurs utiles à l’exercice restent visibles';pdf.href=page.file;key.href=page.key;edit.href=page.link.href
  const visible=pages.filter(x=>!x.card.hidden&&x.card.getClientRects().length)
  dialog.querySelector('strong').textContent=(visible.indexOf(page)+1)+' / '+visible.length
  dialog.setAttribute('aria-label',page.title)
