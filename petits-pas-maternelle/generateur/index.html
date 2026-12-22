@@ -30,8 +30,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Petits Pas Maternelle","url":"https://kuriocie23.github.io/petits-pas-maternelle/","slogan":"Apprendre, pas à pas."}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://kuriocie23.github.io/petits-pas-maternelle/"},{"@type":"ListItem","position":2,"name":"Générateur","item":"https://kuriocie23.github.io/petits-pas-maternelle/generateur/"}]}</script>
   <script type="module" crossorigin src="/petits-pas-maternelle/assets/jspdf-vendor-B2zLDrtF.js"></script>
-  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-g8fNBXuf.js"></script>
-  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-BWytuWd5.css">
+  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-8-Dvf_bW.js"></script>
+  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-BHT8Ng8x.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -64,6 +64,13 @@
     <h1>Générateur de fiches A4 sur mesure</h1>
     
     <section id="worksheet-generator-root" data-section="MS" data-type="t04-denombrer" data-theme="fruits" data-seed="205">
+      <div class="quick-models no-print" role="group" aria-label="Activités à essayer">
+        <button data-model="t01-tracer"><img src="/petits-pas-maternelle/images/fiche-graphisme.webp" alt="">Tracer</button>
+        <button data-model="t08-compter-syllabes"><img src="/petits-pas-maternelle/images/fiche-musique.webp" alt="">Écouter</button>
+        <button data-model="t40-chercher-et-compter"><img src="/petits-pas-maternelle/images/fiche-verger.webp" alt="">Compter</button>
+        <button data-model="t37-chemin-code"><img src="/petits-pas-maternelle/images/fiche-lac.webp" alt="">Se repérer</button>
+        <button data-model="t38-grille-logique"><img src="/petits-pas-maternelle/images/fiche-suites.webp" alt="">Observer</button>
+      </div>
       <div class="generator-controls no-print">
         <div class="control-group">
           <label for="gen-section">Section</label>
@@ -74,7 +81,7 @@
           </select>
         </div>
         <div class="control-group">
-          <label for="gen-type">Type d’exercice</label>
+          <label for="gen-type">Exercice · 40 choix</label>
           <select id="gen-type">
             <option value="t01-tracer">01. Geste graphique dans un dessin</option>
             <option value="t02-relier">02. Relier &amp; associer</option>
@@ -101,6 +108,21 @@
             <option value="t23-rimes-et-petits">23. Rimes &amp; animal et son petit</option>
             <option value="t24-reperage-spatial">24. Repérage spatial (sur/sous…)</option>
             <option value="t25-addition-partage">25. Additions illustrées &amp; partage</option>
+          <option value="t26-dictee-syllabes">26. Dictée de syllabes</option>
+          <option value="t27-mots-meles">27. Mots mêlés</option>
+          <option value="t28-labyrinthe-lettres">28. Labyrinthe de lettres</option>
+          <option value="t29-suite-numerique">29. Suites numériques</option>
+          <option value="t30-double-dizaine">30. Grouper des objets</option>
+          <option value="t31-frise-journee">31. La journée en images</option>
+          <option value="t32-memory-decouper">32. Mémory à découper</option>
+          <option value="t33-code-secret">33. Code secret</option>
+          <option value="t34-script-cursive">34. Les écritures des lettres</option>
+          <option value="t35-symetrie-quadrillage">35. Symétrie sur quadrillage</option>
+          <option value="t36-dominos-associer">36. Dominos à relier</option>
+          <option value="t37-chemin-code">37. Chemin fléché</option>
+          <option value="t38-grille-logique">38. Grille logique</option>
+          <option value="t39-balance-quantites">39. Équilibrer des collections</option>
+          <option value="t40-chercher-et-compter">40. Cherche et compte</option>
           </select>
         </div>
         <div class="control-group">
@@ -127,13 +149,13 @@
       <div class="generator-toolbar no-print">
         <div class="toolbar-primary">
           <button id="btn-download-pdf" type="button" class="btn btn-primary">📥 Télécharger cette fiche (PDF A4)</button>
-          <button id="btn-download-pack" type="button" class="btn btn-secondary">📚 Télécharger la série (4 fiches en 1 PDF)</button>
+          <button id="btn-download-pack" type="button" class="btn btn-secondary">Série de 4 fiches (PDF)</button>
           <button id="btn-print-sheet" type="button" class="btn btn-secondary">🖨️ Imprimer</button>
         </div>
         <div class="toolbar-secondary">
           <button id="btn-new-variant" type="button" class="btn btn-secondary btn-compact">🔄 Nouvelle variante</button>
           <label class="checkbox-label">
-            <input id="chk-eco-ink" type="checkbox"> 🖤 Mode N&amp;B éco encre
+            <input id="chk-eco-ink" type="checkbox"> Économie d’encre
           </label>
           <label class="checkbox-label">
             <input id="chk-answer-key" type="checkbox"> Corrigé
@@ -142,6 +164,30 @@
         </div>
       </div>
 
+      
+            <div class="series-selector no-print" id="series-selector" role="group" aria-label="Série progressive de 4 fiches">
+              
+              <button type="button" class="series-card is-active" data-series-btn="1" aria-pressed="true">
+                <span class="series-badge">Étape 1</span>
+                <strong>Découvrir</strong>
+                <small>Faire un exemple ensemble</small>
+              </button>
+              <button type="button" class="series-card" data-series-btn="2" aria-pressed="false">
+                <span class="series-badge">Étape 2</span>
+                <strong>S’entraîner</strong>
+                <small>Reprendre le geste ou la règle</small>
+              </button>
+              <button type="button" class="series-card" data-series-btn="3" aria-pressed="false">
+                <span class="series-badge">Étape 3</span>
+                <strong>Faire autrement</strong>
+                <small>Essayer une activité voisine</small>
+              </button>
+              <button type="button" class="series-card" data-series-btn="4" aria-pressed="false">
+                <span class="series-badge">Étape 4</span>
+                <strong>Défi</strong>
+                <small>Expliquer sa démarche</small>
+              </button>
+            </div>
       <article class="worksheet-sheet">
         <div id="ws-svg-container"></div>
       </article>
@@ -159,6 +205,7 @@
         <a href="/petits-pas-maternelle/programme/ps/">Programme PS</a>
         <a href="/petits-pas-maternelle/programme/ms/">Programme MS</a>
         <a href="/petits-pas-maternelle/programme/gs/">Programme GS</a>
+        <a href="/petits-pas-maternelle/ateliers/">Ateliers à deux</a>
         <a href="/petits-pas-maternelle/parents/">Guide parents</a>
         <a href="/petits-pas-maternelle/a-propos/">À propos</a>
         <a href="mailto:petitspasmaternelle@gmail.com">Contact</a>
