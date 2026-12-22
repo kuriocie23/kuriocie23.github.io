@@ -17,7 +17,7 @@ const q=s=>root.querySelector(s)
 const img=i=>`<img src="../images/fiche-${scenes[i].art}.webp" alt="${scenes[i].title}" draggable="false">`
 const speak=s=>{if(!audio||!window.speechSynthesis)return;speechSynthesis.cancel();const v=new SpeechSynthesisUtterance(s);v.lang='fr-FR';v.rate=.88;speechSynthesis.speak(v)}
 const speech=()=>page===3?'Remets les images dans l’ordre de l’histoire.':page===4?'Bravo ! À toi de raconter cette aventure.':scenes[page].text+' '+scenes[page].tasks[level][1]
-function display(){
+function display(focus){
  const s=scenes[page],task=s?.tasks[level]
  root.innerHTML=`<div class="book-top"><div>${names.map((l,i)=>`<button data-l="${i}" aria-pressed="${i===level}">${l}</button>`).join('')}</div>
  ${window.speechSynthesis?'<button data-act="sound">Écouter</button>':''}</div>
@@ -32,6 +32,13 @@ function display(){
  `<h2>À toi de raconter !</h2><div class="story-order">${['D’abord','Ensuite','Enfin'].map((w,i)=>`<div>${img(i)}<strong>${w}…</strong></div>`).join('')}</div><p>${['Imite le son du petit canard.','Raconte ce que font les deux amis à chaque étape.','Qui a entendu le signal ? Invente les retrouvailles du caneton.'][level]}</p><button data-act="again">Relire l’histoire</button>`}
  <details><summary>Avec un adulte · Imprimer</summary><p>${['Nommez les personnages. L’enfant peut les montrer du doigt.','Faites décrire les positions et reprenez ensemble la chronologie.','Demandez à l’enfant quel indice lui a permis de répondre, puis inventez une fin.'][level]}</p>
  <a href="../histoire.pdf">Les trois cartes à découper et la fiche récit</a></details>`
+ if(focus){
+  const target=q(focus);
+  if(target){
+   if(target.matches('h2'))target.tabIndex=-1;
+   target.focus({preventScroll:true});
+  }
+ }
  if(page===3)paintOrder()
  speak(speech())
 }
@@ -47,16 +54,16 @@ function paintOrder(){
 function respond(text){q('[role=status]').textContent=text;speak(text)}
 root.onclick=e=>{
  const b=e.target.closest('button'),d=b?.dataset||{}
- if('l'in d||d.act==='again'){level=Number(d.l??level);history.replaceState(null,'','#'+names[level]);page=0;order=[];hint=solved=false;display();return}
+ if('l'in d||d.act==='again'){level=Number(d.l??level);history.replaceState(null,'','#'+names[level]);page=0;order=[];hint=solved=false;display('l'in d?'[data-l="'+level+'"]':'h2');return}
  if(d.act==='sound'){audio=true;speak(speech());return}
- if(d.act==='next'&&solved){page++;hint=solved=false;display();root.scrollIntoView({block:'start'});return}
+ if(d.act==='next'&&solved){page++;hint=solved=false;display('h2');root.scrollIntoView({block:'start'});return}
  if(page===3){
  if('order'in d){const i=+d.order;order=order.includes(i)?order.filter(x=>x!==i):order.concat(i);paintOrder()}
  if(d.act==='undo'){order.pop();paintOrder()}
  if(d.act==='verify'){
  if(order.length<3)return respond('Il manque une image.')
  if(order.join('')!=='012')return respond(order[0]!==0?'Au début, Noisette offre un fruit.':'Quand le caneton arrive-t-il ?')
- page++;display()
+ page++;display('h2')
  }
  return
  }
@@ -74,7 +81,8 @@ root.onclick=e=>{
  if(hit===goal){
  solved=true
  const target=q('[data-place="'+goal+'"]');target.classList.add('found')
- q('[data-act=hint]').hidden=true;q('[data-act=next]').hidden=false
+ q('[data-act=hint]').hidden=true;q('[data-act=next]').hidden=false;
+ if(document.activeElement===b)q('[data-act=next]').focus({preventScroll:true});
  respond('Bravo ! Tu as trouvé '+scene.things[goal][0]+'.')
  }else{
  if(hint)q('[data-place="'+goal+'"]').classList.add('guide')

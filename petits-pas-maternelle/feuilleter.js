@@ -15,7 +15,7 @@
  if(!pages.length)return
  const dialog=document.createElement('dialog')
  dialog.className='reader'
- dialog.innerHTML=`<div><button aria-label="Fiche précédente">←</button><strong></strong><button aria-label="Fiche suivante">→</button><button autofocus>Fermer</button></div><img alt=""><div><a download>PDF</a><a download>Corrigé</a><a>Personnaliser</a><a download>Éco</a></div>`
+ dialog.innerHTML=`<div class="reader-nav"><button aria-label="Fiche précédente">←</button><strong></strong><button aria-label="Fiche suivante">→</button><button autofocus>Fermer</button></div><img alt=""><div class="reader-tools"><h2></h2><a target="_blank" rel="noopener">Ouvrir le PDF</a><a download>Corrigé</a><a>Personnaliser</a><a download>Économie d’encre</a></div>`
  document.body.append(dialog)
  const [prev,next,quit]=dialog.querySelectorAll('button')
  const [pdf,key,edit,eco]=dialog.querySelectorAll('a')
@@ -27,13 +27,14 @@
  const visible=pages.filter(x=>!x.card.hidden&&x.card.getClientRects().length)
  dialog.querySelector('strong').textContent=(visible.indexOf(page)+1)+' / '+visible.length
  dialog.setAttribute('aria-label',page.title)
+ dialog.querySelector('h2').textContent=page.title
  prev.disabled=next.disabled=visible.length<2
  prev.onclick=()=>show(visible[(visible.indexOf(active)+visible.length-1)%visible.length])
  next.onclick=()=>show(visible[(visible.indexOf(active)+1)%visible.length])
  if(!dialog.open)dialog.showModal()
  }
  quit.onclick=()=>dialog.close()
- dialog.onkeydown=e=>{if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')prev.click()}
+ dialog.onkeydown=e=>{if(!['ArrowRight','ArrowLeft'].includes(e.key))return;e.preventDefault();(e.key==='ArrowRight'?next:prev).click()}
  const box=document.querySelector('#local-search')
  if(box){
  const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
