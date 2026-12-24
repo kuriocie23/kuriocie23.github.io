@@ -2,13 +2,13 @@
 const root=document.querySelector('#album-jeu')
 const names=['PS','MS','GS']
 const scenes=[
- {art:'verger',title:'Une pomme pour la route',text:'Ce matin, Noisette tend une pomme à Plume. « Vite, dans ton panier ! Un petit ami nous attend sur le lac. »',
+ {art:'verger',title:'Une pomme pour la route',text:'Ce matin, Noisette tend une pomme à Plume. « Vite, dans ton panier ! Un petit ami nous attend sur le lac. »',
  things:[['Noisette',34,35],['Plume',70,42],['la pomme offerte',51,51],['le panier de Plume',69,77],['les poires',22,76]],
  tasks:[[1,'Montre Plume, le lapin.','Cherche les longues oreilles.'],[2,'Touche le fruit que Noisette offre à Plume.','Regarde entre les deux amis.'],[3,'Où Plume doit-elle ranger son cadeau ?','Regarde ce que Plume porte au bras.']]},
- {art:'lac',title:'Un passager tout jaune',text:'Sur le lac, le vent se lève. Un caneton tremble dans les bras de Noisette. « Donnons le signal ensemble pour que sa famille nous entende ! » dit Plume.',
+ {art:'lac',title:'Un passager tout jaune',text:'Sur le lac, le vent se lève. Un caneton tremble dans les bras de Noisette. « Donnons le signal ensemble pour que sa famille nous entende ! » dit Plume.',
  things:[['le caneton',45,53],['Noisette',33,32],['Plume',62,47],['le phare',94,36],['les oiseaux en vol',86,10]],
  tasks:[[0,'Montre le petit canard.','Cherche son bec orange.'],[3,'Trouve la tour au loin qui guide les bateaux.','Regarde au bord de l’eau, à droite.'],[1,'Qui réchauffe le petit passager ?','Qui le tient dans ses bras ?']]},
- {art:'musique',title:'Le concert du retour',text:'Sur la rive, boum, boum ! Noisette joue du tambour et Plume bat des mains. Du haut du pommier, un oiseau bleu répond au signal. Au loin, on entend « coin, coin » !',
+ {art:'musique',title:'Le concert du retour',text:'Sur la rive, boum, boum ! Noisette joue du tambour et Plume bat des mains. Du haut du pommier, un oiseau bleu répond au signal. Au loin, on entend « coin, coin » !',
  things:[['le tambour',38,82],['l’oiseau bleu',68,16],['les mains de Plume',68,60],['Noisette',27,32],['Plume',82,40]],
  tasks:[[0,'Montre le tambour.','Il est rouge, en bas.'],[1,'Qui chante au-dessus de Plume ?','Regarde sur la branche.'],[2,'Sans instrument, comment Plume fait-elle de la musique ? Montre-le.','Quel geste peux-tu imiter ?']]}
 ]
