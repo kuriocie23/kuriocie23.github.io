@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kuriocie23.github.io/planmetrage/sitemap.xml
+Sitemap: https://kuriocie23.github.io/petits-pas-maternelle/sitemap.xml
