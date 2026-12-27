@@ -1,0 +1,172 @@
+/* Petits Pas Maternelle — finitions éditoriales et lecture mobile */
+
+:root {
+  --ppm-paper: #fffaf1;
+  --ppm-ink: #2c241c;
+  --ppm-leaf: #2f6b3a;
+  --ppm-line: #d9cbb6;
+}
+
+.card-banner-img,
+.art-link img,
+.meadow-list img {
+  object-fit: cover;
+  object-position: center;
+  background: #f6efe3;
+}
+
+.grid-cards .card-banner-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 3;
+  border-radius: 16px 16px 0 0;
+}
+
+.game-stage img,
+.game-board img,
+[data-game-root] img,
+.choice-card img,
+.game-choice img {
+  width: min(42vw, 168px);
+  height: min(42vw, 168px);
+  object-fit: contain;
+}
+
+.choice-card svg,
+.game-bins-row svg,
+.game-stage .choice-card svg {
+  width: 88px !important;
+  height: 88px !important;
+}
+
+.choice-card {
+  gap: 0.35rem;
+}
+
+.worksheet-sheet {
+  background:
+    linear-gradient(180deg, #fffdf8 0%, #fff 42%),
+    var(--ppm-paper);
+}
+
+.ppm-zoom-bar {
+  display: none;
+}
+
+.ppm-options {
+  display: none;
+}
+
+@media (max-width: 820px) {
+  body.ppm-fiche-page main > h1 {
+    font-size: 1.35rem;
+    margin-bottom: 0.6rem;
+  }
+
+  body.ppm-fiche-page #worksheet-generator-root {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  body.ppm-fiche-page .worksheet-sheet {
+    order: -2;
+    padding: 0.45rem;
+    margin-bottom: 0.4rem;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 16px;
+  }
+
+  body.ppm-fiche-page .worksheet-sheet svg {
+    width: 168%;
+    max-width: none;
+    height: auto;
+  }
+
+  body.ppm-fiche-page .ppm-zoom-bar {
+    display: flex;
+    order: -3;
+    gap: 0.45rem;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 0.2rem;
+  }
+
+  body.ppm-fiche-page .ppm-zoom-bar button {
+    min-height: 40px;
+    min-width: 44px;
+    border: 1.5px solid var(--ppm-line);
+    background: #fff;
+    border-radius: 999px;
+    font-weight: 700;
+    color: var(--ppm-ink);
+  }
+
+  body.ppm-fiche-page .series-selector {
+    order: 1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+
+  body.ppm-fiche-page .series-card {
+    padding: 0.55rem 0.6rem;
+  }
+
+  body.ppm-fiche-page .generator-toolbar {
+    order: 2;
+    gap: 0.45rem;
+  }
+
+  body.ppm-fiche-page .toolbar-primary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem;
+  }
+
+  body.ppm-fiche-page .toolbar-primary .btn-primary {
+    grid-column: 1 / -1;
+  }
+
+  body.ppm-fiche-page .toolbar-primary .btn-secondary:nth-child(n + 3) {
+    display: none;
+  }
+
+  body.ppm-fiche-page .toolbar-secondary {
+    display: none;
+  }
+
+  body.ppm-fiche-page .ppm-options {
+    display: block;
+    order: 3;
+    border: 1.5px solid var(--ppm-line);
+    border-radius: 14px;
+    background: #fffdf8;
+    padding: 0.35rem 0.7rem 0.55rem;
+  }
+
+  body.ppm-fiche-page .ppm-options summary {
+    cursor: pointer;
+    font-weight: 700;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+  }
+
+  body.ppm-fiche-page .ppm-options-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.8rem;
+    align-items: center;
+  }
+
+  body.ppm-fiche-page .fiche-seo-details {
+    order: 4;
+  }
+}
+
+@media (max-width: 820px) {
+  body.ppm-fiche-page.ppm-zoom-1 .worksheet-sheet svg { width: 100%; }
+  body.ppm-fiche-page.ppm-zoom-2 .worksheet-sheet svg { width: 168%; }
+  body.ppm-fiche-page.ppm-zoom-3 .worksheet-sheet svg { width: 220%; }
+}
