@@ -662,10 +662,19 @@
             }
             var store = document.getElementById("kpi-cout-magasin");
             if (store) store.textContent = amount;
+            var dalleTotal = document.getElementById("dalle-store-total");
+            if (dalleTotal) dalleTotal.textContent = amount;
         },
         'abortIfInvalid': function(checks) {
             var bad = (checks || []).filter(function(c) { return c && c.error; });
-            if (!bad.length) return false;
+            var blocked = bad.length > 0;
+            window.PlanMetrageCore._invalidCalculation = blocked;
+            ["btn-export-pdf", "btn-share", "btn-export-csv"].forEach(function(id) {
+                var button = document.getElementById(id);
+                if (button) button.disabled = blocked;
+            });
+            if (!blocked) return false;
+            window.PlanMetrageCore._lastStoreTotal = null;
             var msg = bad.map(function(c) { return c.warning; }).join(" ");
             document.querySelectorAll(".kpi-value").forEach(function(el) { el.textContent = "—"; });
             var status = document.querySelector(".status-box");
@@ -833,7 +842,7 @@
                     'iJNIR': function(_0x24e2fe, _0x45c20a) {
                         return _0x24e2fe + _0x45c20a;
                     },
-                    'KxWFp': "<div class=\"mat-total-info\"><span>Coût réel à payer en magasin ("
+                    'KxWFp': "<div class=\"mat-total-info\"><span>Coût estimé en magasin ("
                 },
                 _0x30ff63 = document["getElementById"](_0x585860);
             if (_0x30ff63) {
@@ -970,6 +979,7 @@
                                 continue;
                             case '1':
                                 _0x3e0e93 && _0x3e0e93["addEventListener"]("click", function() {
+                                    if (window.PlanMetrageCore._invalidCalculation) return;
                                     var _0x12b499 = _0x48ce2e,
                                         _0x387a95 = [_0x5d8507["ZHEzT"]];
                                     _0x5855d4['forEach'](function(_0x15e7c4) {
@@ -1043,8 +1053,10 @@
             var _0x5e2107 = document["getElementById"]("btn-export-pdf");
             _0x5e2107 && _0x5e2107["addEventListener"](_0x3d111c['oGNkl'], function() {
                 var _0x3201ae = _0x5ed775;
+                if (window.PlanMetrageCore._invalidCalculation) return;
                 if (_0x479843['PlanMetragePDF'] && _0x479843["PlanMetragePDF"]["exportProject"]) {
                     var _0x5e8afb = _0x124322();
+                    if (!_0x5e8afb) return;
                     _0x479843["PlanMetragePDF"]["exportProject"](_0x5e8afb), _0x3e05bf["GfEHW"](_0x38ad40, "PDF A4 généré !");
                 } else _0x38ad40(_0x3e05bf["FHQVW"]);
             });

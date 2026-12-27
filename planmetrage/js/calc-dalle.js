@@ -316,12 +316,36 @@ function _0x397e(_0x2cf801, _0xc9a977) {
             document["getElementById"]('inp-L')['value'] = _0x51052b['L'], document["getElementById"](_0x45ccf1["crlLQ"])["value"] = _0x51052b['l'], document['getElementById']("inp-ep")["value"] = _0x51052b['ep'], document["getElementById"](_0x45ccf1['chWGD'])['value'] = _0x51052b['dosage'], document["getElementById"]("inp-sac")["value"] = _0x51052b["sacKg"], document['getElementById'](_0x45ccf1["wCjru"])['value'] = _0x51052b["marge"], document["getElementById"](_0x45ccf1['onNTM'])["value"] = _0x51052b["prixToupie"];
             var _0x54f3ce = null,
                 _0xb4d7a4 = [];
+            // Les deux méthodes incluent les mêmes postes de sécurité, avec conditionnements complets.
+            var alternativeCost = function(c, toupie) {
+                var polyM2 = Math.ceil(1.15 * c.surface);
+                var common = c.nbTreillis * 38 + polyM2 * 1.5;
+                return toupie
+                    ? c.volumeTotal * c.prixToupieM3 + common
+                    : c.nbSacs * (c.sacKg === 35 ? 8.5 : 6.5)
+                        + Math.ceil(c.sableKg / 1000) * 80 + Math.ceil(c.gravierKg / 1000) * 85 + common;
+            };
+            var selectedCost = function() {
+                return _0xb4d7a4.reduce(function(total, item) {
+                    return total + (Number(item.lineTotal) || 0);
+                }, 0);
+            };
             _0x352d8e["addEventListener"](_0x45ccf1['pBgYv'], _0x284340), _0x352d8e["addEventListener"]("change", _0x284340), _0x45ccf1["dGmsF"](_0x284340), _0x1b4311["setupShareAndPdf"](function() {
                 var _0x1ec905 = _0x20024d;
+                if (!_0x54f3ce) return null;
                 return {
                     'title': _0x45ccf1["IWzSE"](_0x45ccf1["tPWnH"](_0x45ccf1["rTlkL"], _0x1b4311["fmtAuto"](_0x54f3ce['L'], 0x2)) + '\x20m\x20×\x20', _0x1b4311["fmtAuto"](_0x54f3ce['l'], 0x2)) + _0x45ccf1["GHnZX"] + _0x1b4311["fmtAuto"](_0x54f3ce['ep'], 0x0) + " cm)",
                     'filename': "planmetrage-dalle-beton.pdf",
-                    'summaryLines': [_0x45ccf1["rIpZz"]('Surface\x20:\x20' + _0x1b4311['fmt'](_0x54f3ce["surface"], 0x2), " m² | Épaisseur : ") + _0x1b4311["fmtAuto"](_0x54f3ce['ep'], 0x0) + _0x45ccf1["Daoaz"], _0x45ccf1['EjSWc'](_0x45ccf1["OsDRG"]('Volume\x20net\x20:\x20' + _0x1b4311["fmt"](_0x54f3ce["volumeNet"], 0x2) + " m³ | Avec marge (", _0x1b4311['fmtAuto'](_0x54f3ce["marge"], 0x0)) + " %) : " + _0x1b4311["fmt"](_0x54f3ce['volumeTotal'], 0x2), " m³"), "Dosage : " + _0x54f3ce['dosage'] + " kg/m³ (" + _0x54f3ce["nbSacs"] + " sacs de " + _0x54f3ce['sacKg'] + _0x45ccf1["bkaiH"], _0x45ccf1["EjSWc"](_0x45ccf1["tPWnH"](_0x45ccf1['SjFlj'](_0x45ccf1["rmMWd"] + _0x1b4311["fmt"](_0x54f3ce["sableM3"], 0x2) + '\x20m³\x20(' + Math['round'](_0x54f3ce["sableKg"]), _0x45ccf1['RckKy']) + _0x1b4311["fmt"](_0x54f3ce["gravierM3"], 0x2), '\x20m³\x20('), Math['round'](_0x54f3ce["gravierKg"])) + " kg)", _0x45ccf1["SjFlj"](_0x45ccf1["pLBtO"](_0x45ccf1["pLBtO"](_0x45ccf1["pLBtO"](_0x45ccf1["sCtub"], _0x1b4311['fmt'](_0x54f3ce["volumeTotal"], 0x2)) + " m³ × ", _0x1b4311["fmtAuto"](_0x54f3ce["prixToupieM3"], 0x0)), '\x20€)\x20:\x20'), Math['round'](_0x54f3ce['coutBetonToupie'])) + '\x20€', _0x45ccf1["eDNzx"](_0x45ccf1["eDNzx"](_0x45ccf1['eDNzx'](_0x45ccf1['EBBut'](_0x45ccf1["MfINo"]("Treillis ST25C (", _0x54f3ce['nbTreillis']), _0x45ccf1["lxVvp"]), Math['round'](_0x54f3ce["coutTreillis"])) + '\x20€\x20|\x20Total\x20toupie\x20+\x20treillis\x20:\x20', Math["round"](_0x54f3ce['coutToupie'])), '\x20€')],
+                    'summaryLines': [
+                        "Surface : " + _0x1b4311.fmt(_0x54f3ce.surface, 2) + " m² | Ép. " + _0x1b4311.fmtAuto(_0x54f3ce.ep, 2) + " cm",
+                        "Volume avec marge : " + _0x1b4311.fmt(_0x54f3ce.volumeTotal, 2) + " m³",
+                        "Méthode : " + (_0x54f3ce.volumeTotal > 1.5 ? "toupie" : "bétonnière"),
+                        "Coût magasin : " + _0x1b4311.fmt(selectedCost(), 2) + " EUR",
+                        "Autre méthode (" + (_0x54f3ce.volumeTotal > 1.5 ? "bétonnière" : "toupie") + ") : " + _0x1b4311.fmt(alternativeCost(_0x54f3ce, _0x54f3ce.volumeTotal <= 1.5), 2) + " EUR",
+                        "Comparaison indicative : treillis + polyane inclus",
+                        "Prix hors pompe, déplacement et main-d’œuvre",
+                        "Prix de la méthode retenue selon liste ci-dessous"
+                    ],
                     'materials': _0xb4d7a4,
                     'svgElement': document["querySelector"](_0x45ccf1["KRpRH"])
                 };
@@ -335,7 +359,7 @@ function _0x397e(_0x2cf801, _0xc9a977) {
                 _0x10fb34 = _0x1b4311["validateNum"](document['getElementById']("inp-ep")["value"], 0x4, 0x50, 0xc, "Épaisseur"),
                 _0x3aab03 = _0x1b4311["validateNum"](document["getElementById"](_0x45ccf1['wCjru'])["value"], 0x0, 0x19, 0xa, 'Marge'),
                 _0x36ddbe = _0x1b4311["validateNum"](document['getElementById']("inp-prix-toupie")["value"], 0x32, 0x190, 0x87, 'Prix\x20toupie');
-            _0x1b4311['showValidationWarnings']([_0x5bc4bc["warning"], _0x5f9ebb["warning"], _0x10fb34["warning"], _0x3aab03['warning'], _0x36ddbe["warning"]]); if (window.PlanMetrageCore.abortIfInvalid([_0x5bc4bc, _0x5f9ebb, _0x10fb34, _0x3aab03, _0x36ddbe])) return;;
+            _0x1b4311['showValidationWarnings']([_0x5bc4bc["warning"], _0x5f9ebb["warning"], _0x10fb34["warning"], _0x3aab03['warning'], _0x36ddbe["warning"]]); if (window.PlanMetrageCore.abortIfInvalid([_0x5bc4bc, _0x5f9ebb, _0x10fb34, _0x3aab03, _0x36ddbe])) { _0x54f3ce = null; _0xb4d7a4 = []; return; }
             var _0x51e1a8 = {
                 'L': _0x5bc4bc["value"],
                 'l': _0x5f9ebb["value"],
@@ -503,16 +527,17 @@ function _0x397e(_0x2cf801, _0xc9a977) {
                     }, treillis, polyane];
                 }
                 _0x1b4311["renderMaterials"]("materials-list", "dalle", _0xb4d7a4);
-                var totalEl = document.querySelector("#materials-total-bar .mat-total-amount");
-                var store = totalEl ? totalEl.textContent : "";
-                var altBeton = (_0x572539["nbSacs"] * (_0x572539["sacKg"] === 35 ? 8.5 : 6.5)) + sableBags * 80 + gravierBags * 85 + _0x572539["nbTreillis"] * 38 + polyM2 * 1.5;
-                var altToupie = _0x572539["volumeTotal"] * _0x572539["prixToupieM3"] + _0x572539["nbTreillis"] * 38 + polyM2 * 1.5;
                 var status = document.getElementById("status-dalle");
                 if (status) {
                     status.className = "status-box " + (toupie ? "status-info" : "status-ok");
                     status.textContent = toupie
-                        ? ("Volume " + _0x1b4311["fmt"](_0x572539["volumeTotal"], 2) + " m³ : toupie recommandée. Coût magasin toupie + treillis + polyane : " + store + ". Comparaison bétonnière (sacs, big bags, treillis, polyane) : " + _0x1b4311["fmt"](altBeton, 2) + " €.")
-                        : ("Volume adapté à la bétonnière (" + _0x1b4311["fmt"](_0x572539["volumeTotal"], 2) + " m³, " + _0x572539["nbSacs"] + (_0x572539["nbSacs"] > 1 ? " sacs" : " sac") + " de " + _0x572539["sacKg"] + " kg). Coût magasin bétonnière : " + store + ". Comparaison toupie + treillis + polyane : " + _0x1b4311["fmt"](altToupie, 2) + " € (hors pompe et déplacement).");
+                        ? ("Volume " + _0x1b4311.fmt(_0x572539.volumeTotal, 2) + " m³ : toupie recommandée. Coût magasin toupie : ")
+                        : ("Volume adapté à la bétonnière (" + _0x1b4311.fmt(_0x572539.volumeTotal, 2) + " m³). Coût magasin bétonnière : ");
+                    var costText = document.createElement("span");
+                    costText.id = "dalle-store-total";
+                    costText.textContent = _0x1b4311.fmt(selectedCost(), 2) + " €";
+                    status.appendChild(costText);
+                    status.appendChild(document.createTextNode(". Comparaison indicative aux prix par défaut (" + (toupie ? "bétonnière" : "toupie") + ") : " + _0x1b4311.fmt(alternativeCost(_0x572539, !toupie), 2) + " €. Treillis et polyane inclus ; hors pompe, déplacement et main-d’œuvre."));
                 }
             })();
         }
