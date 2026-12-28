@@ -1,11 +1,11 @@
 {
   "version": 1,
   "schema": "kuriocie.autopromo.v1",
-  "updated_at": "2026-12-21T10:06:02Z",
+  "updated_at": "2026-12-28T14:39:02Z",
   "fuseau": "Europe/Paris",
   "url_publication_prevue": "https://kuriocie23.github.io/autopromo/config.json",
   "page_publication_prevue": "https://kuriocie23.github.io/autopromo/",
-  "statut": "brouillon — non publié — 03/12/2026 : Voix des Morts (com.kuriocie.voixdesmorts, Play 0.1.25) ajoutée uniquement dans les langues de son interface en ligne et de sa fiche Play traduite (fr, de, es-ES, es-419, it, pt-BR, pt-PT, zh-CN), juste après Mon Oracle, poids 2, dans les listes Boule, Génie et Zora. Noms des listes alignés sur les titres Play (og:title) ; le nom français du catalogue jeux.* reste le repli. Zora, Oracle des animaux et Cœur : listes fr seulement (Zora en ligne = 1.9.9, interface française). Boule et Génie se font la pub partout où ils existent. France et Colombie restent exclues dans la Play Console, pas ici.",
+  "statut": "brouillon — non publié — 03/12/2026 : Voix des Morts (com.kuriocie.voixdesmorts, Play 0.1.25) ajoutée uniquement dans les langues de son interface en ligne et de sa fiche Play traduite (fr, de, es-ES, es-419, it, pt-BR, pt-PT, zh-CN), juste après Mon Oracle, poids 2, dans les listes Boule, Génie et Zora. Noms des listes alignés sur les titres Play (og:title) ; le nom français du catalogue jeux.* reste le repli. Zora, Oracle des animaux et Cœur : listes fr seulement (Zora en ligne = 1.9.9, interface française). Boule et Génie se font la pub partout où ils existent. France et Colombie restent exclues dans la Play Console, pas ici. | 28/12/2026 : Oracle de l’Enfant intérieur confirmé, ajout FR uniquement dans les cinq listes, poids 1.",
   "regles": {
     "filtre_langue": "N'afficher que les jeux publiés dont l'interface existe déjà dans la langue du téléphone. Si la liste est vide, masquer « Plus de jeux », la carte du jour et la pub maison.",
     "auto_exclusion": "Une appli ne se propose jamais elle-même.",
@@ -1237,6 +1237,19 @@
         "zh-CN"
       ],
       "poids_defaut": 1
+    },
+    "oracle_enfant": {
+      "id": "oracle_enfant",
+      "nom": "Oracle de l'Enfant intérieur",
+      "package": "com.kuriocie.oracle_enfant",
+      "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.oracle_enfant",
+      "icone": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+      "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+      "published": true,
+      "langues": [
+        "fr"
+      ],
+      "poids_defaut": 1
     }
   },
   "sources": {
@@ -1424,6 +1437,15 @@
             "icone_play": "https://toutes-les-applis.fr/icones/talismans.png",
             "icone_locale": "assets/autopromo/talismans.png",
             "lien_play": "https://play.google.com/store/apps/details?id=kairos2377.talismans",
+            "poids": 1
+          },
+          {
+            "id": "oracle_enfant",
+            "package": "com.kuriocie.oracle_enfant",
+            "nom": "Oracle de l'Enfant intérieur",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.oracle_enfant",
             "poids": 1
           }
         ],
@@ -7981,6 +8003,15 @@
             "icone_play": "https://toutes-les-applis.fr/icones/talismans.png",
             "icone_locale": "assets/autopromo/talismans.png",
             "lien_play": "https://play.google.com/store/apps/details?id=kairos2377.talismans",
+            "poids": 1
+          },
+          {
+            "id": "oracle_enfant",
+            "package": "com.kuriocie.oracle_enfant",
+            "nom": "Oracle de l'Enfant intérieur",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.oracle_enfant",
             "poids": 1
           }
         ],
@@ -14590,6 +14621,15 @@
             "icone_locale": "assets/autopromo/talismans.png",
             "lien_play": "https://play.google.com/store/apps/details?id=kairos2377.talismans",
             "poids": 1
+          },
+          {
+            "id": "oracle_enfant",
+            "package": "com.kuriocie.oracle_enfant",
+            "nom": "Oracle de l'Enfant intérieur",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.oracle_enfant",
+            "poids": 1
           }
         ]
       }
@@ -14768,6 +14808,15 @@
             "icone_play": "https://toutes-les-applis.fr/icones/talismans.png",
             "icone_locale": "assets/autopromo/talismans.png",
             "lien_play": "https://play.google.com/store/apps/details?id=kairos2377.talismans",
+            "poids": 1
+          },
+          {
+            "id": "oracle_enfant",
+            "package": "com.kuriocie.oracle_enfant",
+            "nom": "Oracle de l'Enfant intérieur",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.oracle_enfant",
             "poids": 1
           }
         ],
@@ -21275,6 +21324,15 @@
             "icone_play": "https://toutes-les-applis.fr/icones/talismans.png",
             "icone_locale": "assets/autopromo/talismans.png",
             "lien_play": "https://play.google.com/store/apps/details?id=kairos2377.talismans",
+            "poids": 1
+          },
+          {
+            "id": "oracle_enfant",
+            "package": "com.kuriocie.oracle_enfant",
+            "nom": "Oracle de l'Enfant intérieur",
+            "icone": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "icone_play": "https://play-lh.googleusercontent.com/pcsb/AEecphZDpIKC_8_KmgDUhH4-XtcVApVXKHBkksaPwzShEABazJpCAMY--W_ZIHwMg-XSHfuV4N1PR6LyGbagcqWJ4knomSe9xqQ=s256-rw",
+            "lien_play": "https://play.google.com/store/apps/details?id=com.kuriocie.oracle_enfant",
             "poids": 1
           }
         ]
