@@ -107,11 +107,11 @@
 
             <div class="generator-toolbar no-print">
               <div class="toolbar-primary">
-                <button id="btn-download-pdf" type="button" class="btn btn-primary">📥 Télécharger cette fiche (PDF A4)</button>
+                <button id="btn-download-pdf" type="button" class="btn btn-primary">📥 Télécharger le PDF A4 à imprimer</button>
                 <button id="btn-download-pack" type="button" class="btn btn-secondary">📚 Télécharger la série complète (4 fiches en 1 PDF)</button>
                 <a class="btn btn-secondary" href="/petits-pas-maternelle/pdfs/eco/petits-pas-ps-trier-vivant-ou-objet-ps.pdf" download>Modèle initial · économie d’encre</a>
                 <a class="btn btn-secondary" href="/petits-pas-maternelle/pdfs/corriges/petits-pas-ps-trier-vivant-ou-objet-ps-corrige.pdf" download>Corrigé du modèle initial (PDF)</a>
-                <button id="btn-print-sheet" type="button" class="btn btn-secondary">🖨️ Imprimer</button>
+                <button id="btn-print-sheet" type="button" class="btn btn-secondary" hidden disabled aria-hidden="true" tabindex="-1" style="display:none!important">Impression directe désactivée</button>
               </div>
               <div class="toolbar-secondary">
                 <button id="btn-new-variant" type="button" class="btn btn-secondary btn-compact">🔄 Nouvelle variante</button>
@@ -167,5 +167,6 @@
       <p>Petits Pas Maternelle — Fiches A4 imprimables et jeux éducatifs. Zéro publicité, zéro cookie, zéro traceur.</p>
     </div>
   </footer>
+  <script src="/petits-pas-maternelle/assets/pdf-print-safe-v1.js" defer></script>
 </body>
 </html>
