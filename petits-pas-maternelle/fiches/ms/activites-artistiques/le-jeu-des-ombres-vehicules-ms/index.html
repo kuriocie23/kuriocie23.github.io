@@ -29,10 +29,10 @@
   <meta name="theme-color" content="#B84A39">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Petits Pas Maternelle","url":"https://kuriocie23.github.io/petits-pas-maternelle/","slogan":"Apprendre, pas à pas."}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://kuriocie23.github.io/petits-pas-maternelle/"},{"@type":"ListItem","position":2,"name":"Fiches","item":"https://kuriocie23.github.io/petits-pas-maternelle/fiches/"},{"@type":"ListItem","position":3,"name":"MS","item":"https://kuriocie23.github.io/petits-pas-maternelle/fiches/ms/"},{"@type":"ListItem","position":4,"name":"Geste graphique et formes","item":"https://kuriocie23.github.io/petits-pas-maternelle/fiches/ms/activites-artistiques/"},{"@type":"ListItem","position":5,"name":"Le jeu des ombres : véhicules","item":"https://kuriocie23.github.io/petits-pas-maternelle/fiches/ms/activites-artistiques/le-jeu-des-ombres-vehicules-ms/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Fiche MS : Le jeu des ombres : véhicules","description":"L'enfant s'entraîne sur : associer un objet complexe à sa silhouette.","educationalLevel":"Moyenne Section","learningResourceType":"Fiche imprimable A4","inLanguage":"fr","isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"student"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Fiche MS : Le jeu des ombres : véhicules","description":"Associe chaque dessin de « Le jeu des ombres : véhicules » à son ombre.","educationalLevel":"Moyenne Section","learningResourceType":"Fiche imprimable A4","inLanguage":"fr","isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"student"}}</script>
   <script type="module" crossorigin src="/petits-pas-maternelle/assets/jspdf-vendor-B2zLDrtF.js"></script>
-  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-Dqv-Rgf7.js"></script>
-  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-BqYRQlPS.css">
+  <script type="module" crossorigin src="/petits-pas-maternelle/assets/main-JgPdSA3v.js"></script>
+  <link rel="stylesheet" crossorigin href="/petits-pas-maternelle/assets/main-BNgVT2e4.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -80,6 +80,46 @@
             data-seed="276"
             data-note1="Objectif (MS) : associer un objet complexe à sa silhouette."
             data-note2="undefined">
+            <div class="sheet-stage">
+              <div class="sheet-preview-bar no-print">
+                <button id="btn-zoom-sheet" type="button" class="btn btn-secondary">Agrandir la fiche</button>
+                <button id="btn-download-pdf" type="button" class="btn btn-primary">Télécharger le PDF A4</button>
+                <button id="btn-print-sheet" type="button" class="btn btn-secondary">Imprimer</button>
+              </div>
+              <article class="worksheet-sheet" aria-label="Aperçu de la fiche A4 imprimable">
+                <div id="ws-svg-container"></div>
+              </article>
+              <article id="ws-answer-sheet" class="worksheet-sheet worksheet-answer-key" hidden aria-label="Corrigé de la fiche">
+                <div id="ws-answer-svg"></div>
+              </article>
+            </div>
+
+            <div class="generator-toolbar no-print">
+              <div class="toolbar-primary">
+                <button id="btn-download-pack" type="button" class="btn btn-secondary">Télécharger la série (4 fiches)</button>
+                <a class="btn btn-secondary" href="/petits-pas-maternelle/pdfs/eco/petits-pas-ms-le-jeu-des-ombres-vehicules-ms.pdf" download>Économie d’encre</a>
+                <a class="btn btn-secondary" href="/petits-pas-maternelle/pdfs/corriges/petits-pas-ms-le-jeu-des-ombres-vehicules-ms-corrige.pdf" download>Corrigé PDF</a>
+              </div>
+              <div class="toolbar-secondary">
+                <button id="btn-new-variant" type="button" class="btn btn-secondary btn-compact">Nouvelle variante</button>
+                <div class="control-group control-inline">
+                  <label for="gen-niveau">Niveau</label>
+                  <select id="gen-niveau">
+                    <option value="facile">Facile</option>
+                    <option value="standard" selected>Standard</option>
+                    <option value="defi">Défi</option>
+                  </select>
+                </div>
+                <label class="checkbox-label">
+                  <input id="chk-eco-ink" type="checkbox"> Économie d’encre
+                </label>
+                <label class="checkbox-label">
+                  <input id="chk-answer-key" type="checkbox"> Corrigé
+                </label>
+                <span id="pdf-status" class="filter-count-text" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+
             
             <div class="series-selector no-print" id="series-selector" role="group" aria-label="Série progressive de 4 fiches">
               
@@ -105,41 +145,13 @@
               </button>
             </div>
 
-            <div class="generator-toolbar no-print">
-              <div class="toolbar-primary">
-                <button id="btn-download-pdf" type="button" class="btn btn-primary">📥 Télécharger cette fiche (PDF A4)</button>
-                <button id="btn-download-pack" type="button" class="btn btn-secondary">📚 Télécharger la série complète (4 fiches en 1 PDF)</button>
-                <a class="btn btn-secondary" href="/petits-pas-maternelle/pdfs/eco/petits-pas-ms-le-jeu-des-ombres-vehicules-ms.pdf" download>Modèle initial · économie d’encre</a>
-                <a class="btn btn-secondary" href="/petits-pas-maternelle/pdfs/corriges/petits-pas-ms-le-jeu-des-ombres-vehicules-ms-corrige.pdf" download>Corrigé du modèle initial (PDF)</a>
-                <button id="btn-print-sheet" type="button" class="btn btn-secondary">🖨️ Imprimer</button>
+            <dialog id="sheet-zoom" class="sheet-zoom no-print" aria-label="Fiche agrandie">
+              <div class="sheet-zoom-bar">
+                <strong>Fiche agrandie</strong>
+                <button id="btn-zoom-close" type="button" class="btn btn-secondary">Fermer</button>
               </div>
-              <div class="toolbar-secondary">
-                <button id="btn-new-variant" type="button" class="btn btn-secondary btn-compact">🔄 Nouvelle variante</button>
-                <div class="control-group control-inline">
-                  <label for="gen-niveau">Niveau</label>
-                  <select id="gen-niveau">
-                    <option value="facile">Facile</option>
-                    <option value="standard" selected>Standard</option>
-                    <option value="defi">Défi</option>
-                  </select>
-                </div>
-                <label class="checkbox-label">
-                  <input id="chk-eco-ink" type="checkbox"> Économie d’encre
-                </label>
-                <label class="checkbox-label">
-                  <input id="chk-answer-key" type="checkbox"> Corrigé
-                </label>
-                <span id="pdf-status" class="filter-count-text" role="status" aria-live="polite"></span>
-              </div>
-            </div>
-
-            <article class="worksheet-sheet" aria-label="Aperçu de la fiche A4 imprimable">
-              <div id="ws-svg-container"></div>
-            </article>
-
-            <article id="ws-answer-sheet" class="worksheet-sheet worksheet-answer-key" hidden aria-label="Corrigé de la fiche">
-              <div id="ws-answer-svg"></div>
-            </article>
+              <div id="sheet-zoom-body" class="sheet-zoom-body"></div>
+            </dialog>
           </section>
 
           <section class="fiche-seo-details">
