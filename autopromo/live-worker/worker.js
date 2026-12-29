@@ -443,14 +443,32 @@ async function handleSave(request, env, origin) {
     "X-GitHub-Api-Version": "2022-11-28",
   };
 
-  const getRes = await fetch(GITHUB_CONTENTS_URL + "?ref=main", { headers: ghHeaders });
+  // Contents metadata omits inline base64 content above 1 MiB.
+  const getRes = await fetch(GITHUB_CONTENTS_URL + "?ref=main", {
+    headers: { ...ghHeaders, "Accept": "application/vnd.github.object+json" },
+  });
   if (!getRes.ok) {
     return json(origin, { erreur: "Impossible de lire config.json sur GitHub (HTTP " + getRes.status + ")." }, 502, noStore);
   }
   const getData = await getRes.json();
   let actuel;
   try {
-    actuel = JSON.parse(base64ToUtf8(getData.content));
+    if (!/^[0-9a-f]{40}$/i.test(getData.sha || "")) {
+      throw new Error("SHA manquant");
+    }
+    if (getData.encoding === "base64" && getData.content) {
+      actuel = JSON.parse(base64ToUtf8(getData.content));
+    } else {
+      // Read the immutable blob matching the exact SHA used for the PUT.
+      const blobRes = await fetch(
+        "https://api.github.com/repos/kuriocie23/kuriocie23.github.io/git/blobs/" + getData.sha,
+        { headers: { ...ghHeaders, "Accept": "application/vnd.github.raw+json" } }
+      );
+      if (!blobRes.ok) {
+        return json(origin, { erreur: "Impossible de lire le blob config.json (HTTP " + blobRes.status + ")." }, 502, noStore);
+      }
+      actuel = JSON.parse(await blobRes.text());
+    }
   } catch (_) {
     return json(origin, { erreur: "config.json actuel illisible sur GitHub." }, 502, noStore);
   }
@@ -466,7 +484,7 @@ async function handleSave(request, env, origin) {
     headers: { ...ghHeaders, "Content-Type": "application/json" },
     body: JSON.stringify({
       message: "autopromo : mise à jour depuis la page",
-      content: utf8ToBase64(JSON.stringify(out, null, 2) + "\n"),
+      content: utf8ToBase64(JSON.stringify(out) + "\n"),
       sha: getData.sha,
       branch: "main",
     }),
