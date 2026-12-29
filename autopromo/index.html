@@ -1337,7 +1337,7 @@ async function lireConfigGitHub() {
 function peutAppliquerConfigDistante(obj, force) {
   if (!obj || !obj.sources) return false;
   if (!config) return true;
-  if (saveRunning || savePending || saveTimer) return false;
+  if (dirty || saveRunning || savePending || saveTimer) return false;
   const now = Date.now();
   if (now - lastLocalEditAt < 120000) return false;
   if (lastSaveAt && (now - lastSaveAt < 120000)) return false;
@@ -1350,7 +1350,7 @@ function peutAppliquerConfigDistante(obj, force) {
 }
 
 async function essayerFetch(force = false) {
-  if (!force && config && (saveRunning || savePending || saveTimer || (Date.now() - lastLocalEditAt < 120000))) {
+  if (!force && config && (dirty || saveRunning || savePending || saveTimer || (Date.now() - lastLocalEditAt < 120000))) {
     return;
   }
   try {
@@ -1377,7 +1377,13 @@ async function essayerFetch(force = false) {
   await chargerStatsDistant();
 }
 
-$("btnLoadRemote").addEventListener("click", () => essayerFetch(true));
+$("btnLoadRemote").addEventListener("click", () => {
+  if (dirty) {
+    setSavePill("is-error", "Modifications non enregistrées : enregistrez ou exportez avant de recharger.");
+    return;
+  }
+  essayerFetch(true);
+});
 $("fileConfig").addEventListener("change", async (ev) => {
   const f = ev.target.files[0];
   if (!f) return;
@@ -1479,21 +1485,14 @@ $("btnSaveOnline").addEventListener("click", enregistrerEnLigne);
 $("btnSave").addEventListener("click", () => {
   if (!config) return;
   const out = { ...config };
-  out.updated_at = new Date().toISOString();
-  out.statut = "brouillon — non publié";
+  // Export a restorable copy without changing server metadata or save state.
   const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
   a.download = "config.json";
   a.click();
   URL.revokeObjectURL(a.href);
-  dirty = false;
-  config.updated_at = out.updated_at;
-  const meta = $("configMeta");
-  if (meta) {
-    meta.textContent = metaTexte();
-    meta.classList.remove("dirty");
-  }
+  // Export is not a successful online save; preserve dirty and timestamps.
 });
 
 function rendreStats(data) {
