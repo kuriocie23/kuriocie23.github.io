@@ -3,38 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hier, aujourd’hui, demain (réinvestir) | MiniScola</title>
-  <meta name="description" content="Hier, aujourd’hui, demain (réinvestir) : fiche maternelle PS à imprimer. Remets les moments dans l’ordre.">
+  <title>Les moments de la journée (réinvestir) | MiniScola</title>
+  <meta name="description" content="Les moments de la journée (réinvestir) : fiche maternelle PS à imprimer. Observe les moments de la journée.">
   <link rel="canonical" href="https://miniscola.com/fr/fiches/ps/temps/temps-hier,-3-ps/">
   <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/ps/temps/temps-hier,-3-ps/">
   <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/ps/temps/temps-hier,-3-ps/">
-  <meta property="og:title" content="Hier, aujourd’hui, demain (réinvestir) | MiniScola">
-  <meta property="og:description" content="Hier, aujourd’hui, demain (réinvestir) : fiche maternelle PS à imprimer. Remets les moments dans l’ordre.">
+  <meta property="og:title" content="Les moments de la journée (réinvestir) | MiniScola">
+  <meta property="og:description" content="Les moments de la journée (réinvestir) : fiche maternelle PS à imprimer. Observe les moments de la journée.">
   <meta property="og:url" content="https://miniscola.com/fr/fiches/ps/temps/temps-hier,-3-ps/">
   <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
   <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Hier, aujourd’hui, demain (réinvestir)", "inLanguage": "fr", "isAccessibleForFree": true}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Les moments de la journée (réinvestir)", "inLanguage": "fr", "isAccessibleForFree": true}</script>
   <script src="/fr/miniscola-ui.js" defer></script>
 </head>
 <body>
   <header class="site-header"><div class="container header-inner"><a class="brand-link" href="/fr/"><span>MiniScola</span></a>
   <nav class="primary-nav"><ul class="nav-list"><li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches A4</a></li><li><a href="/fr/jeux/">Jeux</a></li></ul></nav></div></header>
   <main class="container">
-    <h1>Hier, aujourd’hui, demain (réinvestir)</h1>
-    <p>Remets les moments dans l’ordre.</p>
+    <h1>Les moments de la journée (réinvestir)</h1>
+    <p>Observe les moments de la journée.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-temps-hier,-3-ps.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-temps-hier,-3-ps.pdf" download>Économie d’encre</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/corriges/riche-temps-hier,-3-ps-corrige.pdf" download>Corrigé</a>
       <button type="button" class="btn btn-secondary" id="btn-print-sheet">Imprimer</button>
     </div>
-    <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-temps-hier,-3-ps.jpg" alt="Aperçu : Hier, aujourd’hui, demain (réinvestir)" width="800" height="520"></article>
+    <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-temps-hier,-3-ps.jpg" alt="Aperçu : Les moments de la journée (réinvestir)" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Remets les moments dans l’ordre.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Observe les moments de la journée."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>

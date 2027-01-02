@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Longueurs et contenances (découvrir) | MiniScola</title>
-  <meta name="description" content="Longueurs et contenances (découvrir) : fiche maternelle GS à imprimer. Compare et relie ce qui va ensemble.">
+  <meta name="description" content="Longueurs et contenances (découvrir) : fiche maternelle GS à imprimer. Relie chaque image à la bonne idée de longueur ou de quantité.">
   <link rel="canonical" href="https://miniscola.com/fr/fiches/gs/formes/formes-longueurs-1-gs/">
   <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/gs/formes/formes-longueurs-1-gs/">
   <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/gs/formes/formes-longueurs-1-gs/">
   <meta property="og:title" content="Longueurs et contenances (découvrir) | MiniScola">
-  <meta property="og:description" content="Longueurs et contenances (découvrir) : fiche maternelle GS à imprimer. Compare et relie ce qui va ensemble.">
+  <meta property="og:description" content="Longueurs et contenances (découvrir) : fiche maternelle GS à imprimer. Relie chaque image à la bonne idée de longueur ou de quantité.">
   <meta property="og:url" content="https://miniscola.com/fr/fiches/gs/formes/formes-longueurs-1-gs/">
   <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
   <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
@@ -21,8 +21,9 @@
   <nav class="primary-nav"><ul class="nav-list"><li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches A4</a></li><li><a href="/fr/jeux/">Jeux</a></li></ul></nav></div></header>
   <main class="container">
     <h1>Longueurs et contenances (découvrir)</h1>
-    <p>Compare et relie ce qui va ensemble.</p>
+    <p>Relie chaque image à la bonne idée de longueur ou de quantité.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-formes-longueurs-1-gs.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-formes-longueurs-1-gs.pdf" download>Économie d’encre</a>
@@ -32,9 +33,13 @@
     <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-formes-longueurs-1-gs.jpg" alt="Aperçu : Longueurs et contenances (découvrir)" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Compare et relie ce qui va ensemble.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Relie chaque image à la bonne idée de longueur ou de quantité."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>

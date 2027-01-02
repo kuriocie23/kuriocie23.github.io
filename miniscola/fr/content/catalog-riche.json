@@ -8,7 +8,9 @@
     "kind": "lettre",
     "letter": "A",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "avion"
   },
   {
     "level": "ms",
@@ -19,7 +21,9 @@
     "kind": "lettre",
     "letter": "A",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "avion"
   },
   {
     "level": "gs",
@@ -30,7 +34,9 @@
     "kind": "lettre",
     "letter": "A",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "avion"
   },
   {
     "level": "ps",
@@ -41,7 +47,9 @@
     "kind": "lettre",
     "letter": "B",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "ballon"
   },
   {
     "level": "ms",
@@ -52,7 +60,9 @@
     "kind": "lettre",
     "letter": "B",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "ballon"
   },
   {
     "level": "gs",
@@ -63,7 +73,9 @@
     "kind": "lettre",
     "letter": "B",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "ballon"
   },
   {
     "level": "ps",
@@ -74,7 +86,9 @@
     "kind": "lettre",
     "letter": "C",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "chat"
   },
   {
     "level": "ms",
@@ -85,7 +99,9 @@
     "kind": "lettre",
     "letter": "C",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "chat"
   },
   {
     "level": "gs",
@@ -96,7 +112,9 @@
     "kind": "lettre",
     "letter": "C",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "chat"
   },
   {
     "level": "ps",
@@ -107,7 +125,9 @@
     "kind": "lettre",
     "letter": "D",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "domino"
   },
   {
     "level": "ms",
@@ -118,7 +138,9 @@
     "kind": "lettre",
     "letter": "D",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "domino"
   },
   {
     "level": "gs",
@@ -129,7 +151,9 @@
     "kind": "lettre",
     "letter": "D",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "domino"
   },
   {
     "level": "ps",
@@ -140,7 +164,9 @@
     "kind": "lettre",
     "letter": "E",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "école"
   },
   {
     "level": "ms",
@@ -151,7 +177,9 @@
     "kind": "lettre",
     "letter": "E",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "école"
   },
   {
     "level": "gs",
@@ -162,7 +190,9 @@
     "kind": "lettre",
     "letter": "E",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "école"
   },
   {
     "level": "ps",
@@ -173,7 +203,9 @@
     "kind": "lettre",
     "letter": "F",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "fleur"
   },
   {
     "level": "ms",
@@ -184,7 +216,9 @@
     "kind": "lettre",
     "letter": "F",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "fleur"
   },
   {
     "level": "gs",
@@ -195,7 +229,9 @@
     "kind": "lettre",
     "letter": "F",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "fleur"
   },
   {
     "level": "ps",
@@ -206,7 +242,9 @@
     "kind": "lettre",
     "letter": "G",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "gare"
   },
   {
     "level": "ms",
@@ -217,7 +255,9 @@
     "kind": "lettre",
     "letter": "G",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "gare"
   },
   {
     "level": "gs",
@@ -228,7 +268,9 @@
     "kind": "lettre",
     "letter": "G",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "gare"
   },
   {
     "level": "ps",
@@ -239,7 +281,9 @@
     "kind": "lettre",
     "letter": "H",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "maison"
   },
   {
     "level": "ms",
@@ -250,7 +294,9 @@
     "kind": "lettre",
     "letter": "H",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "maison"
   },
   {
     "level": "gs",
@@ -261,7 +307,9 @@
     "kind": "lettre",
     "letter": "H",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "maison"
   },
   {
     "level": "ps",
@@ -272,7 +320,9 @@
     "kind": "lettre",
     "letter": "I",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "île"
   },
   {
     "level": "ms",
@@ -283,7 +333,9 @@
     "kind": "lettre",
     "letter": "I",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "île"
   },
   {
     "level": "gs",
@@ -294,7 +346,9 @@
     "kind": "lettre",
     "letter": "I",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "île"
   },
   {
     "level": "ps",
@@ -305,7 +359,9 @@
     "kind": "lettre",
     "letter": "J",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "jupe"
   },
   {
     "level": "ms",
@@ -316,7 +372,9 @@
     "kind": "lettre",
     "letter": "J",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "jupe"
   },
   {
     "level": "gs",
@@ -327,7 +385,9 @@
     "kind": "lettre",
     "letter": "J",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "jupe"
   },
   {
     "level": "ps",
@@ -338,7 +398,9 @@
     "kind": "lettre",
     "letter": "K",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "koala"
   },
   {
     "level": "ms",
@@ -349,7 +411,9 @@
     "kind": "lettre",
     "letter": "K",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "koala"
   },
   {
     "level": "gs",
@@ -360,7 +424,9 @@
     "kind": "lettre",
     "letter": "K",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "koala"
   },
   {
     "level": "ps",
@@ -371,7 +437,9 @@
     "kind": "lettre",
     "letter": "L",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "lapin"
   },
   {
     "level": "ms",
@@ -382,7 +450,9 @@
     "kind": "lettre",
     "letter": "L",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "lapin"
   },
   {
     "level": "gs",
@@ -393,7 +463,9 @@
     "kind": "lettre",
     "letter": "L",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "lapin"
   },
   {
     "level": "ps",
@@ -404,7 +476,9 @@
     "kind": "lettre",
     "letter": "M",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "maison"
   },
   {
     "level": "ms",
@@ -415,7 +489,9 @@
     "kind": "lettre",
     "letter": "M",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "maison"
   },
   {
     "level": "gs",
@@ -426,7 +502,9 @@
     "kind": "lettre",
     "letter": "M",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "maison"
   },
   {
     "level": "ps",
@@ -437,7 +515,9 @@
     "kind": "lettre",
     "letter": "N",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "nuage"
   },
   {
     "level": "ms",
@@ -448,7 +528,9 @@
     "kind": "lettre",
     "letter": "N",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "nuage"
   },
   {
     "level": "gs",
@@ -459,7 +541,9 @@
     "kind": "lettre",
     "letter": "N",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "nuage"
   },
   {
     "level": "ps",
@@ -470,7 +554,9 @@
     "kind": "lettre",
     "letter": "O",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "orange"
   },
   {
     "level": "ms",
@@ -481,7 +567,9 @@
     "kind": "lettre",
     "letter": "O",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "orange"
   },
   {
     "level": "gs",
@@ -492,7 +580,9 @@
     "kind": "lettre",
     "letter": "O",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "orange"
   },
   {
     "level": "ps",
@@ -503,7 +593,9 @@
     "kind": "lettre",
     "letter": "P",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "pomme"
   },
   {
     "level": "ms",
@@ -514,7 +606,9 @@
     "kind": "lettre",
     "letter": "P",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "pomme"
   },
   {
     "level": "gs",
@@ -525,7 +619,9 @@
     "kind": "lettre",
     "letter": "P",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "pomme"
   },
   {
     "level": "ps",
@@ -536,7 +632,9 @@
     "kind": "lettre",
     "letter": "Q",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "quatre"
   },
   {
     "level": "ms",
@@ -547,7 +645,9 @@
     "kind": "lettre",
     "letter": "Q",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "quatre"
   },
   {
     "level": "gs",
@@ -558,7 +658,9 @@
     "kind": "lettre",
     "letter": "Q",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "quatre"
   },
   {
     "level": "ps",
@@ -569,7 +671,9 @@
     "kind": "lettre",
     "letter": "R",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "robot"
   },
   {
     "level": "ms",
@@ -580,7 +684,9 @@
     "kind": "lettre",
     "letter": "R",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "robot"
   },
   {
     "level": "gs",
@@ -591,7 +697,9 @@
     "kind": "lettre",
     "letter": "R",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "robot"
   },
   {
     "level": "ps",
@@ -602,7 +710,9 @@
     "kind": "lettre",
     "letter": "S",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "soleil"
   },
   {
     "level": "ms",
@@ -613,7 +723,9 @@
     "kind": "lettre",
     "letter": "S",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "soleil"
   },
   {
     "level": "gs",
@@ -624,7 +736,9 @@
     "kind": "lettre",
     "letter": "S",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "soleil"
   },
   {
     "level": "ps",
@@ -635,7 +749,9 @@
     "kind": "lettre",
     "letter": "T",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "table"
   },
   {
     "level": "ms",
@@ -646,7 +762,9 @@
     "kind": "lettre",
     "letter": "T",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "table"
   },
   {
     "level": "gs",
@@ -657,7 +775,9 @@
     "kind": "lettre",
     "letter": "T",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "table"
   },
   {
     "level": "ps",
@@ -668,7 +788,9 @@
     "kind": "lettre",
     "letter": "U",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "usine"
   },
   {
     "level": "ms",
@@ -679,7 +801,9 @@
     "kind": "lettre",
     "letter": "U",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "usine"
   },
   {
     "level": "gs",
@@ -690,7 +814,9 @@
     "kind": "lettre",
     "letter": "U",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "usine"
   },
   {
     "level": "ps",
@@ -701,7 +827,9 @@
     "kind": "lettre",
     "letter": "V",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "vélo"
   },
   {
     "level": "ms",
@@ -712,7 +840,9 @@
     "kind": "lettre",
     "letter": "V",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "vélo"
   },
   {
     "level": "gs",
@@ -723,7 +853,9 @@
     "kind": "lettre",
     "letter": "V",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "vélo"
   },
   {
     "level": "ps",
@@ -734,7 +866,9 @@
     "kind": "lettre",
     "letter": "W",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "wagon"
   },
   {
     "level": "ms",
@@ -745,7 +879,9 @@
     "kind": "lettre",
     "letter": "W",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "wagon"
   },
   {
     "level": "gs",
@@ -756,7 +892,9 @@
     "kind": "lettre",
     "letter": "W",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "wagon"
   },
   {
     "level": "ps",
@@ -767,7 +905,9 @@
     "kind": "lettre",
     "letter": "X",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "taxi"
   },
   {
     "level": "ms",
@@ -778,7 +918,9 @@
     "kind": "lettre",
     "letter": "X",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "taxi"
   },
   {
     "level": "gs",
@@ -789,7 +931,9 @@
     "kind": "lettre",
     "letter": "X",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "taxi"
   },
   {
     "level": "ps",
@@ -800,7 +944,9 @@
     "kind": "lettre",
     "letter": "Y",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "yaourt"
   },
   {
     "level": "ms",
@@ -811,7 +957,9 @@
     "kind": "lettre",
     "letter": "Y",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "yaourt"
   },
   {
     "level": "gs",
@@ -822,7 +970,9 @@
     "kind": "lettre",
     "letter": "Y",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "yaourt"
   },
   {
     "level": "ps",
@@ -833,7 +983,9 @@
     "kind": "lettre",
     "letter": "Z",
     "script": "capitale",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "zèbre"
   },
   {
     "level": "ms",
@@ -844,7 +996,9 @@
     "kind": "lettre",
     "letter": "Z",
     "script": "script",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "zèbre"
   },
   {
     "level": "gs",
@@ -855,7 +1009,9 @@
     "kind": "lettre",
     "letter": "Z",
     "script": "cursive",
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1,
+    "hint": "zèbre"
   },
   {
     "level": "ps",
@@ -918,7 +1074,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -981,7 +1138,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -1016,8 +1174,8 @@
           false
         ],
         [
-          "lit",
-          "chat",
+          "niche",
+          "niche",
           true
         ],
         [
@@ -1028,8 +1186,8 @@
       ],
       [
         [
-          "lit",
-          "soleil",
+          "chat",
+          "chat",
           false
         ],
         [
@@ -1044,7 +1202,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -1067,15 +1226,15 @@
           false
         ],
         [
-          "moto",
-          "soleil",
+          "chat",
+          "chat",
           false
         ]
       ],
       [
         [
-          "vélo",
-          "arbre",
+          "chat",
+          "chat",
           false
         ],
         [
@@ -1084,7 +1243,7 @@
           true
         ],
         [
-          "moto",
+          "maison",
           "maison",
           false
         ]
@@ -1096,8 +1255,8 @@
           false
         ],
         [
-          "moto",
-          "arbre",
+          "chat",
+          "chat",
           false
         ],
         [
@@ -1107,7 +1266,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -1170,7 +1330,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -1233,7 +1394,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -1296,7 +1458,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -1359,7 +1522,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -1422,7 +1586,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -1485,7 +1650,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -1548,7 +1714,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -1611,7 +1778,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -1674,7 +1842,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -1737,7 +1906,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -1800,7 +1970,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -1863,7 +2034,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -1926,7 +2098,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -1989,7 +2162,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2052,7 +2226,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2115,7 +2290,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2150,8 +2326,8 @@
           false
         ],
         [
-          "vache",
-          "chat",
+          "cochon",
+          "cochon",
           true
         ],
         [
@@ -2168,7 +2344,7 @@
         ],
         [
           "moto",
-          "arbre",
+          "moto",
           false
         ],
         [
@@ -2178,7 +2354,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2241,7 +2418,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2304,7 +2482,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2367,7 +2546,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2430,7 +2610,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2493,7 +2674,8 @@
         ]
       ]
     ],
-    "languageSpecific": true
+    "languageSpecific": true,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2503,7 +2685,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "vertical",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2513,7 +2696,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "vertical",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2523,7 +2707,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "vertical",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2533,7 +2718,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "horizontal",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2543,7 +2729,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "horizontal",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2553,7 +2740,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "horizontal",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2563,7 +2751,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "circle",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2573,7 +2762,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "circle",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2583,7 +2773,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "circle",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2593,7 +2784,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "wave",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2603,7 +2795,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "wave",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2613,7 +2806,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "wave",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2623,7 +2817,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "bridge",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2633,7 +2828,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "bridge",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
@@ -2643,7 +2839,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "bridge",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2653,7 +2850,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "vertical",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2663,7 +2861,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "vertical",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2673,7 +2872,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "vertical",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2683,7 +2883,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "horizontal",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2693,7 +2894,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "horizontal",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2703,7 +2905,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "horizontal",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2713,7 +2916,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "circle",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2723,7 +2927,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "circle",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2733,7 +2938,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "circle",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2743,7 +2949,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "wave",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2753,7 +2960,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "wave",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2763,7 +2971,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "wave",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2773,7 +2982,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "bridge",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2783,7 +2993,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "bridge",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ms",
@@ -2793,7 +3004,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "bridge",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2803,7 +3015,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "vertical",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2813,7 +3026,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "vertical",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2823,7 +3037,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "vertical",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2833,7 +3048,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "horizontal",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2843,7 +3059,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "horizontal",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2853,7 +3070,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "horizontal",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2863,7 +3081,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "circle",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2873,7 +3092,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "circle",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2883,7 +3103,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "circle",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2893,7 +3114,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "wave",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2903,7 +3125,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "wave",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2913,7 +3136,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "wave",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2923,7 +3147,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "bridge",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2933,7 +3158,8 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "bridge",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "gs",
@@ -2943,411 +3169,280 @@
     "instruction": "Pars du point rouge et suis les pointillés.",
     "kind": "graphisme",
     "motif": "bridge",
-    "languageSpecific": false
+    "languageSpecific": false,
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "monde",
     "slug": "monde-le-1-ps",
     "title": "Le corps et les sens (découvrir)",
-    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "instruction": "Relie chaque partie du corps à ce qu’elle permet de faire.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "yeux",
+      "oreille",
+      "nez",
+      "bouche"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "voir",
+      "entendre",
+      "sentir une odeur",
+      "goûter"
+    ],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "monde",
     "slug": "monde-le-2-ps",
     "title": "Le corps et les sens (s’entraîner)",
-    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "instruction": "Relie chaque partie du corps à ce qu’elle permet de faire.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "yeux",
+      "oreille",
+      "nez",
+      "bouche"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "voir",
+      "entendre",
+      "sentir une odeur",
+      "goûter"
+    ],
+    "variant": 2
   },
   {
     "level": "ps",
     "domain": "monde",
     "slug": "monde-le-3-ps",
     "title": "Le corps et les sens (réinvestir)",
-    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "instruction": "Relie chaque partie du corps à ce qu’elle permet de faire.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "yeux",
+      "oreille",
+      "nez",
+      "bouche"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "voir",
+      "entendre",
+      "sentir une odeur",
+      "goûter"
+    ],
+    "variant": 3
   },
   {
     "level": "ps",
     "domain": "monde",
     "slug": "monde-les-1-ps",
     "title": "Les saisons autour de nous (découvrir)",
-    "instruction": "Relie la scène à la bonne idée.",
+    "instruction": "Relie chaque image à la saison qui lui correspond.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "fleur",
+      "soleil",
+      "nuage",
+      "arbre"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "le printemps",
+      "l’été",
+      "l’automne",
+      "l’hiver"
+    ],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "monde",
     "slug": "monde-les-2-ps",
     "title": "Les saisons autour de nous (s’entraîner)",
-    "instruction": "Relie la scène à la bonne idée.",
+    "instruction": "Relie chaque image à la saison qui lui correspond.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "fleur",
+      "soleil",
+      "nuage",
+      "arbre"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "le printemps",
+      "l’été",
+      "l’automne",
+      "l’hiver"
+    ],
+    "variant": 2
   },
   {
     "level": "ps",
     "domain": "monde",
     "slug": "monde-les-3-ps",
     "title": "Les saisons autour de nous (réinvestir)",
-    "instruction": "Relie la scène à la bonne idée.",
+    "instruction": "Relie chaque image à la saison qui lui correspond.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "fleur",
+      "soleil",
+      "nuage",
+      "arbre"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "le printemps",
+      "l’été",
+      "l’automne",
+      "l’hiver"
+    ],
+    "variant": 3
   },
   {
     "level": "ps",
     "domain": "monde",
     "slug": "monde-animaux-1-ps",
     "title": "Animaux et nature (découvrir)",
-    "instruction": "Relie le dessin au mot qui le nomme.",
+    "instruction": "Relie chaque animal à ce qu’il mange.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "lapin",
+      "oiseau",
+      "vache",
+      "poule"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "la carotte",
+      "les graines",
+      "l’herbe",
+      "le grain de maïs"
+    ],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "monde",
     "slug": "monde-animaux-2-ps",
     "title": "Animaux et nature (s’entraîner)",
-    "instruction": "Relie le dessin au mot qui le nomme.",
+    "instruction": "Relie chaque animal à ce qu’il mange.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "lapin",
+      "oiseau",
+      "vache",
+      "poule"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "la carotte",
+      "les graines",
+      "l’herbe",
+      "le grain de maïs"
+    ],
+    "variant": 2
   },
   {
     "level": "ps",
     "domain": "monde",
     "slug": "monde-animaux-3-ps",
     "title": "Animaux et nature (réinvestir)",
-    "instruction": "Relie le dessin au mot qui le nomme.",
+    "instruction": "Relie chaque animal à ce qu’il mange.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "lapin",
+      "oiseau",
+      "vache",
+      "poule"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "la carotte",
+      "les graines",
+      "l’herbe",
+      "le grain de maïs"
+    ],
+    "variant": 3
   },
   {
     "level": "ps",
     "domain": "formes",
     "slug": "formes-longueurs-1-ps",
     "title": "Longueurs et contenances (découvrir)",
-    "instruction": "Compare et relie ce qui va ensemble.",
+    "instruction": "Relie chaque image à la bonne idée de longueur ou de quantité.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "maison",
-        "maison"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "carotte",
+      "banane",
+      "tasse",
+      "soupe"
     ],
     "right": [
-      "rond",
-      "carré",
-      "grand",
-      "petit"
-    ]
+      "court",
+      "long",
+      "une petite tasse",
+      "un bol plein"
+    ],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "formes",
     "slug": "formes-longueurs-2-ps",
     "title": "Longueurs et contenances (s’entraîner)",
-    "instruction": "Compare et relie ce qui va ensemble.",
+    "instruction": "Relie chaque image à la bonne idée de longueur ou de quantité.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "maison",
-        "maison"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "carotte",
+      "banane",
+      "tasse",
+      "soupe"
     ],
     "right": [
-      "rond",
-      "carré",
-      "grand",
-      "petit"
-    ]
+      "court",
+      "long",
+      "une petite tasse",
+      "un bol plein"
+    ],
+    "variant": 2
   },
   {
     "level": "ps",
     "domain": "formes",
     "slug": "formes-longueurs-3-ps",
     "title": "Longueurs et contenances (réinvestir)",
-    "instruction": "Compare et relie ce qui va ensemble.",
+    "instruction": "Relie chaque image à la bonne idée de longueur ou de quantité.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "maison",
-        "maison"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "carotte",
+      "banane",
+      "tasse",
+      "soupe"
     ],
     "right": [
-      "rond",
-      "carré",
-      "grand",
-      "petit"
-    ]
+      "court",
+      "long",
+      "une petite tasse",
+      "un bol plein"
+    ],
+    "variant": 3
   },
   {
     "level": "ps",
     "domain": "temps",
     "slug": "temps-hier,-1-ps",
-    "title": "Hier, aujourd’hui, demain (découvrir)",
-    "instruction": "Remets les moments dans l’ordre.",
-    "kind": "match",
+    "title": "Les moments de la journée (découvrir)",
+    "instruction": "Observe les moments de la journée.",
+    "kind": "temps",
     "languageSpecific": false,
     "left": [
       [
@@ -3372,15 +3467,16 @@
       "midi",
       "soir",
       "nuit"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "temps",
     "slug": "temps-hier,-2-ps",
-    "title": "Hier, aujourd’hui, demain (s’entraîner)",
-    "instruction": "Remets les moments dans l’ordre.",
-    "kind": "match",
+    "title": "Les moments de la journée (s’entraîner)",
+    "instruction": "Observe les moments de la journée.",
+    "kind": "temps",
     "languageSpecific": false,
     "left": [
       [
@@ -3405,15 +3501,16 @@
       "midi",
       "soir",
       "nuit"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ps",
     "domain": "temps",
     "slug": "temps-hier,-3-ps",
-    "title": "Hier, aujourd’hui, demain (réinvestir)",
-    "instruction": "Remets les moments dans l’ordre.",
-    "kind": "match",
+    "title": "Les moments de la journée (réinvestir)",
+    "instruction": "Observe les moments de la journée.",
+    "kind": "temps",
     "languageSpecific": false,
     "left": [
       [
@@ -3438,15 +3535,16 @@
       "midi",
       "soir",
       "nuit"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ps",
     "domain": "oral",
     "slug": "oral-comprendre-1-ps",
     "title": "Comprendre une histoire (découvrir)",
-    "instruction": "Écoute, puis relie l’image à la phrase.",
-    "kind": "match",
+    "instruction": "Écoute l’histoire, puis remets les images dans l’ordre.",
+    "kind": "oral",
     "languageSpecific": true,
     "left": [
       [
@@ -3471,15 +3569,16 @@
       "La maison est rouge.",
       "La pomme est ronde.",
       "Le soleil brille."
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "oral",
     "slug": "oral-comprendre-2-ps",
     "title": "Comprendre une histoire (s’entraîner)",
-    "instruction": "Écoute, puis relie l’image à la phrase.",
-    "kind": "match",
+    "instruction": "Écoute l’histoire, puis remets les images dans l’ordre.",
+    "kind": "oral",
     "languageSpecific": true,
     "left": [
       [
@@ -3504,15 +3603,16 @@
       "La maison est rouge.",
       "La pomme est ronde.",
       "Le soleil brille."
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ps",
     "domain": "oral",
     "slug": "oral-comprendre-3-ps",
     "title": "Comprendre une histoire (réinvestir)",
-    "instruction": "Écoute, puis relie l’image à la phrase.",
-    "kind": "match",
+    "instruction": "Écoute l’histoire, puis remets les images dans l’ordre.",
+    "kind": "oral",
     "languageSpecific": true,
     "left": [
       [
@@ -3537,15 +3637,16 @@
       "La maison est rouge.",
       "La pomme est ronde.",
       "Le soleil brille."
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ps",
     "domain": "arts",
     "slug": "arts-découper-1-ps",
     "title": "Découper et coller (découvrir)",
-    "instruction": "Suis le contour, puis colle.",
-    "kind": "match",
+    "instruction": "Découpe en suivant le trait, puis colle dans le cadre.",
+    "kind": "arts",
     "languageSpecific": false,
     "left": [
       [
@@ -3570,15 +3671,16 @@
       "vert",
       "rouge",
       "orange"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "arts",
     "slug": "arts-découper-2-ps",
     "title": "Découper et coller (s’entraîner)",
-    "instruction": "Suis le contour, puis colle.",
-    "kind": "match",
+    "instruction": "Découpe en suivant le trait, puis colle dans le cadre.",
+    "kind": "arts",
     "languageSpecific": false,
     "left": [
       [
@@ -3603,15 +3705,16 @@
       "vert",
       "rouge",
       "orange"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ps",
     "domain": "arts",
     "slug": "arts-découper-3-ps",
     "title": "Découper et coller (réinvestir)",
-    "instruction": "Suis le contour, puis colle.",
-    "kind": "match",
+    "instruction": "Découpe en suivant le trait, puis colle dans le cadre.",
+    "kind": "arts",
     "languageSpecific": false,
     "left": [
       [
@@ -3636,15 +3739,16 @@
       "vert",
       "rouge",
       "orange"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ps",
     "domain": "vivre",
     "slug": "vivre-les-1-ps",
     "title": "Les émotions et les autres (découvrir)",
-    "instruction": "Choisis le visage ou la phrase qui convient.",
-    "kind": "match",
+    "instruction": "Choisis le visage qui convient.",
+    "kind": "vivre",
     "languageSpecific": false,
     "left": [
       [
@@ -3669,15 +3773,16 @@
       "calme",
       "ensemble",
       "dehors"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "vivre",
     "slug": "vivre-les-2-ps",
     "title": "Les émotions et les autres (s’entraîner)",
-    "instruction": "Choisis le visage ou la phrase qui convient.",
-    "kind": "match",
+    "instruction": "Choisis le visage qui convient.",
+    "kind": "vivre",
     "languageSpecific": false,
     "left": [
       [
@@ -3702,15 +3807,16 @@
       "calme",
       "ensemble",
       "dehors"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ps",
     "domain": "vivre",
     "slug": "vivre-les-3-ps",
     "title": "Les émotions et les autres (réinvestir)",
-    "instruction": "Choisis le visage ou la phrase qui convient.",
-    "kind": "match",
+    "instruction": "Choisis le visage qui convient.",
+    "kind": "vivre",
     "languageSpecific": false,
     "left": [
       [
@@ -3735,15 +3841,16 @@
       "calme",
       "ensemble",
       "dehors"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ps",
     "domain": "nombres",
     "slug": "nombres-petits-1-ps",
     "title": "Petits problèmes illustrés (découvrir)",
-    "instruction": "Compte, puis relie le dessin au nombre.",
-    "kind": "match",
+    "instruction": "Compte les images, puis réponds.",
+    "kind": "nombres",
     "languageSpecific": false,
     "left": [
       [
@@ -3768,15 +3875,16 @@
       "2",
       "3",
       "4"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "nombres",
     "slug": "nombres-petits-2-ps",
     "title": "Petits problèmes illustrés (s’entraîner)",
-    "instruction": "Compte, puis relie le dessin au nombre.",
-    "kind": "match",
+    "instruction": "Compte les images, puis réponds.",
+    "kind": "nombres",
     "languageSpecific": false,
     "left": [
       [
@@ -3801,15 +3909,16 @@
       "2",
       "3",
       "4"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ps",
     "domain": "nombres",
     "slug": "nombres-petits-3-ps",
     "title": "Petits problèmes illustrés (réinvestir)",
-    "instruction": "Compte, puis relie le dessin au nombre.",
-    "kind": "match",
+    "instruction": "Compte les images, puis réponds.",
+    "kind": "nombres",
     "languageSpecific": false,
     "left": [
       [
@@ -3834,411 +3943,280 @@
       "2",
       "3",
       "4"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ms",
     "domain": "monde",
     "slug": "monde-le-1-ms",
     "title": "Le corps et les sens (découvrir)",
-    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "instruction": "Relie chaque partie du corps à ce qu’elle permet de faire.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "yeux",
+      "oreille",
+      "nez",
+      "bouche"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "voir",
+      "entendre",
+      "sentir une odeur",
+      "goûter"
+    ],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "monde",
     "slug": "monde-le-2-ms",
     "title": "Le corps et les sens (s’entraîner)",
-    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "instruction": "Relie chaque partie du corps à ce qu’elle permet de faire.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "yeux",
+      "oreille",
+      "nez",
+      "bouche"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "voir",
+      "entendre",
+      "sentir une odeur",
+      "goûter"
+    ],
+    "variant": 2
   },
   {
     "level": "ms",
     "domain": "monde",
     "slug": "monde-le-3-ms",
     "title": "Le corps et les sens (réinvestir)",
-    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "instruction": "Relie chaque partie du corps à ce qu’elle permet de faire.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "yeux",
+      "oreille",
+      "nez",
+      "bouche"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "voir",
+      "entendre",
+      "sentir une odeur",
+      "goûter"
+    ],
+    "variant": 3
   },
   {
     "level": "ms",
     "domain": "monde",
     "slug": "monde-les-1-ms",
     "title": "Les saisons autour de nous (découvrir)",
-    "instruction": "Relie la scène à la bonne idée.",
+    "instruction": "Relie chaque image à la saison qui lui correspond.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "fleur",
+      "soleil",
+      "nuage",
+      "arbre"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "le printemps",
+      "l’été",
+      "l’automne",
+      "l’hiver"
+    ],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "monde",
     "slug": "monde-les-2-ms",
     "title": "Les saisons autour de nous (s’entraîner)",
-    "instruction": "Relie la scène à la bonne idée.",
+    "instruction": "Relie chaque image à la saison qui lui correspond.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "fleur",
+      "soleil",
+      "nuage",
+      "arbre"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "le printemps",
+      "l’été",
+      "l’automne",
+      "l’hiver"
+    ],
+    "variant": 2
   },
   {
     "level": "ms",
     "domain": "monde",
     "slug": "monde-les-3-ms",
     "title": "Les saisons autour de nous (réinvestir)",
-    "instruction": "Relie la scène à la bonne idée.",
+    "instruction": "Relie chaque image à la saison qui lui correspond.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "fleur",
+      "soleil",
+      "nuage",
+      "arbre"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "le printemps",
+      "l’été",
+      "l’automne",
+      "l’hiver"
+    ],
+    "variant": 3
   },
   {
     "level": "ms",
     "domain": "monde",
     "slug": "monde-animaux-1-ms",
     "title": "Animaux et nature (découvrir)",
-    "instruction": "Relie le dessin au mot qui le nomme.",
+    "instruction": "Relie chaque animal à ce qu’il mange.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "lapin",
+      "oiseau",
+      "vache",
+      "poule"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "la carotte",
+      "les graines",
+      "l’herbe",
+      "le grain de maïs"
+    ],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "monde",
     "slug": "monde-animaux-2-ms",
     "title": "Animaux et nature (s’entraîner)",
-    "instruction": "Relie le dessin au mot qui le nomme.",
+    "instruction": "Relie chaque animal à ce qu’il mange.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "lapin",
+      "oiseau",
+      "vache",
+      "poule"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "la carotte",
+      "les graines",
+      "l’herbe",
+      "le grain de maïs"
+    ],
+    "variant": 2
   },
   {
     "level": "ms",
     "domain": "monde",
     "slug": "monde-animaux-3-ms",
     "title": "Animaux et nature (réinvestir)",
-    "instruction": "Relie le dessin au mot qui le nomme.",
+    "instruction": "Relie chaque animal à ce qu’il mange.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "lapin",
+      "oiseau",
+      "vache",
+      "poule"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "la carotte",
+      "les graines",
+      "l’herbe",
+      "le grain de maïs"
+    ],
+    "variant": 3
   },
   {
     "level": "ms",
     "domain": "formes",
     "slug": "formes-longueurs-1-ms",
     "title": "Longueurs et contenances (découvrir)",
-    "instruction": "Compare et relie ce qui va ensemble.",
+    "instruction": "Relie chaque image à la bonne idée de longueur ou de quantité.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "maison",
-        "maison"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "carotte",
+      "banane",
+      "tasse",
+      "soupe"
     ],
     "right": [
-      "rond",
-      "carré",
-      "grand",
-      "petit"
-    ]
+      "court",
+      "long",
+      "une petite tasse",
+      "un bol plein"
+    ],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "formes",
     "slug": "formes-longueurs-2-ms",
     "title": "Longueurs et contenances (s’entraîner)",
-    "instruction": "Compare et relie ce qui va ensemble.",
+    "instruction": "Relie chaque image à la bonne idée de longueur ou de quantité.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "maison",
-        "maison"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "carotte",
+      "banane",
+      "tasse",
+      "soupe"
     ],
     "right": [
-      "rond",
-      "carré",
-      "grand",
-      "petit"
-    ]
+      "court",
+      "long",
+      "une petite tasse",
+      "un bol plein"
+    ],
+    "variant": 2
   },
   {
     "level": "ms",
     "domain": "formes",
     "slug": "formes-longueurs-3-ms",
     "title": "Longueurs et contenances (réinvestir)",
-    "instruction": "Compare et relie ce qui va ensemble.",
+    "instruction": "Relie chaque image à la bonne idée de longueur ou de quantité.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "maison",
-        "maison"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "carotte",
+      "banane",
+      "tasse",
+      "soupe"
     ],
     "right": [
-      "rond",
-      "carré",
-      "grand",
-      "petit"
-    ]
+      "court",
+      "long",
+      "une petite tasse",
+      "un bol plein"
+    ],
+    "variant": 3
   },
   {
     "level": "ms",
     "domain": "temps",
     "slug": "temps-hier,-1-ms",
-    "title": "Hier, aujourd’hui, demain (découvrir)",
-    "instruction": "Remets les moments dans l’ordre.",
-    "kind": "match",
+    "title": "Les moments de la journée (découvrir)",
+    "instruction": "Observe les moments de la journée.",
+    "kind": "temps",
     "languageSpecific": false,
     "left": [
       [
@@ -4263,15 +4241,16 @@
       "midi",
       "soir",
       "nuit"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "temps",
     "slug": "temps-hier,-2-ms",
-    "title": "Hier, aujourd’hui, demain (s’entraîner)",
-    "instruction": "Remets les moments dans l’ordre.",
-    "kind": "match",
+    "title": "Les moments de la journée (s’entraîner)",
+    "instruction": "Observe les moments de la journée.",
+    "kind": "temps",
     "languageSpecific": false,
     "left": [
       [
@@ -4296,15 +4275,16 @@
       "midi",
       "soir",
       "nuit"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ms",
     "domain": "temps",
     "slug": "temps-hier,-3-ms",
-    "title": "Hier, aujourd’hui, demain (réinvestir)",
-    "instruction": "Remets les moments dans l’ordre.",
-    "kind": "match",
+    "title": "Les moments de la journée (réinvestir)",
+    "instruction": "Observe les moments de la journée.",
+    "kind": "temps",
     "languageSpecific": false,
     "left": [
       [
@@ -4329,15 +4309,16 @@
       "midi",
       "soir",
       "nuit"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ms",
     "domain": "oral",
     "slug": "oral-comprendre-1-ms",
     "title": "Comprendre une histoire (découvrir)",
-    "instruction": "Écoute, puis relie l’image à la phrase.",
-    "kind": "match",
+    "instruction": "Écoute l’histoire, puis remets les images dans l’ordre.",
+    "kind": "oral",
     "languageSpecific": true,
     "left": [
       [
@@ -4362,15 +4343,16 @@
       "La maison est rouge.",
       "La pomme est ronde.",
       "Le soleil brille."
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "oral",
     "slug": "oral-comprendre-2-ms",
     "title": "Comprendre une histoire (s’entraîner)",
-    "instruction": "Écoute, puis relie l’image à la phrase.",
-    "kind": "match",
+    "instruction": "Écoute l’histoire, puis remets les images dans l’ordre.",
+    "kind": "oral",
     "languageSpecific": true,
     "left": [
       [
@@ -4395,15 +4377,16 @@
       "La maison est rouge.",
       "La pomme est ronde.",
       "Le soleil brille."
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ms",
     "domain": "oral",
     "slug": "oral-comprendre-3-ms",
     "title": "Comprendre une histoire (réinvestir)",
-    "instruction": "Écoute, puis relie l’image à la phrase.",
-    "kind": "match",
+    "instruction": "Écoute l’histoire, puis remets les images dans l’ordre.",
+    "kind": "oral",
     "languageSpecific": true,
     "left": [
       [
@@ -4428,15 +4411,16 @@
       "La maison est rouge.",
       "La pomme est ronde.",
       "Le soleil brille."
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ms",
     "domain": "arts",
     "slug": "arts-découper-1-ms",
     "title": "Découper et coller (découvrir)",
-    "instruction": "Suis le contour, puis colle.",
-    "kind": "match",
+    "instruction": "Découpe en suivant le trait, puis colle dans le cadre.",
+    "kind": "arts",
     "languageSpecific": false,
     "left": [
       [
@@ -4461,15 +4445,16 @@
       "vert",
       "rouge",
       "orange"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "arts",
     "slug": "arts-découper-2-ms",
     "title": "Découper et coller (s’entraîner)",
-    "instruction": "Suis le contour, puis colle.",
-    "kind": "match",
+    "instruction": "Découpe en suivant le trait, puis colle dans le cadre.",
+    "kind": "arts",
     "languageSpecific": false,
     "left": [
       [
@@ -4494,15 +4479,16 @@
       "vert",
       "rouge",
       "orange"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ms",
     "domain": "arts",
     "slug": "arts-découper-3-ms",
     "title": "Découper et coller (réinvestir)",
-    "instruction": "Suis le contour, puis colle.",
-    "kind": "match",
+    "instruction": "Découpe en suivant le trait, puis colle dans le cadre.",
+    "kind": "arts",
     "languageSpecific": false,
     "left": [
       [
@@ -4527,15 +4513,16 @@
       "vert",
       "rouge",
       "orange"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ms",
     "domain": "vivre",
     "slug": "vivre-les-1-ms",
     "title": "Les émotions et les autres (découvrir)",
-    "instruction": "Choisis le visage ou la phrase qui convient.",
-    "kind": "match",
+    "instruction": "Choisis le visage qui convient.",
+    "kind": "vivre",
     "languageSpecific": false,
     "left": [
       [
@@ -4560,15 +4547,16 @@
       "calme",
       "ensemble",
       "dehors"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "vivre",
     "slug": "vivre-les-2-ms",
     "title": "Les émotions et les autres (s’entraîner)",
-    "instruction": "Choisis le visage ou la phrase qui convient.",
-    "kind": "match",
+    "instruction": "Choisis le visage qui convient.",
+    "kind": "vivre",
     "languageSpecific": false,
     "left": [
       [
@@ -4593,15 +4581,16 @@
       "calme",
       "ensemble",
       "dehors"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ms",
     "domain": "vivre",
     "slug": "vivre-les-3-ms",
     "title": "Les émotions et les autres (réinvestir)",
-    "instruction": "Choisis le visage ou la phrase qui convient.",
-    "kind": "match",
+    "instruction": "Choisis le visage qui convient.",
+    "kind": "vivre",
     "languageSpecific": false,
     "left": [
       [
@@ -4626,15 +4615,16 @@
       "calme",
       "ensemble",
       "dehors"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ms",
     "domain": "nombres",
     "slug": "nombres-petits-1-ms",
     "title": "Petits problèmes illustrés (découvrir)",
-    "instruction": "Compte, puis relie le dessin au nombre.",
-    "kind": "match",
+    "instruction": "Compte les images, puis réponds.",
+    "kind": "nombres",
     "languageSpecific": false,
     "left": [
       [
@@ -4659,15 +4649,16 @@
       "2",
       "3",
       "4"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "nombres",
     "slug": "nombres-petits-2-ms",
     "title": "Petits problèmes illustrés (s’entraîner)",
-    "instruction": "Compte, puis relie le dessin au nombre.",
-    "kind": "match",
+    "instruction": "Compte les images, puis réponds.",
+    "kind": "nombres",
     "languageSpecific": false,
     "left": [
       [
@@ -4692,15 +4683,16 @@
       "2",
       "3",
       "4"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "ms",
     "domain": "nombres",
     "slug": "nombres-petits-3-ms",
     "title": "Petits problèmes illustrés (réinvestir)",
-    "instruction": "Compte, puis relie le dessin au nombre.",
-    "kind": "match",
+    "instruction": "Compte les images, puis réponds.",
+    "kind": "nombres",
     "languageSpecific": false,
     "left": [
       [
@@ -4725,411 +4717,280 @@
       "2",
       "3",
       "4"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "gs",
     "domain": "monde",
     "slug": "monde-le-1-gs",
     "title": "Le corps et les sens (découvrir)",
-    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "instruction": "Relie chaque partie du corps à ce qu’elle permet de faire.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "yeux",
+      "oreille",
+      "nez",
+      "bouche"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "voir",
+      "entendre",
+      "sentir une odeur",
+      "goûter"
+    ],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "monde",
     "slug": "monde-le-2-gs",
     "title": "Le corps et les sens (s’entraîner)",
-    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "instruction": "Relie chaque partie du corps à ce qu’elle permet de faire.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "yeux",
+      "oreille",
+      "nez",
+      "bouche"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "voir",
+      "entendre",
+      "sentir une odeur",
+      "goûter"
+    ],
+    "variant": 2
   },
   {
     "level": "gs",
     "domain": "monde",
     "slug": "monde-le-3-gs",
     "title": "Le corps et les sens (réinvestir)",
-    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "instruction": "Relie chaque partie du corps à ce qu’elle permet de faire.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "yeux",
+      "oreille",
+      "nez",
+      "bouche"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "voir",
+      "entendre",
+      "sentir une odeur",
+      "goûter"
+    ],
+    "variant": 3
   },
   {
     "level": "gs",
     "domain": "monde",
     "slug": "monde-les-1-gs",
     "title": "Les saisons autour de nous (découvrir)",
-    "instruction": "Relie la scène à la bonne idée.",
+    "instruction": "Relie chaque image à la saison qui lui correspond.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "fleur",
+      "soleil",
+      "nuage",
+      "arbre"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "le printemps",
+      "l’été",
+      "l’automne",
+      "l’hiver"
+    ],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "monde",
     "slug": "monde-les-2-gs",
     "title": "Les saisons autour de nous (s’entraîner)",
-    "instruction": "Relie la scène à la bonne idée.",
+    "instruction": "Relie chaque image à la saison qui lui correspond.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "fleur",
+      "soleil",
+      "nuage",
+      "arbre"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "le printemps",
+      "l’été",
+      "l’automne",
+      "l’hiver"
+    ],
+    "variant": 2
   },
   {
     "level": "gs",
     "domain": "monde",
     "slug": "monde-les-3-gs",
     "title": "Les saisons autour de nous (réinvestir)",
-    "instruction": "Relie la scène à la bonne idée.",
+    "instruction": "Relie chaque image à la saison qui lui correspond.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "fleur",
+      "soleil",
+      "nuage",
+      "arbre"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "le printemps",
+      "l’été",
+      "l’automne",
+      "l’hiver"
+    ],
+    "variant": 3
   },
   {
     "level": "gs",
     "domain": "monde",
     "slug": "monde-animaux-1-gs",
     "title": "Animaux et nature (découvrir)",
-    "instruction": "Relie le dessin au mot qui le nomme.",
+    "instruction": "Relie chaque animal à ce qu’il mange.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "lapin",
+      "oiseau",
+      "vache",
+      "poule"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "la carotte",
+      "les graines",
+      "l’herbe",
+      "le grain de maïs"
+    ],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "monde",
     "slug": "monde-animaux-2-gs",
     "title": "Animaux et nature (s’entraîner)",
-    "instruction": "Relie le dessin au mot qui le nomme.",
+    "instruction": "Relie chaque animal à ce qu’il mange.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "lapin",
+      "oiseau",
+      "vache",
+      "poule"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "la carotte",
+      "les graines",
+      "l’herbe",
+      "le grain de maïs"
+    ],
+    "variant": 2
   },
   {
     "level": "gs",
     "domain": "monde",
     "slug": "monde-animaux-3-gs",
     "title": "Animaux et nature (réinvestir)",
-    "instruction": "Relie le dessin au mot qui le nomme.",
+    "instruction": "Relie chaque animal à ce qu’il mange.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "chat",
-        "chat"
-      ],
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "lapin",
+      "oiseau",
+      "vache",
+      "poule"
     ],
     "right": [
-      "le chat",
-      "la pomme",
-      "le soleil",
-      "l’arbre"
-    ]
+      "la carotte",
+      "les graines",
+      "l’herbe",
+      "le grain de maïs"
+    ],
+    "variant": 3
   },
   {
     "level": "gs",
     "domain": "formes",
     "slug": "formes-longueurs-1-gs",
     "title": "Longueurs et contenances (découvrir)",
-    "instruction": "Compare et relie ce qui va ensemble.",
+    "instruction": "Relie chaque image à la bonne idée de longueur ou de quantité.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "maison",
-        "maison"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "carotte",
+      "banane",
+      "tasse",
+      "soupe"
     ],
     "right": [
-      "rond",
-      "carré",
-      "grand",
-      "petit"
-    ]
+      "court",
+      "long",
+      "une petite tasse",
+      "un bol plein"
+    ],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "formes",
     "slug": "formes-longueurs-2-gs",
     "title": "Longueurs et contenances (s’entraîner)",
-    "instruction": "Compare et relie ce qui va ensemble.",
+    "instruction": "Relie chaque image à la bonne idée de longueur ou de quantité.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "maison",
-        "maison"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "carotte",
+      "banane",
+      "tasse",
+      "soupe"
     ],
     "right": [
-      "rond",
-      "carré",
-      "grand",
-      "petit"
-    ]
+      "court",
+      "long",
+      "une petite tasse",
+      "un bol plein"
+    ],
+    "variant": 2
   },
   {
     "level": "gs",
     "domain": "formes",
     "slug": "formes-longueurs-3-gs",
     "title": "Longueurs et contenances (réinvestir)",
-    "instruction": "Compare et relie ce qui va ensemble.",
+    "instruction": "Relie chaque image à la bonne idée de longueur ou de quantité.",
     "kind": "match",
     "languageSpecific": false,
     "left": [
-      [
-        "pomme",
-        "pomme"
-      ],
-      [
-        "maison",
-        "maison"
-      ],
-      [
-        "soleil",
-        "soleil"
-      ],
-      [
-        "arbre",
-        "arbre"
-      ]
+      "carotte",
+      "banane",
+      "tasse",
+      "soupe"
     ],
     "right": [
-      "rond",
-      "carré",
-      "grand",
-      "petit"
-    ]
+      "court",
+      "long",
+      "une petite tasse",
+      "un bol plein"
+    ],
+    "variant": 3
   },
   {
     "level": "gs",
     "domain": "temps",
     "slug": "temps-hier,-1-gs",
-    "title": "Hier, aujourd’hui, demain (découvrir)",
-    "instruction": "Remets les moments dans l’ordre.",
-    "kind": "match",
+    "title": "Les moments de la journée (découvrir)",
+    "instruction": "Observe les moments de la journée.",
+    "kind": "temps",
     "languageSpecific": false,
     "left": [
       [
@@ -5154,15 +5015,16 @@
       "midi",
       "soir",
       "nuit"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "temps",
     "slug": "temps-hier,-2-gs",
-    "title": "Hier, aujourd’hui, demain (s’entraîner)",
-    "instruction": "Remets les moments dans l’ordre.",
-    "kind": "match",
+    "title": "Les moments de la journée (s’entraîner)",
+    "instruction": "Observe les moments de la journée.",
+    "kind": "temps",
     "languageSpecific": false,
     "left": [
       [
@@ -5187,15 +5049,16 @@
       "midi",
       "soir",
       "nuit"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "gs",
     "domain": "temps",
     "slug": "temps-hier,-3-gs",
-    "title": "Hier, aujourd’hui, demain (réinvestir)",
-    "instruction": "Remets les moments dans l’ordre.",
-    "kind": "match",
+    "title": "Les moments de la journée (réinvestir)",
+    "instruction": "Observe les moments de la journée.",
+    "kind": "temps",
     "languageSpecific": false,
     "left": [
       [
@@ -5220,15 +5083,16 @@
       "midi",
       "soir",
       "nuit"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "gs",
     "domain": "oral",
     "slug": "oral-comprendre-1-gs",
     "title": "Comprendre une histoire (découvrir)",
-    "instruction": "Écoute, puis relie l’image à la phrase.",
-    "kind": "match",
+    "instruction": "Écoute l’histoire, puis remets les images dans l’ordre.",
+    "kind": "oral",
     "languageSpecific": true,
     "left": [
       [
@@ -5253,15 +5117,16 @@
       "La maison est rouge.",
       "La pomme est ronde.",
       "Le soleil brille."
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "oral",
     "slug": "oral-comprendre-2-gs",
     "title": "Comprendre une histoire (s’entraîner)",
-    "instruction": "Écoute, puis relie l’image à la phrase.",
-    "kind": "match",
+    "instruction": "Écoute l’histoire, puis remets les images dans l’ordre.",
+    "kind": "oral",
     "languageSpecific": true,
     "left": [
       [
@@ -5286,15 +5151,16 @@
       "La maison est rouge.",
       "La pomme est ronde.",
       "Le soleil brille."
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "gs",
     "domain": "oral",
     "slug": "oral-comprendre-3-gs",
     "title": "Comprendre une histoire (réinvestir)",
-    "instruction": "Écoute, puis relie l’image à la phrase.",
-    "kind": "match",
+    "instruction": "Écoute l’histoire, puis remets les images dans l’ordre.",
+    "kind": "oral",
     "languageSpecific": true,
     "left": [
       [
@@ -5319,15 +5185,16 @@
       "La maison est rouge.",
       "La pomme est ronde.",
       "Le soleil brille."
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "gs",
     "domain": "arts",
     "slug": "arts-découper-1-gs",
     "title": "Découper et coller (découvrir)",
-    "instruction": "Suis le contour, puis colle.",
-    "kind": "match",
+    "instruction": "Découpe en suivant le trait, puis colle dans le cadre.",
+    "kind": "arts",
     "languageSpecific": false,
     "left": [
       [
@@ -5352,15 +5219,16 @@
       "vert",
       "rouge",
       "orange"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "arts",
     "slug": "arts-découper-2-gs",
     "title": "Découper et coller (s’entraîner)",
-    "instruction": "Suis le contour, puis colle.",
-    "kind": "match",
+    "instruction": "Découpe en suivant le trait, puis colle dans le cadre.",
+    "kind": "arts",
     "languageSpecific": false,
     "left": [
       [
@@ -5385,15 +5253,16 @@
       "vert",
       "rouge",
       "orange"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "gs",
     "domain": "arts",
     "slug": "arts-découper-3-gs",
     "title": "Découper et coller (réinvestir)",
-    "instruction": "Suis le contour, puis colle.",
-    "kind": "match",
+    "instruction": "Découpe en suivant le trait, puis colle dans le cadre.",
+    "kind": "arts",
     "languageSpecific": false,
     "left": [
       [
@@ -5418,15 +5287,16 @@
       "vert",
       "rouge",
       "orange"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "gs",
     "domain": "vivre",
     "slug": "vivre-les-1-gs",
     "title": "Les émotions et les autres (découvrir)",
-    "instruction": "Choisis le visage ou la phrase qui convient.",
-    "kind": "match",
+    "instruction": "Choisis le visage qui convient.",
+    "kind": "vivre",
     "languageSpecific": false,
     "left": [
       [
@@ -5451,15 +5321,16 @@
       "calme",
       "ensemble",
       "dehors"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "vivre",
     "slug": "vivre-les-2-gs",
     "title": "Les émotions et les autres (s’entraîner)",
-    "instruction": "Choisis le visage ou la phrase qui convient.",
-    "kind": "match",
+    "instruction": "Choisis le visage qui convient.",
+    "kind": "vivre",
     "languageSpecific": false,
     "left": [
       [
@@ -5484,15 +5355,16 @@
       "calme",
       "ensemble",
       "dehors"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "gs",
     "domain": "vivre",
     "slug": "vivre-les-3-gs",
     "title": "Les émotions et les autres (réinvestir)",
-    "instruction": "Choisis le visage ou la phrase qui convient.",
-    "kind": "match",
+    "instruction": "Choisis le visage qui convient.",
+    "kind": "vivre",
     "languageSpecific": false,
     "left": [
       [
@@ -5517,15 +5389,16 @@
       "calme",
       "ensemble",
       "dehors"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "gs",
     "domain": "nombres",
     "slug": "nombres-petits-1-gs",
     "title": "Petits problèmes illustrés (découvrir)",
-    "instruction": "Compte, puis relie le dessin au nombre.",
-    "kind": "match",
+    "instruction": "Compte les images, puis réponds.",
+    "kind": "nombres",
     "languageSpecific": false,
     "left": [
       [
@@ -5550,15 +5423,16 @@
       "2",
       "3",
       "4"
-    ]
+    ],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "nombres",
     "slug": "nombres-petits-2-gs",
     "title": "Petits problèmes illustrés (s’entraîner)",
-    "instruction": "Compte, puis relie le dessin au nombre.",
-    "kind": "match",
+    "instruction": "Compte les images, puis réponds.",
+    "kind": "nombres",
     "languageSpecific": false,
     "left": [
       [
@@ -5583,15 +5457,16 @@
       "2",
       "3",
       "4"
-    ]
+    ],
+    "variant": 2
   },
   {
     "level": "gs",
     "domain": "nombres",
     "slug": "nombres-petits-3-gs",
     "title": "Petits problèmes illustrés (réinvestir)",
-    "instruction": "Compte, puis relie le dessin au nombre.",
-    "kind": "match",
+    "instruction": "Compte les images, puis réponds.",
+    "kind": "nombres",
     "languageSpecific": false,
     "left": [
       [
@@ -5616,7 +5491,8 @@
       "2",
       "3",
       "4"
-    ]
+    ],
+    "variant": 3
   },
   {
     "level": "ps",
@@ -5627,18 +5503,20 @@
     "kind": "loto",
     "languageSpecific": false,
     "left": [],
-    "right": []
+    "right": [],
+    "variant": 1
   },
   {
     "level": "ps",
     "domain": "arts",
     "slug": "puzzle-scene-ps",
     "title": "Puzzle de la scène",
-    "instruction": "Découpe les quatre pièces et reconstitue l’image.",
+    "instruction": "Découpe les 4 pièces et reconstitue l’image.",
     "kind": "puzzle",
     "languageSpecific": false,
     "left": [],
-    "right": []
+    "right": [],
+    "variant": 1
   },
   {
     "level": "ms",
@@ -5649,18 +5527,20 @@
     "kind": "loto",
     "languageSpecific": false,
     "left": [],
-    "right": []
+    "right": [],
+    "variant": 1
   },
   {
     "level": "ms",
     "domain": "arts",
     "slug": "puzzle-scene-ms",
     "title": "Puzzle de la scène",
-    "instruction": "Découpe les quatre pièces et reconstitue l’image.",
+    "instruction": "Découpe les 6 pièces et reconstitue l’image.",
     "kind": "puzzle",
     "languageSpecific": false,
     "left": [],
-    "right": []
+    "right": [],
+    "variant": 1
   },
   {
     "level": "gs",
@@ -5671,17 +5551,19 @@
     "kind": "loto",
     "languageSpecific": false,
     "left": [],
-    "right": []
+    "right": [],
+    "variant": 1
   },
   {
     "level": "gs",
     "domain": "arts",
     "slug": "puzzle-scene-gs",
     "title": "Puzzle de la scène",
-    "instruction": "Découpe les quatre pièces et reconstitue l’image.",
+    "instruction": "Découpe les 9 pièces et reconstitue l’image.",
     "kind": "puzzle",
     "languageSpecific": false,
     "left": [],
-    "right": []
+    "right": [],
+    "variant": 1
   }
 ]

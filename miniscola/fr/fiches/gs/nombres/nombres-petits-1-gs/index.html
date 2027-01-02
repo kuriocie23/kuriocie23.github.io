@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Petits problèmes illustrés (découvrir) | MiniScola</title>
-  <meta name="description" content="Petits problèmes illustrés (découvrir) : fiche maternelle GS à imprimer. Compte, puis relie le dessin au nombre.">
+  <meta name="description" content="Petits problèmes illustrés (découvrir) : fiche maternelle GS à imprimer. Compte les images, puis réponds.">
   <link rel="canonical" href="https://miniscola.com/fr/fiches/gs/nombres/nombres-petits-1-gs/">
   <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/gs/nombres/nombres-petits-1-gs/">
   <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/gs/nombres/nombres-petits-1-gs/">
   <meta property="og:title" content="Petits problèmes illustrés (découvrir) | MiniScola">
-  <meta property="og:description" content="Petits problèmes illustrés (découvrir) : fiche maternelle GS à imprimer. Compte, puis relie le dessin au nombre.">
+  <meta property="og:description" content="Petits problèmes illustrés (découvrir) : fiche maternelle GS à imprimer. Compte les images, puis réponds.">
   <meta property="og:url" content="https://miniscola.com/fr/fiches/gs/nombres/nombres-petits-1-gs/">
   <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
   <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
@@ -21,8 +21,9 @@
   <nav class="primary-nav"><ul class="nav-list"><li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches A4</a></li><li><a href="/fr/jeux/">Jeux</a></li></ul></nav></div></header>
   <main class="container">
     <h1>Petits problèmes illustrés (découvrir)</h1>
-    <p>Compte, puis relie le dessin au nombre.</p>
+    <p>Compte les images, puis réponds.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-nombres-petits-1-gs.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-nombres-petits-1-gs.pdf" download>Économie d’encre</a>
@@ -32,9 +33,13 @@
     <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-nombres-petits-1-gs.jpg" alt="Aperçu : Petits problèmes illustrés (découvrir)" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Compte, puis relie le dessin au nombre.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Compte les images, puis réponds."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>

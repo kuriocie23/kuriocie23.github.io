@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Comprendre une histoire (découvrir) | MiniScola</title>
-  <meta name="description" content="Comprendre une histoire (découvrir) : fiche maternelle PS à imprimer. Écoute, puis relie l’image à la phrase.">
+  <meta name="description" content="Comprendre une histoire (découvrir) : fiche maternelle PS à imprimer. Écoute l’histoire, puis remets les images dans l’ordre.">
   <link rel="canonical" href="https://miniscola.com/fr/fiches/ps/oral/oral-comprendre-1-ps/">
   <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/ps/oral/oral-comprendre-1-ps/">
   <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/ps/oral/oral-comprendre-1-ps/">
   <meta property="og:title" content="Comprendre une histoire (découvrir) | MiniScola">
-  <meta property="og:description" content="Comprendre une histoire (découvrir) : fiche maternelle PS à imprimer. Écoute, puis relie l’image à la phrase.">
+  <meta property="og:description" content="Comprendre une histoire (découvrir) : fiche maternelle PS à imprimer. Écoute l’histoire, puis remets les images dans l’ordre.">
   <meta property="og:url" content="https://miniscola.com/fr/fiches/ps/oral/oral-comprendre-1-ps/">
   <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
   <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
@@ -21,8 +21,9 @@
   <nav class="primary-nav"><ul class="nav-list"><li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches A4</a></li><li><a href="/fr/jeux/">Jeux</a></li></ul></nav></div></header>
   <main class="container">
     <h1>Comprendre une histoire (découvrir)</h1>
-    <p>Écoute, puis relie l’image à la phrase.</p>
+    <p>Écoute l’histoire, puis remets les images dans l’ordre.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-oral-comprendre-1-ps.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-oral-comprendre-1-ps.pdf" download>Économie d’encre</a>
@@ -32,9 +33,13 @@
     <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-oral-comprendre-1-ps.jpg" alt="Aperçu : Comprendre une histoire (découvrir)" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Écoute, puis relie l’image à la phrase.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Écoute l’histoire, puis remets les images dans l’ordre."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>
