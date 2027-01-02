@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kuriocie23.github.io/petits-pas-maternelle/sitemap.xml
+Sitemap: https://miniscola.com/sitemap.xml
