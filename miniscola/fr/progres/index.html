@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mes progrès et mes favoris | MiniScola</title>
+<meta name="description" content="Suivi local des jeux réussis et des favoris, enregistré seulement sur cet appareil.">
+<link rel="canonical" href="https://miniscola.com/fr/progres/">
+<link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css"></head>
+<body><main class="container"><h1>Mes progrès</h1><p>Ces informations restent dans ce navigateur.</p><pre id="out"></pre>
+<p><a href="/fr/">Accueil</a></p></main>
+<script>
+const p=JSON.parse(localStorage.getItem('miniscola-progress')||'{}');
+const f=JSON.parse(localStorage.getItem('miniscola-favs')||'[]');
+document.getElementById('out').textContent='Jeux réussis : '+JSON.stringify(p,null,2)+'\nFavoris : '+f.join(', ');
+</script></body></html>

@@ -1,0 +1,17 @@
+{
+  "name": "MiniScola",
+  "short_name": "MiniScola",
+  "description": "Fiches A4 imprimables et jeux interactifs pour la maternelle (PS, MS, GS).",
+  "start_url": "/fr/",
+  "display": "standalone",
+  "background_color": "#FFF9EF",
+  "theme_color": "#1F6F6A",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/fr/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

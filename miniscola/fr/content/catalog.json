@@ -1,0 +1,1579 @@
+[
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "lignes-verticales-ps",
+    "title": "Tracer des lignes verticales",
+    "competence": "Suivre un trait de haut en bas.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Tracer des lignes verticales",
+      "competence": "Suivre un trait de haut en bas.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "lignes-horizontales-ps",
+    "title": "Tracer des lignes horizontales",
+    "competence": "Suivre un trait de gauche à droite.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Tracer des lignes horizontales",
+      "competence": "Suivre un trait de gauche à droite.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "ponts-ps",
+    "title": "Tracer des ponts",
+    "competence": "Enchaîner des ponts réguliers.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Tracer des ponts",
+      "competence": "Enchaîner des ponts réguliers.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "cercles-ps",
+    "title": "Tracer des cercles",
+    "competence": "Fermer un rond sans lever le crayon trop tôt.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Tracer des cercles",
+      "competence": "Fermer un rond sans lever le crayon trop tôt.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "vagues-ms",
+    "title": "Tracer des vagues",
+    "competence": "Enchaîner des vagues souples.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Tracer des vagues",
+      "competence": "Enchaîner des vagues souples.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "spirales-ms",
+    "title": "Tracer des spirales",
+    "competence": "Tourner autour d’un centre.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Tracer des spirales",
+      "competence": "Tourner autour d’un centre.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "boucles-gs",
+    "title": "Tracer des boucles",
+    "competence": "Enchaîner des boucles pour préparer l’écriture.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Tracer des boucles",
+      "competence": "Enchaîner des boucles pour préparer l’écriture.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "motifs-alternes-gs",
+    "title": "Alterner ponts et boucles",
+    "competence": "Respecter un rythme graphique.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Alterner ponts et boucles",
+      "competence": "Respecter un rythme graphique.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "points-dans-cases-ps",
+    "title": "Placer des gommettes dans les cases",
+    "competence": "Viser une case et coller une gommette.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Placer des gommettes dans les cases",
+      "competence": "Viser une case et coller une gommette.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "decoupage-lignes-ms",
+    "title": "Découper en suivant une ligne",
+    "competence": "Suivre une ligne droite puis une courbe avec les ciseaux.",
+    "kind": "graphisme",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "tracer",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Découper en suivant une ligne",
+      "competence": "Suivre une ligne droite puis une courbe avec les ciseaux.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-a-capitale-ps",
+    "title": "La lettre A en capitale",
+    "competence": "Reconnaître et tracer la capitale A.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre A en capitale",
+      "competence": "Reconnaître et tracer la capitale A.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-b-capitale-ps",
+    "title": "La lettre B en capitale",
+    "competence": "Reconnaître et tracer la capitale B.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre B en capitale",
+      "competence": "Reconnaître et tracer la capitale B.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-c-capitale-ps",
+    "title": "La lettre C en capitale",
+    "competence": "Reconnaître et tracer la capitale C.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre C en capitale",
+      "competence": "Reconnaître et tracer la capitale C.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-d-capitale-ps",
+    "title": "La lettre D en capitale",
+    "competence": "Reconnaître et tracer la capitale D.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre D en capitale",
+      "competence": "Reconnaître et tracer la capitale D.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-e-capitale-ps",
+    "title": "La lettre E en capitale",
+    "competence": "Reconnaître et tracer la capitale E.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre E en capitale",
+      "competence": "Reconnaître et tracer la capitale E.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-f-capitale-ps",
+    "title": "La lettre F en capitale",
+    "competence": "Reconnaître et tracer la capitale F.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre F en capitale",
+      "competence": "Reconnaître et tracer la capitale F.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-g-capitale-ps",
+    "title": "La lettre G en capitale",
+    "competence": "Reconnaître et tracer la capitale G.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre G en capitale",
+      "competence": "Reconnaître et tracer la capitale G.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-h-capitale-ps",
+    "title": "La lettre H en capitale",
+    "competence": "Reconnaître et tracer la capitale H.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre H en capitale",
+      "competence": "Reconnaître et tracer la capitale H.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-i-capitale-ms",
+    "title": "La lettre I en capitale",
+    "competence": "Reconnaître et tracer la capitale I.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre I en capitale",
+      "competence": "Reconnaître et tracer la capitale I.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-j-capitale-ms",
+    "title": "La lettre J en capitale",
+    "competence": "Reconnaître et tracer la capitale J.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre J en capitale",
+      "competence": "Reconnaître et tracer la capitale J.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-k-capitale-ms",
+    "title": "La lettre K en capitale",
+    "competence": "Reconnaître et tracer la capitale K.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre K en capitale",
+      "competence": "Reconnaître et tracer la capitale K.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-l-capitale-ms",
+    "title": "La lettre L en capitale",
+    "competence": "Reconnaître et tracer la capitale L.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre L en capitale",
+      "competence": "Reconnaître et tracer la capitale L.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-m-capitale-ms",
+    "title": "La lettre M en capitale",
+    "competence": "Reconnaître et tracer la capitale M.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre M en capitale",
+      "competence": "Reconnaître et tracer la capitale M.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-n-capitale-ms",
+    "title": "La lettre N en capitale",
+    "competence": "Reconnaître et tracer la capitale N.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre N en capitale",
+      "competence": "Reconnaître et tracer la capitale N.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-o-capitale-ms",
+    "title": "La lettre O en capitale",
+    "competence": "Reconnaître et tracer la capitale O.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre O en capitale",
+      "competence": "Reconnaître et tracer la capitale O.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-p-capitale-ms",
+    "title": "La lettre P en capitale",
+    "competence": "Reconnaître et tracer la capitale P.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre P en capitale",
+      "competence": "Reconnaître et tracer la capitale P.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-q-capitale-ms",
+    "title": "La lettre Q en capitale",
+    "competence": "Reconnaître et tracer la capitale Q.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre Q en capitale",
+      "competence": "Reconnaître et tracer la capitale Q.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-r-capitale-ms",
+    "title": "La lettre R en capitale",
+    "competence": "Reconnaître et tracer la capitale R.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre R en capitale",
+      "competence": "Reconnaître et tracer la capitale R.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-s-capitale-gs",
+    "title": "La lettre S en capitale",
+    "competence": "Reconnaître et tracer la capitale S.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre S en capitale",
+      "competence": "Reconnaître et tracer la capitale S.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-t-capitale-gs",
+    "title": "La lettre T en capitale",
+    "competence": "Reconnaître et tracer la capitale T.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre T en capitale",
+      "competence": "Reconnaître et tracer la capitale T.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-u-capitale-gs",
+    "title": "La lettre U en capitale",
+    "competence": "Reconnaître et tracer la capitale U.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre U en capitale",
+      "competence": "Reconnaître et tracer la capitale U.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-v-capitale-gs",
+    "title": "La lettre V en capitale",
+    "competence": "Reconnaître et tracer la capitale V.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre V en capitale",
+      "competence": "Reconnaître et tracer la capitale V.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-w-capitale-gs",
+    "title": "La lettre W en capitale",
+    "competence": "Reconnaître et tracer la capitale W.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre W en capitale",
+      "competence": "Reconnaître et tracer la capitale W.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-x-capitale-gs",
+    "title": "La lettre X en capitale",
+    "competence": "Reconnaître et tracer la capitale X.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre X en capitale",
+      "competence": "Reconnaître et tracer la capitale X.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-y-capitale-gs",
+    "title": "La lettre Y en capitale",
+    "competence": "Reconnaître et tracer la capitale Y.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre Y en capitale",
+      "competence": "Reconnaître et tracer la capitale Y.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-z-capitale-gs",
+    "title": "La lettre Z en capitale",
+    "competence": "Reconnaître et tracer la capitale Z.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "retrouver"
+    ],
+    "texts": {
+      "title": "La lettre Z en capitale",
+      "competence": "Reconnaître et tracer la capitale Z.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "prenom-capitales-ms",
+    "title": "Écrire mon prénom en capitales",
+    "competence": "Copier les lettres de son prénom de gauche à droite.",
+    "kind": "prenom",
+    "languageSpecific": true,
+    "exercises": [
+      "observer",
+      "copier",
+      "relire"
+    ],
+    "texts": {
+      "title": "Écrire mon prénom en capitales",
+      "competence": "Copier les lettres de son prénom de gauche à droite.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-a-script-gs",
+    "title": "La lettre a en script",
+    "competence": "Tracer la lettre a en script avec le point de départ.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "écrire"
+    ],
+    "texts": {
+      "title": "La lettre a en script",
+      "competence": "Tracer la lettre a en script avec le point de départ.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-a-cursive-gs",
+    "title": "La lettre a en cursive",
+    "competence": "Tracer la lettre a en cursive avec le sens du geste.",
+    "kind": "lettre",
+    "languageSpecific": true,
+    "exercises": [
+      "reconnaître",
+      "tracer",
+      "écrire"
+    ],
+    "texts": {
+      "title": "La lettre a en cursive",
+      "competence": "Tracer la lettre a en cursive avec le sens du geste.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "prenom-cursive-gs",
+    "title": "Écrire mon prénom en cursive",
+    "competence": "Copier son prénom en écriture cursive.",
+    "kind": "prenom",
+    "languageSpecific": true,
+    "exercises": [
+      "observer",
+      "copier",
+      "relire"
+    ],
+    "texts": {
+      "title": "Écrire mon prénom en cursive",
+      "competence": "Copier son prénom en écriture cursive.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "ecouter-le-son-a-ps",
+    "title": "Écouter le son a",
+    "competence": "Repérer le son a dans un mot entendu.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Écouter le son a",
+      "competence": "Repérer le son a dans un mot entendu.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "ecouter-le-son-i-ps",
+    "title": "Écouter le son i",
+    "competence": "Repérer le son i dans un mot entendu.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Écouter le son i",
+      "competence": "Repérer le son i dans un mot entendu.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "ecouter-le-son-o-ps",
+    "title": "Écouter le son o",
+    "competence": "Repérer le son o dans un mot entendu.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Écouter le son o",
+      "competence": "Repérer le son o dans un mot entendu.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "rimes-animaux-ps",
+    "title": "Trouver les mots qui riment",
+    "competence": "Associer deux mots qui se terminent pareil.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Trouver les mots qui riment",
+      "competence": "Associer deux mots qui se terminent pareil.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-debut-mot-ms",
+    "title": "Le son au début du mot",
+    "competence": "Dire le premier son d’un mot.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Le son au début du mot",
+      "competence": "Dire le premier son d’un mot.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-fin-mot-ms",
+    "title": "Le son à la fin du mot",
+    "competence": "Dire le dernier son d’un mot.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Le son à la fin du mot",
+      "competence": "Dire le dernier son d’un mot.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "fusion-syllabes-ms",
+    "title": "Coller deux syllabes",
+    "competence": "Fusionner deux syllabes pour retrouver le mot.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Coller deux syllabes",
+      "competence": "Fusionner deux syllabes pour retrouver le mot.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "supprimer-syllabe-ms",
+    "title": "Enlever une syllabe",
+    "competence": "Dire le mot sans sa première syllabe.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Enlever une syllabe",
+      "competence": "Dire le mot sans sa première syllabe.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-milieu-mot-gs",
+    "title": "Le son au milieu du mot",
+    "competence": "Repérer un son à l’intérieur du mot.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Le son au milieu du mot",
+      "competence": "Repérer un son à l’intérieur du mot.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "lettre-et-son-gs",
+    "title": "Associer la lettre et le son",
+    "competence": "Relier une lettre à son son.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Associer la lettre et le son",
+      "competence": "Relier une lettre à son son.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "tous-les-sons-voyelles-gs",
+    "title": "Les sons des voyelles",
+    "competence": "Distinguer a, e, i, o, u, é.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Les sons des voyelles",
+      "competence": "Distinguer a, e, i, o, u, é.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "consonnes-frequentes-gs",
+    "title": "Les sons p, t, m, l, r",
+    "competence": "Repérer une consonne dans un mot.",
+    "kind": "phonologie",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "montrer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Les sons p, t, m, l, r",
+      "competence": "Repérer une consonne dans un mot.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "les-parties-du-corps-ps",
+    "title": "Les parties du corps",
+    "competence": "Nommer la tête, les bras, les jambes.",
+    "kind": "monde",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "associer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Les parties du corps",
+      "competence": "Nommer la tête, les bras, les jambes.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "les-cinq-sens-ps",
+    "title": "Les cinq sens",
+    "competence": "Associer un sens à ce que l’on voit, entend ou touche.",
+    "kind": "monde",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "associer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Les cinq sens",
+      "competence": "Associer un sens à ce que l’on voit, entend ou touche.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "les-saisons-ms",
+    "title": "Les quatre saisons",
+    "competence": "Reconnaître une saison à partir d’une scène.",
+    "kind": "monde",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "associer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Les quatre saisons",
+      "competence": "Reconnaître une saison à partir d’une scène.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "animaux-et-nourriture-ms",
+    "title": "Ce que mangent les animaux",
+    "competence": "Associer un animal à sa nourriture.",
+    "kind": "monde",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "associer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Ce que mangent les animaux",
+      "competence": "Associer un animal à sa nourriture.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "graine-et-plante-ms",
+    "title": "De la graine à la plante",
+    "competence": "Remettre les étapes de croissance dans l’ordre.",
+    "kind": "monde",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "associer",
+      "dire"
+    ],
+    "texts": {
+      "title": "De la graine à la plante",
+      "competence": "Remettre les étapes de croissance dans l’ordre.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "materiaux-et-objets-gs",
+    "title": "Matières et objets",
+    "competence": "Dire si un objet est en bois, métal, verre ou tissu.",
+    "kind": "monde",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "associer",
+      "dire"
+    ],
+    "texts": {
+      "title": "Matières et objets",
+      "competence": "Dire si un objet est en bois, métal, verre ou tissu.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "objets-techniques-gs",
+    "title": "À quoi sert cet objet",
+    "competence": "Associer un objet technique à son usage.",
+    "kind": "monde",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "associer",
+      "dire"
+    ],
+    "texts": {
+      "title": "À quoi sert cet objet",
+      "competence": "Associer un objet technique à son usage.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "petite-experience-eau-gs",
+    "title": "L’eau qui change",
+    "competence": "Observer ce qui flotte, fond ou se mélange.",
+    "kind": "monde",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "associer",
+      "dire"
+    ],
+    "texts": {
+      "title": "L’eau qui change",
+      "competence": "Observer ce qui flotte, fond ou se mélange.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "formes",
+    "slug": "reconnaitre-le-rectangle-ps",
+    "title": "Reconnaître le rectangle",
+    "competence": "Trouver les rectangles parmi d’autres formes.",
+    "kind": "formes",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "comparer",
+      "ranger"
+    ],
+    "texts": {
+      "title": "Reconnaître le rectangle",
+      "competence": "Trouver les rectangles parmi d’autres formes.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "formes",
+    "slug": "les-solides-ms",
+    "title": "Boule, cube et pavé",
+    "competence": "Associer un solide à un objet de la classe.",
+    "kind": "formes",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "comparer",
+      "ranger"
+    ],
+    "texts": {
+      "title": "Boule, cube et pavé",
+      "competence": "Associer un solide à un objet de la classe.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "formes",
+    "slug": "ranger-par-taille-ms",
+    "title": "Ranger du plus petit au plus grand",
+    "competence": "Ordonner trois objets selon la taille.",
+    "kind": "formes",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "comparer",
+      "ranger"
+    ],
+    "texts": {
+      "title": "Ranger du plus petit au plus grand",
+      "competence": "Ordonner trois objets selon la taille.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "formes",
+    "slug": "comparer-longueurs-gs",
+    "title": "Comparer des longueurs",
+    "competence": "Dire quel chemin est le plus long.",
+    "kind": "formes",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "comparer",
+      "ranger"
+    ],
+    "texts": {
+      "title": "Comparer des longueurs",
+      "competence": "Dire quel chemin est le plus long.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "formes",
+    "slug": "comparer-masses-gs",
+    "title": "Comparer des masses",
+    "competence": "Dire quel objet est le plus lourd.",
+    "kind": "formes",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "comparer",
+      "ranger"
+    ],
+    "texts": {
+      "title": "Comparer des masses",
+      "competence": "Dire quel objet est le plus lourd.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "formes",
+    "slug": "comparer-contenances-gs",
+    "title": "Comparer des contenances",
+    "competence": "Dire quel récipient contient le plus.",
+    "kind": "formes",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "comparer",
+      "ranger"
+    ],
+    "texts": {
+      "title": "Comparer des contenances",
+      "competence": "Dire quel récipient contient le plus.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "temps",
+    "slug": "matin-et-soir-ps",
+    "title": "Le matin et le soir",
+    "competence": "Distinguer un moment du matin et un moment du soir.",
+    "kind": "temps",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "ordonner",
+      "dire"
+    ],
+    "texts": {
+      "title": "Le matin et le soir",
+      "competence": "Distinguer un moment du matin et un moment du soir.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "temps",
+    "slug": "hier-aujourd-hui-demain-ms",
+    "title": "Hier, aujourd’hui, demain",
+    "competence": "Placer une action dans le temps proche.",
+    "kind": "temps",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "ordonner",
+      "dire"
+    ],
+    "texts": {
+      "title": "Hier, aujourd’hui, demain",
+      "competence": "Placer une action dans le temps proche.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "temps",
+    "slug": "les-jours-ms",
+    "title": "Les jours qui se suivent",
+    "competence": "Remettre des jours dans l’ordre.",
+    "kind": "temps",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "ordonner",
+      "dire"
+    ],
+    "texts": {
+      "title": "Les jours qui se suivent",
+      "competence": "Remettre des jours dans l’ordre.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "temps",
+    "slug": "semaine-et-calendrier-gs",
+    "title": "La semaine et le calendrier",
+    "competence": "Lire un jour sur une semaine illustrée.",
+    "kind": "temps",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "ordonner",
+      "dire"
+    ],
+    "texts": {
+      "title": "La semaine et le calendrier",
+      "competence": "Lire un jour sur une semaine illustrée.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "temps",
+    "slug": "rangs-ordinaux-gs",
+    "title": "Premier, deuxième, troisième",
+    "competence": "Dire le rang d’un personnage dans une file.",
+    "kind": "temps",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "ordonner",
+      "dire"
+    ],
+    "texts": {
+      "title": "Premier, deuxième, troisième",
+      "competence": "Dire le rang d’un personnage dans une file.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "oral",
+    "slug": "comprendre-une-histoire-ps",
+    "title": "Comprendre une petite histoire",
+    "competence": "Répondre à une question sur une histoire en images.",
+    "kind": "oral",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "répondre",
+      "raconter"
+    ],
+    "texts": {
+      "title": "Comprendre une petite histoire",
+      "competence": "Répondre à une question sur une histoire en images.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "oral",
+    "slug": "vocabulaire-la-cuisine-ms",
+    "title": "Les mots de la cuisine",
+    "competence": "Nommer des objets et des actions de la cuisine.",
+    "kind": "oral",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "répondre",
+      "raconter"
+    ],
+    "texts": {
+      "title": "Les mots de la cuisine",
+      "competence": "Nommer des objets et des actions de la cuisine.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "oral",
+    "slug": "comptine-et-questions-gs",
+    "title": "Écouter une comptine",
+    "competence": "Retrouver un mot entendu dans une comptine.",
+    "kind": "oral",
+    "languageSpecific": true,
+    "exercises": [
+      "écouter",
+      "répondre",
+      "raconter"
+    ],
+    "texts": {
+      "title": "Écouter une comptine",
+      "competence": "Retrouver un mot entendu dans une comptine.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "arts",
+    "slug": "dechirer-et-coller-ps",
+    "title": "Déchirer et coller",
+    "competence": "Déchirer un papier et le coller dans une forme.",
+    "kind": "arts",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "faire",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Déchirer et coller",
+      "competence": "Déchirer un papier et le coller dans une forme.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "arts",
+    "slug": "gommettes-rythme-ms",
+    "title": "Un rythme de gommettes",
+    "competence": "Coller des gommettes en suivant un rythme.",
+    "kind": "arts",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "faire",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Un rythme de gommettes",
+      "competence": "Coller des gommettes en suivant un rythme.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "arts",
+    "slug": "decoupage-precis-gs",
+    "title": "Découper une forme précise",
+    "competence": "Découper en suivant un contour.",
+    "kind": "arts",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "faire",
+      "recommencer"
+    ],
+    "texts": {
+      "title": "Découper une forme précise",
+      "competence": "Découper en suivant un contour.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "nombres",
+    "slug": "le-nombre-zero-ps",
+    "title": "Le nombre zéro",
+    "competence": "Reconnaître une collection vide.",
+    "kind": "nombres",
+    "languageSpecific": false,
+    "exercises": [
+      "compter",
+      "chercher",
+      "vérifier"
+    ],
+    "texts": {
+      "title": "Le nombre zéro",
+      "competence": "Reconnaître une collection vide.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "nombres",
+    "slug": "probleme-illustre-ms",
+    "title": "Un petit problème en images",
+    "competence": "Trouver combien il en reste ou combien il en manque.",
+    "kind": "nombres",
+    "languageSpecific": false,
+    "exercises": [
+      "compter",
+      "chercher",
+      "vérifier"
+    ],
+    "texts": {
+      "title": "Un petit problème en images",
+      "competence": "Trouver combien il en reste ou combien il en manque.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "nombres",
+    "slug": "premieres-soustractions-gs",
+    "title": "Enlever pour trouver le reste",
+    "competence": "Retirer une petite quantité et dire combien il reste.",
+    "kind": "nombres",
+    "languageSpecific": false,
+    "exercises": [
+      "compter",
+      "chercher",
+      "vérifier"
+    ],
+    "texts": {
+      "title": "Enlever pour trouver le reste",
+      "competence": "Retirer une petite quantité et dire combien il reste.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ps",
+    "domain": "vivre",
+    "slug": "les-emotions-du-visage-ps",
+    "title": "Joie, colère, tristesse",
+    "competence": "Reconnaître une émotion sur un visage.",
+    "kind": "vivre",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "choisir",
+      "dire"
+    ],
+    "texts": {
+      "title": "Joie, colère, tristesse",
+      "competence": "Reconnaître une émotion sur un visage.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "ms",
+    "domain": "vivre",
+    "slug": "je-m-habille-seul-ms",
+    "title": "Je m’habille seul",
+    "competence": "Remettre les étapes pour s’habiller dans l’ordre.",
+    "kind": "vivre",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "choisir",
+      "dire"
+    ],
+    "texts": {
+      "title": "Je m’habille seul",
+      "competence": "Remettre les étapes pour s’habiller dans l’ordre.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  },
+  {
+    "level": "gs",
+    "domain": "vivre",
+    "slug": "vivre-ensemble-gs",
+    "title": "Demander et partager",
+    "competence": "Choisir la phrase qui aide à vivre ensemble.",
+    "kind": "vivre",
+    "languageSpecific": false,
+    "exercises": [
+      "observer",
+      "choisir",
+      "dire"
+    ],
+    "texts": {
+      "title": "Demander et partager",
+      "competence": "Choisir la phrase qui aide à vivre ensemble.",
+      "instruction": "Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute."
+    }
+  }
+]

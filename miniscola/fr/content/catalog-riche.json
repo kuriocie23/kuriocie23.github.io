@@ -1,0 +1,5687 @@
+[
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-a-capitale-ps",
+    "title": "La lettre A en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "A",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-a-script-ms",
+    "title": "La lettre a en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "A",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-a-cursive-gs",
+    "title": "La lettre a en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "A",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-b-capitale-ps",
+    "title": "La lettre B en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "B",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-b-script-ms",
+    "title": "La lettre b en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "B",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-b-cursive-gs",
+    "title": "La lettre b en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "B",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-c-capitale-ps",
+    "title": "La lettre C en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "C",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-c-script-ms",
+    "title": "La lettre c en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "C",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-c-cursive-gs",
+    "title": "La lettre c en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "C",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-d-capitale-ps",
+    "title": "La lettre D en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "D",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-d-script-ms",
+    "title": "La lettre d en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "D",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-d-cursive-gs",
+    "title": "La lettre d en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "D",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-e-capitale-ps",
+    "title": "La lettre E en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "E",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-e-script-ms",
+    "title": "La lettre e en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "E",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-e-cursive-gs",
+    "title": "La lettre e en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "E",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-f-capitale-ps",
+    "title": "La lettre F en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "F",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-f-script-ms",
+    "title": "La lettre f en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "F",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-f-cursive-gs",
+    "title": "La lettre f en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "F",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-g-capitale-ps",
+    "title": "La lettre G en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "G",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-g-script-ms",
+    "title": "La lettre g en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "G",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-g-cursive-gs",
+    "title": "La lettre g en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "G",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-h-capitale-ps",
+    "title": "La lettre H en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "H",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-h-script-ms",
+    "title": "La lettre h en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "H",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-h-cursive-gs",
+    "title": "La lettre h en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "H",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-i-capitale-ps",
+    "title": "La lettre I en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "I",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-i-script-ms",
+    "title": "La lettre i en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "I",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-i-cursive-gs",
+    "title": "La lettre i en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "I",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-j-capitale-ps",
+    "title": "La lettre J en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "J",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-j-script-ms",
+    "title": "La lettre j en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "J",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-j-cursive-gs",
+    "title": "La lettre j en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "J",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-k-capitale-ps",
+    "title": "La lettre K en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "K",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-k-script-ms",
+    "title": "La lettre k en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "K",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-k-cursive-gs",
+    "title": "La lettre k en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "K",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-l-capitale-ps",
+    "title": "La lettre L en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "L",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-l-script-ms",
+    "title": "La lettre l en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "L",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-l-cursive-gs",
+    "title": "La lettre l en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "L",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-m-capitale-ps",
+    "title": "La lettre M en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "M",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-m-script-ms",
+    "title": "La lettre m en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "M",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-m-cursive-gs",
+    "title": "La lettre m en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "M",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-n-capitale-ps",
+    "title": "La lettre N en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "N",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-n-script-ms",
+    "title": "La lettre n en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "N",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-n-cursive-gs",
+    "title": "La lettre n en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "N",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-o-capitale-ps",
+    "title": "La lettre O en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "O",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-o-script-ms",
+    "title": "La lettre o en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "O",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-o-cursive-gs",
+    "title": "La lettre o en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "O",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-p-capitale-ps",
+    "title": "La lettre P en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "P",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-p-script-ms",
+    "title": "La lettre p en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "P",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-p-cursive-gs",
+    "title": "La lettre p en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "P",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-q-capitale-ps",
+    "title": "La lettre Q en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "Q",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-q-script-ms",
+    "title": "La lettre q en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "Q",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-q-cursive-gs",
+    "title": "La lettre q en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "Q",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-r-capitale-ps",
+    "title": "La lettre R en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "R",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-r-script-ms",
+    "title": "La lettre r en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "R",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-r-cursive-gs",
+    "title": "La lettre r en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "R",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-s-capitale-ps",
+    "title": "La lettre S en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "S",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-s-script-ms",
+    "title": "La lettre s en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "S",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-s-cursive-gs",
+    "title": "La lettre s en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "S",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-t-capitale-ps",
+    "title": "La lettre T en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "T",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-t-script-ms",
+    "title": "La lettre t en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "T",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-t-cursive-gs",
+    "title": "La lettre t en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "T",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-u-capitale-ps",
+    "title": "La lettre U en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "U",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-u-script-ms",
+    "title": "La lettre u en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "U",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-u-cursive-gs",
+    "title": "La lettre u en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "U",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-v-capitale-ps",
+    "title": "La lettre V en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "V",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-v-script-ms",
+    "title": "La lettre v en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "V",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-v-cursive-gs",
+    "title": "La lettre v en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "V",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-w-capitale-ps",
+    "title": "La lettre W en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "W",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-w-script-ms",
+    "title": "La lettre w en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "W",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-w-cursive-gs",
+    "title": "La lettre w en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "W",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-x-capitale-ps",
+    "title": "La lettre X en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "X",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-x-script-ms",
+    "title": "La lettre x en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "X",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-x-cursive-gs",
+    "title": "La lettre x en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "X",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-y-capitale-ps",
+    "title": "La lettre Y en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "Y",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-y-script-ms",
+    "title": "La lettre y en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "Y",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-y-cursive-gs",
+    "title": "La lettre y en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "Y",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "lettres",
+    "slug": "lettre-z-capitale-ps",
+    "title": "La lettre Z en capitale",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "Z",
+    "script": "capitale",
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "lettres",
+    "slug": "lettre-z-script-ms",
+    "title": "La lettre z en script",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "Z",
+    "script": "script",
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "lettres",
+    "slug": "lettre-z-cursive-gs",
+    "title": "La lettre z en cursive",
+    "instruction": "Observe la lettre, suis le point de départ, puis écris.",
+    "kind": "lettre",
+    "letter": "Z",
+    "script": "cursive",
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "son-a-ps",
+    "title": "Le son a",
+    "instruction": "Entoure le mot où l’on entend le son a, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "a",
+    "words": [
+      [
+        [
+          "avion",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "chat",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "panda",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "son-e-ps",
+    "title": "Le son e",
+    "instruction": "Entoure le mot où l’on entend le son e, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "e",
+    "words": [
+      [
+        [
+          "cheval",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "renard",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "poule",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "son-i-ps",
+    "title": "Le son i",
+    "instruction": "Entoure le mot où l’on entend le son i, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "i",
+    "words": [
+      [
+        [
+          "île",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "lit",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "souris",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "son-o-ps",
+    "title": "Le son o",
+    "instruction": "Entoure le mot où l’on entend le son o, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "o",
+    "words": [
+      [
+        [
+          "orange",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "moto",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "vélo",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "son-u-ps",
+    "title": "Le son u",
+    "instruction": "Entoure le mot où l’on entend le son u, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "u",
+    "words": [
+      [
+        [
+          "usine",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "lune",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "tortue",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-é-ms",
+    "title": "Le son é",
+    "instruction": "Entoure le mot où l’on entend le son é, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "é",
+    "words": [
+      [
+        [
+          "étoile",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "bébé",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "café",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "phonologie",
+    "slug": "son-ou-ps",
+    "title": "Le son ou",
+    "instruction": "Entoure le mot où l’on entend le son ou, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "ou",
+    "words": [
+      [
+        [
+          "ours",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "loup",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "genou",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-on-gs",
+    "title": "Le son on",
+    "instruction": "Entoure le mot où l’on entend le son on, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "on",
+    "words": [
+      [
+        [
+          "onze",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "ballon",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "maison",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-an-gs",
+    "title": "Le son an",
+    "instruction": "Entoure le mot où l’on entend le son an, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "an",
+    "words": [
+      [
+        [
+          "ananas",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "maman",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "gant",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-in-gs",
+    "title": "Le son in",
+    "instruction": "Entoure le mot où l’on entend le son in, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "in",
+    "words": [
+      [
+        [
+          "insecte",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "lapin",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "pain",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-p-ms",
+    "title": "Le son p",
+    "instruction": "Entoure le mot où l’on entend le son p, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "p",
+    "words": [
+      [
+        [
+          "pomme",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "lapin",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "soupe",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-b-ms",
+    "title": "Le son b",
+    "instruction": "Entoure le mot où l’on entend le son b, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "b",
+    "words": [
+      [
+        [
+          "ballon",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "robot",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "robe",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-t-ms",
+    "title": "Le son t",
+    "instruction": "Entoure le mot où l’on entend le son t, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "t",
+    "words": [
+      [
+        [
+          "table",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "bateau",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "chat",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-d-ms",
+    "title": "Le son d",
+    "instruction": "Entoure le mot où l’on entend le son d, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "d",
+    "words": [
+      [
+        [
+          "domino",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "radis",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "salade",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-k-gs",
+    "title": "Le son k",
+    "instruction": "Entoure le mot où l’on entend le son k, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "k",
+    "words": [
+      [
+        [
+          "koala",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "école",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "sac",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-g-gs",
+    "title": "Le son g",
+    "instruction": "Entoure le mot où l’on entend le son g, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "g",
+    "words": [
+      [
+        [
+          "gare",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "tigre",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "bague",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-f-ms",
+    "title": "Le son f",
+    "instruction": "Entoure le mot où l’on entend le son f, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "f",
+    "words": [
+      [
+        [
+          "fleur",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "café",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "girafe",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-v-ms",
+    "title": "Le son v",
+    "instruction": "Entoure le mot où l’on entend le son v, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "v",
+    "words": [
+      [
+        [
+          "vélo",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "avion",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "rêve",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-s-gs",
+    "title": "Le son s",
+    "instruction": "Entoure le mot où l’on entend le son s, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "s",
+    "words": [
+      [
+        [
+          "soleil",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "tasse",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "bus",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-z-gs",
+    "title": "Le son z",
+    "instruction": "Entoure le mot où l’on entend le son z, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "z",
+    "words": [
+      [
+        [
+          "zèbre",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "maison",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "nez",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-ch-gs",
+    "title": "Le son ch",
+    "instruction": "Entoure le mot où l’on entend le son ch, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "ch",
+    "words": [
+      [
+        [
+          "chat",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "vache",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "niche",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-j-gs",
+    "title": "Le son j",
+    "instruction": "Entoure le mot où l’on entend le son j, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "j",
+    "words": [
+      [
+        [
+          "jupe",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "pyjama",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "nuage",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ms",
+    "domain": "phonologie",
+    "slug": "son-m-ms",
+    "title": "Le son m",
+    "instruction": "Entoure le mot où l’on entend le son m, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "m",
+    "words": [
+      [
+        [
+          "maison",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "tomate",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "pomme",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-n-gs",
+    "title": "Le son n",
+    "instruction": "Entoure le mot où l’on entend le son n, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "n",
+    "words": [
+      [
+        [
+          "nuage",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "banane",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "lune",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-l-gs",
+    "title": "Le son l",
+    "instruction": "Entoure le mot où l’on entend le son l, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "l",
+    "words": [
+      [
+        [
+          "lune",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "soleil",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "cheval",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "gs",
+    "domain": "phonologie",
+    "slug": "son-r-gs",
+    "title": "Le son r",
+    "instruction": "Entoure le mot où l’on entend le son r, au début, au milieu ou à la fin.",
+    "kind": "son",
+    "sound": "r",
+    "words": [
+      [
+        [
+          "robot",
+          "chat",
+          true
+        ],
+        [
+          "lit",
+          "maison",
+          false
+        ],
+        [
+          "moto",
+          "soleil",
+          false
+        ]
+      ],
+      [
+        [
+          "vélo",
+          "arbre",
+          false
+        ],
+        [
+          "carotte",
+          "chat",
+          true
+        ],
+        [
+          "moto",
+          "maison",
+          false
+        ]
+      ],
+      [
+        [
+          "lit",
+          "soleil",
+          false
+        ],
+        [
+          "moto",
+          "arbre",
+          false
+        ],
+        [
+          "poire",
+          "chat",
+          true
+        ]
+      ]
+    ],
+    "languageSpecific": true
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "vertical-modele-ps",
+    "title": "Lignes verticales : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "vertical",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "vertical-guide-ps",
+    "title": "Lignes verticales : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "vertical",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "vertical-seul-ps",
+    "title": "Lignes verticales : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "vertical",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "horizontal-modele-ps",
+    "title": "Lignes horizontales : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "horizontal",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "horizontal-guide-ps",
+    "title": "Lignes horizontales : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "horizontal",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "horizontal-seul-ps",
+    "title": "Lignes horizontales : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "horizontal",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "circle-modele-ps",
+    "title": "Cercles : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "circle",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "circle-guide-ps",
+    "title": "Cercles : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "circle",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "circle-seul-ps",
+    "title": "Cercles : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "circle",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "wave-modele-ps",
+    "title": "Vagues : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "wave",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "wave-guide-ps",
+    "title": "Vagues : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "wave",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "wave-seul-ps",
+    "title": "Vagues : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "wave",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "bridge-modele-ps",
+    "title": "Ponts : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "bridge",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "bridge-guide-ps",
+    "title": "Ponts : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "bridge",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "graphisme",
+    "slug": "bridge-seul-ps",
+    "title": "Ponts : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "bridge",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "vertical-modele-ms",
+    "title": "Lignes verticales : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "vertical",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "vertical-guide-ms",
+    "title": "Lignes verticales : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "vertical",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "vertical-seul-ms",
+    "title": "Lignes verticales : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "vertical",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "horizontal-modele-ms",
+    "title": "Lignes horizontales : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "horizontal",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "horizontal-guide-ms",
+    "title": "Lignes horizontales : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "horizontal",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "horizontal-seul-ms",
+    "title": "Lignes horizontales : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "horizontal",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "circle-modele-ms",
+    "title": "Cercles : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "circle",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "circle-guide-ms",
+    "title": "Cercles : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "circle",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "circle-seul-ms",
+    "title": "Cercles : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "circle",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "wave-modele-ms",
+    "title": "Vagues : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "wave",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "wave-guide-ms",
+    "title": "Vagues : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "wave",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "wave-seul-ms",
+    "title": "Vagues : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "wave",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "bridge-modele-ms",
+    "title": "Ponts : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "bridge",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "bridge-guide-ms",
+    "title": "Ponts : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "bridge",
+    "languageSpecific": false
+  },
+  {
+    "level": "ms",
+    "domain": "graphisme",
+    "slug": "bridge-seul-ms",
+    "title": "Ponts : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "bridge",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "vertical-modele-gs",
+    "title": "Lignes verticales : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "vertical",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "vertical-guide-gs",
+    "title": "Lignes verticales : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "vertical",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "vertical-seul-gs",
+    "title": "Lignes verticales : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "vertical",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "horizontal-modele-gs",
+    "title": "Lignes horizontales : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "horizontal",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "horizontal-guide-gs",
+    "title": "Lignes horizontales : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "horizontal",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "horizontal-seul-gs",
+    "title": "Lignes horizontales : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "horizontal",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "circle-modele-gs",
+    "title": "Cercles : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "circle",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "circle-guide-gs",
+    "title": "Cercles : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "circle",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "circle-seul-gs",
+    "title": "Cercles : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "circle",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "wave-modele-gs",
+    "title": "Vagues : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "wave",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "wave-guide-gs",
+    "title": "Vagues : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "wave",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "wave-seul-gs",
+    "title": "Vagues : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "wave",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "bridge-modele-gs",
+    "title": "Ponts : observer",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "bridge",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "bridge-guide-gs",
+    "title": "Ponts : repasse",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "bridge",
+    "languageSpecific": false
+  },
+  {
+    "level": "gs",
+    "domain": "graphisme",
+    "slug": "bridge-seul-gs",
+    "title": "Ponts : tout seul",
+    "instruction": "Pars du point rouge et suis les pointillés.",
+    "kind": "graphisme",
+    "motif": "bridge",
+    "languageSpecific": false
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "monde-le-1-ps",
+    "title": "Le corps et les sens (découvrir)",
+    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "monde-le-2-ps",
+    "title": "Le corps et les sens (s’entraîner)",
+    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "monde-le-3-ps",
+    "title": "Le corps et les sens (réinvestir)",
+    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "monde-les-1-ps",
+    "title": "Les saisons autour de nous (découvrir)",
+    "instruction": "Relie la scène à la bonne idée.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "monde-les-2-ps",
+    "title": "Les saisons autour de nous (s’entraîner)",
+    "instruction": "Relie la scène à la bonne idée.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "monde-les-3-ps",
+    "title": "Les saisons autour de nous (réinvestir)",
+    "instruction": "Relie la scène à la bonne idée.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "monde-animaux-1-ps",
+    "title": "Animaux et nature (découvrir)",
+    "instruction": "Relie le dessin au mot qui le nomme.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "monde-animaux-2-ps",
+    "title": "Animaux et nature (s’entraîner)",
+    "instruction": "Relie le dessin au mot qui le nomme.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "monde",
+    "slug": "monde-animaux-3-ps",
+    "title": "Animaux et nature (réinvestir)",
+    "instruction": "Relie le dessin au mot qui le nomme.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "formes",
+    "slug": "formes-longueurs-1-ps",
+    "title": "Longueurs et contenances (découvrir)",
+    "instruction": "Compare et relie ce qui va ensemble.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "rond",
+      "carré",
+      "grand",
+      "petit"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "formes",
+    "slug": "formes-longueurs-2-ps",
+    "title": "Longueurs et contenances (s’entraîner)",
+    "instruction": "Compare et relie ce qui va ensemble.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "rond",
+      "carré",
+      "grand",
+      "petit"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "formes",
+    "slug": "formes-longueurs-3-ps",
+    "title": "Longueurs et contenances (réinvestir)",
+    "instruction": "Compare et relie ce qui va ensemble.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "rond",
+      "carré",
+      "grand",
+      "petit"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "temps",
+    "slug": "temps-hier,-1-ps",
+    "title": "Hier, aujourd’hui, demain (découvrir)",
+    "instruction": "Remets les moments dans l’ordre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "matin",
+      "midi",
+      "soir",
+      "nuit"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "temps",
+    "slug": "temps-hier,-2-ps",
+    "title": "Hier, aujourd’hui, demain (s’entraîner)",
+    "instruction": "Remets les moments dans l’ordre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "matin",
+      "midi",
+      "soir",
+      "nuit"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "temps",
+    "slug": "temps-hier,-3-ps",
+    "title": "Hier, aujourd’hui, demain (réinvestir)",
+    "instruction": "Remets les moments dans l’ordre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "matin",
+      "midi",
+      "soir",
+      "nuit"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "oral",
+    "slug": "oral-comprendre-1-ps",
+    "title": "Comprendre une histoire (découvrir)",
+    "instruction": "Écoute, puis relie l’image à la phrase.",
+    "kind": "match",
+    "languageSpecific": true,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "Le chat dort.",
+      "La maison est rouge.",
+      "La pomme est ronde.",
+      "Le soleil brille."
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "oral",
+    "slug": "oral-comprendre-2-ps",
+    "title": "Comprendre une histoire (s’entraîner)",
+    "instruction": "Écoute, puis relie l’image à la phrase.",
+    "kind": "match",
+    "languageSpecific": true,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "Le chat dort.",
+      "La maison est rouge.",
+      "La pomme est ronde.",
+      "Le soleil brille."
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "oral",
+    "slug": "oral-comprendre-3-ps",
+    "title": "Comprendre une histoire (réinvestir)",
+    "instruction": "Écoute, puis relie l’image à la phrase.",
+    "kind": "match",
+    "languageSpecific": true,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "Le chat dort.",
+      "La maison est rouge.",
+      "La pomme est ronde.",
+      "Le soleil brille."
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "arts",
+    "slug": "arts-découper-1-ps",
+    "title": "Découper et coller (découvrir)",
+    "instruction": "Suis le contour, puis colle.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "jaune",
+      "vert",
+      "rouge",
+      "orange"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "arts",
+    "slug": "arts-découper-2-ps",
+    "title": "Découper et coller (s’entraîner)",
+    "instruction": "Suis le contour, puis colle.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "jaune",
+      "vert",
+      "rouge",
+      "orange"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "arts",
+    "slug": "arts-découper-3-ps",
+    "title": "Découper et coller (réinvestir)",
+    "instruction": "Suis le contour, puis colle.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "jaune",
+      "vert",
+      "rouge",
+      "orange"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "vivre",
+    "slug": "vivre-les-1-ps",
+    "title": "Les émotions et les autres (découvrir)",
+    "instruction": "Choisis le visage ou la phrase qui convient.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "content",
+      "calme",
+      "ensemble",
+      "dehors"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "vivre",
+    "slug": "vivre-les-2-ps",
+    "title": "Les émotions et les autres (s’entraîner)",
+    "instruction": "Choisis le visage ou la phrase qui convient.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "content",
+      "calme",
+      "ensemble",
+      "dehors"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "vivre",
+    "slug": "vivre-les-3-ps",
+    "title": "Les émotions et les autres (réinvestir)",
+    "instruction": "Choisis le visage ou la phrase qui convient.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "content",
+      "calme",
+      "ensemble",
+      "dehors"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "nombres",
+    "slug": "nombres-petits-1-ps",
+    "title": "Petits problèmes illustrés (découvrir)",
+    "instruction": "Compte, puis relie le dessin au nombre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "nombres",
+    "slug": "nombres-petits-2-ps",
+    "title": "Petits problèmes illustrés (s’entraîner)",
+    "instruction": "Compte, puis relie le dessin au nombre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "nombres",
+    "slug": "nombres-petits-3-ps",
+    "title": "Petits problèmes illustrés (réinvestir)",
+    "instruction": "Compte, puis relie le dessin au nombre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "monde-le-1-ms",
+    "title": "Le corps et les sens (découvrir)",
+    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "monde-le-2-ms",
+    "title": "Le corps et les sens (s’entraîner)",
+    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "monde-le-3-ms",
+    "title": "Le corps et les sens (réinvestir)",
+    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "monde-les-1-ms",
+    "title": "Les saisons autour de nous (découvrir)",
+    "instruction": "Relie la scène à la bonne idée.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "monde-les-2-ms",
+    "title": "Les saisons autour de nous (s’entraîner)",
+    "instruction": "Relie la scène à la bonne idée.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "monde-les-3-ms",
+    "title": "Les saisons autour de nous (réinvestir)",
+    "instruction": "Relie la scène à la bonne idée.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "monde-animaux-1-ms",
+    "title": "Animaux et nature (découvrir)",
+    "instruction": "Relie le dessin au mot qui le nomme.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "monde-animaux-2-ms",
+    "title": "Animaux et nature (s’entraîner)",
+    "instruction": "Relie le dessin au mot qui le nomme.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "monde",
+    "slug": "monde-animaux-3-ms",
+    "title": "Animaux et nature (réinvestir)",
+    "instruction": "Relie le dessin au mot qui le nomme.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "formes",
+    "slug": "formes-longueurs-1-ms",
+    "title": "Longueurs et contenances (découvrir)",
+    "instruction": "Compare et relie ce qui va ensemble.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "rond",
+      "carré",
+      "grand",
+      "petit"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "formes",
+    "slug": "formes-longueurs-2-ms",
+    "title": "Longueurs et contenances (s’entraîner)",
+    "instruction": "Compare et relie ce qui va ensemble.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "rond",
+      "carré",
+      "grand",
+      "petit"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "formes",
+    "slug": "formes-longueurs-3-ms",
+    "title": "Longueurs et contenances (réinvestir)",
+    "instruction": "Compare et relie ce qui va ensemble.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "rond",
+      "carré",
+      "grand",
+      "petit"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "temps",
+    "slug": "temps-hier,-1-ms",
+    "title": "Hier, aujourd’hui, demain (découvrir)",
+    "instruction": "Remets les moments dans l’ordre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "matin",
+      "midi",
+      "soir",
+      "nuit"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "temps",
+    "slug": "temps-hier,-2-ms",
+    "title": "Hier, aujourd’hui, demain (s’entraîner)",
+    "instruction": "Remets les moments dans l’ordre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "matin",
+      "midi",
+      "soir",
+      "nuit"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "temps",
+    "slug": "temps-hier,-3-ms",
+    "title": "Hier, aujourd’hui, demain (réinvestir)",
+    "instruction": "Remets les moments dans l’ordre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "matin",
+      "midi",
+      "soir",
+      "nuit"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "oral",
+    "slug": "oral-comprendre-1-ms",
+    "title": "Comprendre une histoire (découvrir)",
+    "instruction": "Écoute, puis relie l’image à la phrase.",
+    "kind": "match",
+    "languageSpecific": true,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "Le chat dort.",
+      "La maison est rouge.",
+      "La pomme est ronde.",
+      "Le soleil brille."
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "oral",
+    "slug": "oral-comprendre-2-ms",
+    "title": "Comprendre une histoire (s’entraîner)",
+    "instruction": "Écoute, puis relie l’image à la phrase.",
+    "kind": "match",
+    "languageSpecific": true,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "Le chat dort.",
+      "La maison est rouge.",
+      "La pomme est ronde.",
+      "Le soleil brille."
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "oral",
+    "slug": "oral-comprendre-3-ms",
+    "title": "Comprendre une histoire (réinvestir)",
+    "instruction": "Écoute, puis relie l’image à la phrase.",
+    "kind": "match",
+    "languageSpecific": true,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "Le chat dort.",
+      "La maison est rouge.",
+      "La pomme est ronde.",
+      "Le soleil brille."
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "arts",
+    "slug": "arts-découper-1-ms",
+    "title": "Découper et coller (découvrir)",
+    "instruction": "Suis le contour, puis colle.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "jaune",
+      "vert",
+      "rouge",
+      "orange"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "arts",
+    "slug": "arts-découper-2-ms",
+    "title": "Découper et coller (s’entraîner)",
+    "instruction": "Suis le contour, puis colle.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "jaune",
+      "vert",
+      "rouge",
+      "orange"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "arts",
+    "slug": "arts-découper-3-ms",
+    "title": "Découper et coller (réinvestir)",
+    "instruction": "Suis le contour, puis colle.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "jaune",
+      "vert",
+      "rouge",
+      "orange"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "vivre",
+    "slug": "vivre-les-1-ms",
+    "title": "Les émotions et les autres (découvrir)",
+    "instruction": "Choisis le visage ou la phrase qui convient.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "content",
+      "calme",
+      "ensemble",
+      "dehors"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "vivre",
+    "slug": "vivre-les-2-ms",
+    "title": "Les émotions et les autres (s’entraîner)",
+    "instruction": "Choisis le visage ou la phrase qui convient.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "content",
+      "calme",
+      "ensemble",
+      "dehors"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "vivre",
+    "slug": "vivre-les-3-ms",
+    "title": "Les émotions et les autres (réinvestir)",
+    "instruction": "Choisis le visage ou la phrase qui convient.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "content",
+      "calme",
+      "ensemble",
+      "dehors"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "nombres",
+    "slug": "nombres-petits-1-ms",
+    "title": "Petits problèmes illustrés (découvrir)",
+    "instruction": "Compte, puis relie le dessin au nombre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "nombres",
+    "slug": "nombres-petits-2-ms",
+    "title": "Petits problèmes illustrés (s’entraîner)",
+    "instruction": "Compte, puis relie le dessin au nombre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "level": "ms",
+    "domain": "nombres",
+    "slug": "nombres-petits-3-ms",
+    "title": "Petits problèmes illustrés (réinvestir)",
+    "instruction": "Compte, puis relie le dessin au nombre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "monde-le-1-gs",
+    "title": "Le corps et les sens (découvrir)",
+    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "monde-le-2-gs",
+    "title": "Le corps et les sens (s’entraîner)",
+    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "monde-le-3-gs",
+    "title": "Le corps et les sens (réinvestir)",
+    "instruction": "Relie chaque dessin à ce qu’il permet de faire.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "monde-les-1-gs",
+    "title": "Les saisons autour de nous (découvrir)",
+    "instruction": "Relie la scène à la bonne idée.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "monde-les-2-gs",
+    "title": "Les saisons autour de nous (s’entraîner)",
+    "instruction": "Relie la scène à la bonne idée.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "monde-les-3-gs",
+    "title": "Les saisons autour de nous (réinvestir)",
+    "instruction": "Relie la scène à la bonne idée.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "monde-animaux-1-gs",
+    "title": "Animaux et nature (découvrir)",
+    "instruction": "Relie le dessin au mot qui le nomme.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "monde-animaux-2-gs",
+    "title": "Animaux et nature (s’entraîner)",
+    "instruction": "Relie le dessin au mot qui le nomme.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "monde",
+    "slug": "monde-animaux-3-gs",
+    "title": "Animaux et nature (réinvestir)",
+    "instruction": "Relie le dessin au mot qui le nomme.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "le chat",
+      "la pomme",
+      "le soleil",
+      "l’arbre"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "formes",
+    "slug": "formes-longueurs-1-gs",
+    "title": "Longueurs et contenances (découvrir)",
+    "instruction": "Compare et relie ce qui va ensemble.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "rond",
+      "carré",
+      "grand",
+      "petit"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "formes",
+    "slug": "formes-longueurs-2-gs",
+    "title": "Longueurs et contenances (s’entraîner)",
+    "instruction": "Compare et relie ce qui va ensemble.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "rond",
+      "carré",
+      "grand",
+      "petit"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "formes",
+    "slug": "formes-longueurs-3-gs",
+    "title": "Longueurs et contenances (réinvestir)",
+    "instruction": "Compare et relie ce qui va ensemble.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "rond",
+      "carré",
+      "grand",
+      "petit"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "temps",
+    "slug": "temps-hier,-1-gs",
+    "title": "Hier, aujourd’hui, demain (découvrir)",
+    "instruction": "Remets les moments dans l’ordre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "matin",
+      "midi",
+      "soir",
+      "nuit"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "temps",
+    "slug": "temps-hier,-2-gs",
+    "title": "Hier, aujourd’hui, demain (s’entraîner)",
+    "instruction": "Remets les moments dans l’ordre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "matin",
+      "midi",
+      "soir",
+      "nuit"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "temps",
+    "slug": "temps-hier,-3-gs",
+    "title": "Hier, aujourd’hui, demain (réinvestir)",
+    "instruction": "Remets les moments dans l’ordre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "matin",
+      "midi",
+      "soir",
+      "nuit"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "oral",
+    "slug": "oral-comprendre-1-gs",
+    "title": "Comprendre une histoire (découvrir)",
+    "instruction": "Écoute, puis relie l’image à la phrase.",
+    "kind": "match",
+    "languageSpecific": true,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "Le chat dort.",
+      "La maison est rouge.",
+      "La pomme est ronde.",
+      "Le soleil brille."
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "oral",
+    "slug": "oral-comprendre-2-gs",
+    "title": "Comprendre une histoire (s’entraîner)",
+    "instruction": "Écoute, puis relie l’image à la phrase.",
+    "kind": "match",
+    "languageSpecific": true,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "Le chat dort.",
+      "La maison est rouge.",
+      "La pomme est ronde.",
+      "Le soleil brille."
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "oral",
+    "slug": "oral-comprendre-3-gs",
+    "title": "Comprendre une histoire (réinvestir)",
+    "instruction": "Écoute, puis relie l’image à la phrase.",
+    "kind": "match",
+    "languageSpecific": true,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "Le chat dort.",
+      "La maison est rouge.",
+      "La pomme est ronde.",
+      "Le soleil brille."
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "arts",
+    "slug": "arts-découper-1-gs",
+    "title": "Découper et coller (découvrir)",
+    "instruction": "Suis le contour, puis colle.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "jaune",
+      "vert",
+      "rouge",
+      "orange"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "arts",
+    "slug": "arts-découper-2-gs",
+    "title": "Découper et coller (s’entraîner)",
+    "instruction": "Suis le contour, puis colle.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "jaune",
+      "vert",
+      "rouge",
+      "orange"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "arts",
+    "slug": "arts-découper-3-gs",
+    "title": "Découper et coller (réinvestir)",
+    "instruction": "Suis le contour, puis colle.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "chat",
+        "chat"
+      ]
+    ],
+    "right": [
+      "jaune",
+      "vert",
+      "rouge",
+      "orange"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "vivre",
+    "slug": "vivre-les-1-gs",
+    "title": "Les émotions et les autres (découvrir)",
+    "instruction": "Choisis le visage ou la phrase qui convient.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "content",
+      "calme",
+      "ensemble",
+      "dehors"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "vivre",
+    "slug": "vivre-les-2-gs",
+    "title": "Les émotions et les autres (s’entraîner)",
+    "instruction": "Choisis le visage ou la phrase qui convient.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "content",
+      "calme",
+      "ensemble",
+      "dehors"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "vivre",
+    "slug": "vivre-les-3-gs",
+    "title": "Les émotions et les autres (réinvestir)",
+    "instruction": "Choisis le visage ou la phrase qui convient.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ],
+      [
+        "maison",
+        "maison"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ]
+    ],
+    "right": [
+      "content",
+      "calme",
+      "ensemble",
+      "dehors"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "nombres",
+    "slug": "nombres-petits-1-gs",
+    "title": "Petits problèmes illustrés (découvrir)",
+    "instruction": "Compte, puis relie le dessin au nombre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "nombres",
+    "slug": "nombres-petits-2-gs",
+    "title": "Petits problèmes illustrés (s’entraîner)",
+    "instruction": "Compte, puis relie le dessin au nombre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "level": "gs",
+    "domain": "nombres",
+    "slug": "nombres-petits-3-gs",
+    "title": "Petits problèmes illustrés (réinvestir)",
+    "instruction": "Compte, puis relie le dessin au nombre.",
+    "kind": "match",
+    "languageSpecific": false,
+    "left": [
+      [
+        "pomme",
+        "pomme"
+      ],
+      [
+        "chat",
+        "chat"
+      ],
+      [
+        "arbre",
+        "arbre"
+      ],
+      [
+        "soleil",
+        "soleil"
+      ]
+    ],
+    "right": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "level": "ps",
+    "domain": "arts",
+    "slug": "loto-images-ps",
+    "title": "Loto des images",
+    "instruction": "Découpe les cartes et pose-les sur le loto.",
+    "kind": "loto",
+    "languageSpecific": false,
+    "left": [],
+    "right": []
+  },
+  {
+    "level": "ps",
+    "domain": "arts",
+    "slug": "puzzle-scene-ps",
+    "title": "Puzzle de la scène",
+    "instruction": "Découpe les quatre pièces et reconstitue l’image.",
+    "kind": "puzzle",
+    "languageSpecific": false,
+    "left": [],
+    "right": []
+  },
+  {
+    "level": "ms",
+    "domain": "arts",
+    "slug": "loto-images-ms",
+    "title": "Loto des images",
+    "instruction": "Découpe les cartes et pose-les sur le loto.",
+    "kind": "loto",
+    "languageSpecific": false,
+    "left": [],
+    "right": []
+  },
+  {
+    "level": "ms",
+    "domain": "arts",
+    "slug": "puzzle-scene-ms",
+    "title": "Puzzle de la scène",
+    "instruction": "Découpe les quatre pièces et reconstitue l’image.",
+    "kind": "puzzle",
+    "languageSpecific": false,
+    "left": [],
+    "right": []
+  },
+  {
+    "level": "gs",
+    "domain": "arts",
+    "slug": "loto-images-gs",
+    "title": "Loto des images",
+    "instruction": "Découpe les cartes et pose-les sur le loto.",
+    "kind": "loto",
+    "languageSpecific": false,
+    "left": [],
+    "right": []
+  },
+  {
+    "level": "gs",
+    "domain": "arts",
+    "slug": "puzzle-scene-gs",
+    "title": "Puzzle de la scène",
+    "instruction": "Découpe les quatre pièces et reconstitue l’image.",
+    "kind": "puzzle",
+    "languageSpecific": false,
+    "left": [],
+    "right": []
+  }
+]

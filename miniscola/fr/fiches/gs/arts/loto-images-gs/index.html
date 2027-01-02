@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loto des images | MiniScola</title>
+  <meta name="description" content="Loto des images : fiche maternelle GS à imprimer. Découpe les cartes et pose-les sur le loto.">
+  <link rel="canonical" href="https://miniscola.com/fr/fiches/gs/arts/loto-images-gs/">
+  <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/gs/arts/loto-images-gs/">
+  <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/gs/arts/loto-images-gs/">
+  <meta property="og:title" content="Loto des images | MiniScola">
+  <meta property="og:description" content="Loto des images : fiche maternelle GS à imprimer. Découpe les cartes et pose-les sur le loto.">
+  <meta property="og:url" content="https://miniscola.com/fr/fiches/gs/arts/loto-images-gs/">
+  <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
+  <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Loto des images", "inLanguage": "fr", "isAccessibleForFree": true}</script>
+  <script src="/fr/miniscola-ui.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner"><a class="brand-link" href="/fr/"><span>MiniScola</span></a>
+  <nav class="primary-nav"><ul class="nav-list"><li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches A4</a></li><li><a href="/fr/jeux/">Jeux</a></li></ul></nav></div></header>
+  <main class="container">
+    <h1>Loto des images</h1>
+    <p>Découpe les cartes et pose-les sur le loto.</p>
+    <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    <div class="toolbar-primary no-print">
+      <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-loto-images-gs.pdf" download>Télécharger le PDF</a>
+      <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-loto-images-gs.pdf" download>Économie d’encre</a>
+      <a class="btn btn-secondary" href="/__cursor/assets/pdfs/corriges/riche-loto-images-gs-corrige.pdf" download>Corrigé</a>
+      <button type="button" class="btn btn-secondary" id="btn-print-sheet">Imprimer</button>
+    </div>
+    <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-loto-images-gs.jpg" alt="Aperçu : Loto des images" width="800" height="520"></article>
+  </main>
+  <script>
+    document.querySelector('[data-speak]')?.addEventListener('click', () => {
+      const u = new SpeechSynthesisUtterance("Découpe les cartes et pose-les sur le loto.");
+      u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    });
+  </script>
+</body>
+</html>

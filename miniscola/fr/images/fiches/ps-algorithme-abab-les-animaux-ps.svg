@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Algorithme ABAB : les animaux">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+        <g transform="translate(146, 86) scale(0.48)">
+      <path d="M38 20 Q43 8 49 17 Q55 9 60 20 Z" fill="#D94E41" stroke="#5A3A24" stroke-width="2"/>
+      <ellipse cx="54" cy="56" rx="26" ry="22" fill="#FFF4E0" stroke="#5A3A24" stroke-width="1.7"/>
+      <polygon points="76,46 88,36 84,56" fill="#D94E41" stroke="#5A3A24" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="42" cy="34" r="16" fill="#FFF4E0" stroke="#5A3A24" stroke-width="1.7"/>
+      <polygon points="27,34 15,39 27,44" fill="#F4A261" stroke="#5A3A24" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="38" cy="31" r="2.8" fill="#5A3A24"/>
+      <path d="M46 54 Q64 48 68 62 Q56 68 46 62 Z" fill="#F2DFC4" stroke="#5A3A24" stroke-width="1.8"/>
+      <path d="M45 78 V89 M60 78 V89 M40 89 H50 M55 89 H65" stroke="#5A3A24" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+        <g transform="translate(200, 86) scale(0.48)">
+      <polygon points="68,50 89,31 89,69" fill="#FFD166" stroke="#5A3A24" stroke-width="1.7" stroke-linejoin="round"/>
+      <ellipse cx="44" cy="50" rx="28" ry="20" fill="#4EA8DE" stroke="#5A3A24" stroke-width="1.7"/>
+      <path d="M40 30 Q48 16 56 31" fill="#FFD166" stroke="#5A3A24" stroke-width="2"/>
+      <circle cx="28" cy="45" r="3.4" fill="#FFF" stroke="#5A3A24" stroke-width="1.6"/>
+      <circle cx="27" cy="45" r="1.6" fill="#5A3A24"/>
+      <path d="M42 42 Q49 50 42 58 M51 40 Q58 50 51 60" fill="none" stroke="#5A3A24" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+        <g transform="translate(254, 86) scale(0.48)">
+      <path d="M38 20 Q43 8 49 17 Q55 9 60 20 Z" fill="#D94E41" stroke="#5A3A24" stroke-width="2"/>
+      <ellipse cx="54" cy="56" rx="26" ry="22" fill="#FFF4E0" stroke="#5A3A24" stroke-width="1.7"/>
+      <polygon points="76,46 88,36 84,56" fill="#D94E41" stroke="#5A3A24" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="42" cy="34" r="16" fill="#FFF4E0" stroke="#5A3A24" stroke-width="1.7"/>
+      <polygon points="27,34 15,39 27,44" fill="#F4A261" stroke="#5A3A24" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="38" cy="31" r="2.8" fill="#5A3A24"/>
+      <path d="M46 54 Q64 48 68 62 Q56 68 46 62 Z" fill="#F2DFC4" stroke="#5A3A24" stroke-width="1.8"/>
+      <path d="M45 78 V89 M60 78 V89 M40 89 H50 M55 89 H65" stroke="#5A3A24" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+        <rect x="308" y="84" width="48" height="52" rx="10" fill="#FFF3D6" stroke="#1F2937" stroke-width="2.5" stroke-dasharray="5 4"/>
+        <text x="332" y="120" text-anchor="middle" font-size="28" font-weight="700" fill="#1F2937">?</text>
+        <text x="249" y="176" text-anchor="middle" font-size="14" font-weight="700" fill="#5A554C">Suite ABAB</text>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <ellipse cx="52" cy="54" rx="22" ry="18" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <ellipse cx="48" cy="60" rx="13" ry="10" fill="#FFFFFF"/>
+      <polygon points="72,48 87,40 84,56" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="36" cy="40" r="13" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <polygon points="24,39 14,43 24,46" fill="#FFFFFF" stroke="#231F20" stroke-width="1.6"/>
+      <circle cx="33" cy="38" r="2.4" fill="#231F20"/>
+      <path d="M46 72 V84 M58 72 V84" stroke="#231F20" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">PS</text>
+</svg>

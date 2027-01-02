@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Points à relier : le bateau (1 à 10)">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+        <path d="M249 58 L274 106 L326 112 L288 148 L296 186 L249 166 L202 186 L210 148 L172 112 L224 106 Z" fill="#FFF3D6" stroke="#1F2937" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <circle cx="249" cy="58" r="6" fill="#1F2937"/><text x="249" y="50" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2A36">1</text>
+        <circle cx="326" cy="112" r="6" fill="#1F2937"/><text x="338" y="114" font-size="12" font-weight="700" fill="#1F2A36">2</text>
+        <circle cx="296" cy="186" r="6" fill="#1F2937"/><text x="308" y="190" font-size="12" font-weight="700" fill="#1F2A36">3</text>
+        <circle cx="202" cy="186" r="6" fill="#1F2937"/><text x="188" y="190" font-size="12" font-weight="700" fill="#1F2A36">4</text>
+        <circle cx="172" cy="112" r="6" fill="#1F2937"/><text x="158" y="114" font-size="12" font-weight="700" fill="#1F2A36">5</text>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <path d="M50 54 V86" stroke="#231F20" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M50 72 Q66 64 68 74 Q58 80 50 72 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="50" cy="24" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="66" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="52" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="34" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="38" r="9" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">PS</text>
+</svg>

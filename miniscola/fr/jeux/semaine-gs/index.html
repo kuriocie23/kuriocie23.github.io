@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeu GS : Les jours de la semaine | MiniScola</title>
+<meta name="description" content="Touche le jour qui vient après lundi.">
+<link rel="canonical" href="https://miniscola.com/fr/jeux/semaine-gs/">
+<link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/jeux/semaine-gs/">
+<link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/jeux/semaine-gs/">
+<link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css"><link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
+</head><body><main class="container"><h1>Les jours de la semaine</h1><p>Touche le jour qui vient après lundi.</p>
+<p><button type="button" class="btn btn-secondary" id="speak">Écouter la consigne</button></p>
+<div class="level-picks"><button class="level-pick gs game-choice">lundi</button><button class="level-pick gs game-choice" id="ok">mardi</button><button class="level-pick gs game-choice">jeudi</button></div>
+<p id="feedback" role="status"></p><p><a href="/fr/jeux/">Retour aux jeux</a></p></main>
+<script>
+document.getElementById('speak').onclick=()=>{const u=new SpeechSynthesisUtterance('Touche le jour qui vient après lundi.'); u.lang='fr-FR'; speechSynthesis.speak(u);};
+document.getElementById('ok').onclick=()=>{document.getElementById('feedback').textContent='Bravo !';};
+</script></body></html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les sons p, t, m, l, r | MiniScola</title>
+  <meta name="description" content="Les sons p, t, m, l, r : fiche maternelle GS à imprimer. Repérer une consonne dans un mot.">
+  <link rel="canonical" href="https://miniscola.com/fr/fiches/gs/phonologie/consonnes-frequentes-gs/">
+  <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/gs/phonologie/consonnes-frequentes-gs/">
+  <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/gs/phonologie/consonnes-frequentes-gs/">
+  <meta property="og:title" content="Les sons p, t, m, l, r | MiniScola">
+  <meta property="og:description" content="Les sons p, t, m, l, r : fiche maternelle GS à imprimer. Repérer une consonne dans un mot.">
+  <meta property="og:url" content="https://miniscola.com/fr/fiches/gs/phonologie/consonnes-frequentes-gs/">
+  <meta property="og:image" content="https://miniscola.com/fr/og-image.png">
+  <link rel="icon" href="/fr/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
+  <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Les sons p, t, m, l, r", "description": "Repérer une consonne dans un mot.", "inLanguage": "fr", "isAccessibleForFree": true, "learningResourceType": "Fiche imprimable A4"}</script>
+  <script src="/fr/miniscola-ui.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner"><a class="brand-link" href="/fr/"><span>MiniScola</span></a>
+  <nav class="primary-nav" aria-label="Navigation principale"><ul class="nav-list">
+    <li><a class="nav-link" href="/fr/">Accueil</a></li><li><a class="nav-link" href="/fr/fiches/">Fiches A4</a></li><li><a class="nav-link" href="/fr/jeux/">Jeux</a></li>
+  </ul></nav></div></header>
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Fil d’Ariane"><ol>
+      <li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches</a></li><li><a href="/fr/fiches/gs/">GS</a></li><li aria-current="page">Les sons p, t, m, l, r</li>
+    </ol></nav>
+    <h1>Les sons p, t, m, l, r</h1>
+    <p>Repérer une consonne dans un mot.</p>
+    <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    <div class="toolbar-primary no-print">
+      <a class="btn btn-primary" href="/__cursor/assets/pdfs/miniscola-consonnes-frequentes-gs.pdf" download>Télécharger le PDF</a>
+      <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/miniscola-consonnes-frequentes-gs-eco.pdf" download>Économie d’encre</a>
+      <a class="btn btn-secondary" href="/__cursor/assets/pdfs/corriges/miniscola-consonnes-frequentes-gs-corrige.pdf" download>Corrigé</a>
+      <button type="button" class="btn btn-secondary" id="btn-print-sheet">Imprimer</button>
+    </div>
+    <article class="worksheet-sheet">
+      <img src="/fr/images/fiches/miniscola-consonnes-frequentes-gs.jpg" alt="Aperçu de la fiche Les sons p, t, m, l, r" width="800" height="480">
+      <ol><li>Écouter : Repérer une consonne dans un mot.</li><li>Montrer : Repérer une consonne dans un mot.</li><li>Dire : Repérer une consonne dans un mot.</li></ol>
+    </article>
+  </main>
+  <script>
+    document.querySelector('[data-speak]')?.addEventListener('click', () => {
+      const u = new SpeechSynthesisUtterance("Écoute la consigne, puis fais l’exercice. Un adulte peut lire à voix haute. Repérer une consonne dans un mot.");
+      u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    });
+  </script>
+</body>
+</html>

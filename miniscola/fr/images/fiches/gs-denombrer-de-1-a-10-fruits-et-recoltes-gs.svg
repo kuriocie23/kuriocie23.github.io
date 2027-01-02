@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Dénombrer de 1 à 10 (fruits et récoltes)">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+        <rect x="148" y="60" width="66" height="114" rx="14" fill="#EEF6FB" stroke="#1F2937" stroke-width="2.2"/>
+        <text x="181" y="128" text-anchor="middle" font-size="48" font-weight="700" fill="#1F2937">8</text>
+        <text x="181" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#5A554C">1 à 10</text>
+        <g transform="translate(224, 62) scale(0.52)">
+      <path d="M32 32 Q50 18 68 32 L50 38 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>
+      <path d="M28 36 Q50 28 72 36 Q74 68 50 84 Q26 68 28 36 Z" fill="#E63946" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="42" cy="50" r="1.8" fill="#5A3A24"/><circle cx="58" cy="50" r="1.8" fill="#5A3A24"/><circle cx="50" cy="64" r="1.8" fill="#5A3A24"/>
+    </g><g transform="translate(286, 62) scale(0.52)">
+      <path d="M32 32 Q50 18 68 32 L50 38 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>
+      <path d="M28 36 Q50 28 72 36 Q74 68 50 84 Q26 68 28 36 Z" fill="#E63946" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="42" cy="50" r="1.8" fill="#5A3A24"/><circle cx="58" cy="50" r="1.8" fill="#5A3A24"/><circle cx="50" cy="64" r="1.8" fill="#5A3A24"/>
+    </g><g transform="translate(224, 124) scale(0.52)">
+      <path d="M32 32 Q50 18 68 32 L50 38 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>
+      <path d="M28 36 Q50 28 72 36 Q74 68 50 84 Q26 68 28 36 Z" fill="#E63946" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="42" cy="50" r="1.8" fill="#5A3A24"/><circle cx="58" cy="50" r="1.8" fill="#5A3A24"/><circle cx="50" cy="64" r="1.8" fill="#5A3A24"/>
+    </g><g transform="translate(286, 124) scale(0.52)">
+      <path d="M32 32 Q50 18 68 32 L50 38 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <path d="M28 36 Q50 28 72 36 Q74 68 50 84 Q26 68 28 36 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="42" cy="50" r="1.8" fill="#231F20"/><circle cx="58" cy="50" r="1.8" fill="#231F20"/><circle cx="50" cy="64" r="1.8" fill="#231F20"/>
+    </g>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <ellipse cx="52" cy="54" rx="22" ry="18" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <ellipse cx="48" cy="60" rx="13" ry="10" fill="#FFFFFF"/>
+      <polygon points="72,48 87,40 84,56" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="36" cy="40" r="13" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <polygon points="24,39 14,43 24,46" fill="#FFFFFF" stroke="#231F20" stroke-width="1.6"/>
+      <circle cx="33" cy="38" r="2.4" fill="#231F20"/>
+      <path d="M46 72 V84 M58 72 V84" stroke="#231F20" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">GS</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Relier fruits et étiquettes en capitales">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="18" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+        <g transform="translate(150, 50) scale(0.54)">
+      <path d="M32 32 Q50 18 68 32 L50 38 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>
+      <path d="M28 36 Q50 28 72 36 Q74 68 50 84 Q26 68 28 36 Z" fill="#E63946" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="42" cy="50" r="1.8" fill="#5A3A24"/><circle cx="58" cy="50" r="1.8" fill="#5A3A24"/><circle cx="50" cy="64" r="1.8" fill="#5A3A24"/>
+    </g>
+        <g transform="translate(150, 128) scale(0.54)">
+      <path d="M50 24 V14" stroke="#5A3A24" stroke-width="3" stroke-linecap="round"/>
+      <path d="M50 24 Q62 24 64 42 Q76 56 72 72 Q66 84 50 84 Q34 84 28 72 Q24 56 36 42 Q38 24 50 24 Z" fill="#BADC58" stroke="#5A3A24" stroke-width="1.7"/>
+    </g>
+        <circle cx="214" cy="77" r="6" fill="#1F2937"/>
+        <circle cx="214" cy="155" r="6" fill="#1F2937"/>
+        <line x1="214" y1="77" x2="288" y2="155" stroke="#1F2937" stroke-width="3" stroke-dasharray="6 4"/>
+        <line x1="214" y1="155" x2="288" y2="77" stroke="#2E6F40" stroke-width="3"/>
+        <circle cx="288" cy="77" r="6" fill="#1F2937"/>
+        <circle cx="288" cy="155" r="6" fill="#1F2937"/>
+        <g transform="translate(296, 50) scale(0.54)">
+      <path d="M50 24 V14" stroke="#5A3A24" stroke-width="3" stroke-linecap="round"/>
+      <path d="M50 24 Q62 24 64 42 Q76 56 72 72 Q66 84 50 84 Q34 84 28 72 Q24 56 36 42 Q38 24 50 24 Z" fill="#BADC58" stroke="#5A3A24" stroke-width="1.7"/>
+    </g>
+        <g transform="translate(296, 128) scale(0.54)">
+      <path d="M32 32 Q50 18 68 32 L50 38 Z" fill="#52B788" stroke="#5A3A24" stroke-width="2"/>
+      <path d="M28 36 Q50 28 72 36 Q74 68 50 84 Q26 68 28 36 Z" fill="#E63946" stroke="#5A3A24" stroke-width="1.7"/>
+      <circle cx="42" cy="50" r="1.8" fill="#5A3A24"/><circle cx="58" cy="50" r="1.8" fill="#5A3A24"/><circle cx="50" cy="64" r="1.8" fill="#5A3A24"/>
+    </g>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <ellipse cx="52" cy="54" rx="22" ry="18" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <ellipse cx="48" cy="60" rx="13" ry="10" fill="#FFFFFF"/>
+      <polygon points="72,48 87,40 84,56" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="36" cy="40" r="13" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <polygon points="24,39 14,43 24,46" fill="#FFFFFF" stroke="#231F20" stroke-width="1.6"/>
+      <circle cx="33" cy="38" r="2.4" fill="#231F20"/>
+      <path d="M46 72 V84 M58 72 V84" stroke="#231F20" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">MS</text>
+</svg>
