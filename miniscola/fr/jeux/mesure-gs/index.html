@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeu GS : Le plus long | MiniScola</title>
+  <meta name="description" content="Touche le chemin le plus long.">
+  <link rel="canonical" href="https://miniscola.com/fr/jeux/mesure-gs/">
+  <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/jeux/mesure-gs/">
+  <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/jeux/mesure-gs/">
+  <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
+  <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Le plus long</h1>
+    <p>Touche le chemin le plus long.</p>
+    <p><button type="button" class="btn btn-secondary" id="speak">Écouter la consigne</button></p>
+    <div class="level-picks">
+      <button class="level-pick gs game-choice" data-ok="0">Court</button>
+      <button class="level-pick gs game-choice" data-ok="1">Long</button>
+      <button class="level-pick gs game-choice" data-ok="0">Moyen</button>
+    </div>
+    <p id="feedback" role="status"></p>
+    <p><a href="/fr/jeux/">Retour aux jeux</a></p>
+  </main>
+  <script>
+    document.getElementById('speak').onclick = () => {
+      const u = new SpeechSynthesisUtterance('Touche le chemin le plus long.');
+      u.lang = 'fr-FR';
+      speechSynthesis.speak(u);
+    };
+    document.querySelectorAll('[data-ok]').forEach((btn) => {
+      btn.onclick = () => {
+        document.getElementById('feedback').textContent = btn.dataset.ok === '1' ? 'Bravo !' : 'Presque, essaie encore.';
+      };
+    });
+  </script>
+</body>
+</html>
