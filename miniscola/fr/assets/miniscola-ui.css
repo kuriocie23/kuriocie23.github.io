@@ -23,6 +23,15 @@
 .toolbar-primary{display:flex;flex-wrap:wrap;gap:.5rem}
 #btn-print-sheet{display:inline-flex!important}
 .worksheet-sheet{margin-top:.8rem}
+.worksheet-sheet img{max-width:100%;height:auto}
+.sound-board{margin:1rem 0 1.2rem}
+.sound-board h2{font-size:1.15rem;margin:1rem 0 .5rem}
+.sound-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.sound-card{margin:0;padding:.6rem;border:1px solid #d9d0c1;border-radius:.9rem;background:#fffaf3;text-align:center}
+.sound-card img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff}
+.sound-card figcaption{font-weight:700;margin:.35rem 0}
+.sound-card button{font:inherit}
+@media (max-width:720px){.sound-grid{grid-template-columns:1fr}}
 @media (max-width:720px){
   .level-picks{grid-template-columns:1fr}
   .level-pick{min-height:6.4rem}

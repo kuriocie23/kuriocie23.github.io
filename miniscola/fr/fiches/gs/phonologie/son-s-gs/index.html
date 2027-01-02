@@ -23,6 +23,7 @@
     <h1>Le son s</h1>
     <p>Entoure le mot où l’on entend le son s, au début, au milieu ou à la fin.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    <section class="sound-board"><h2>Au début</h2><div class="sound-grid"><figure class="sound-card"><img src="/fr/images/aquarelle/pic-soleil.jpg" alt="soleil" width="160" height="160"><figcaption>soleil</figcaption><button type="button" class="btn btn-secondary" data-word="soleil">Écouter soleil</button></figure><figure class="sound-card"><img src="/fr/images/aquarelle/pic-lit.jpg" alt="lit" width="160" height="160"><figcaption>lit</figcaption><button type="button" class="btn btn-secondary" data-word="lit">Écouter lit</button></figure><figure class="sound-card"><img src="/fr/images/aquarelle/pic-moto.jpg" alt="moto" width="160" height="160"><figcaption>moto</figcaption><button type="button" class="btn btn-secondary" data-word="moto">Écouter moto</button></figure></div><h2>Au milieu</h2><div class="sound-grid"><figure class="sound-card"><img src="/fr/images/aquarelle/pic-velo.jpg" alt="vélo" width="160" height="160"><figcaption>vélo</figcaption><button type="button" class="btn btn-secondary" data-word="vélo">Écouter vélo</button></figure><figure class="sound-card"><img src="/fr/images/aquarelle/pic-tasse.jpg" alt="tasse" width="160" height="160"><figcaption>tasse</figcaption><button type="button" class="btn btn-secondary" data-word="tasse">Écouter tasse</button></figure><figure class="sound-card"><img src="/fr/images/aquarelle/pic-moto.jpg" alt="moto" width="160" height="160"><figcaption>moto</figcaption><button type="button" class="btn btn-secondary" data-word="moto">Écouter moto</button></figure></div><h2>À la fin</h2><div class="sound-grid"><figure class="sound-card"><img src="/fr/images/aquarelle/pic-lit.jpg" alt="lit" width="160" height="160"><figcaption>lit</figcaption><button type="button" class="btn btn-secondary" data-word="lit">Écouter lit</button></figure><figure class="sound-card"><img src="/fr/images/aquarelle/pic-moto.jpg" alt="moto" width="160" height="160"><figcaption>moto</figcaption><button type="button" class="btn btn-secondary" data-word="moto">Écouter moto</button></figure><figure class="sound-card"><img src="/fr/images/aquarelle/pic-bus.jpg" alt="bus" width="160" height="160"><figcaption>bus</figcaption><button type="button" class="btn btn-secondary" data-word="bus">Écouter bus</button></figure></div></section>
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-son-s-gs.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-son-s-gs.pdf" download>Économie d’encre</a>
@@ -32,9 +33,13 @@
     <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-son-s-gs.jpg" alt="Aperçu : Le son s" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Entoure le mot où l’on entend le son s, au début, au milieu ou à la fin.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Entoure le mot où l’on entend le son s, au début, au milieu ou à la fin."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>

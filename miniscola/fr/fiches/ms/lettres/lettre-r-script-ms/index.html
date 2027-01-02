@@ -23,6 +23,7 @@
     <h1>La lettre r en script</h1>
     <p>Observe la lettre, suis le point de départ, puis écris.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-lettre-r-script-ms.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-lettre-r-script-ms.pdf" download>Économie d’encre</a>
@@ -32,9 +33,13 @@
     <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-lettre-r-script-ms.jpg" alt="Aperçu : La lettre r en script" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Observe la lettre, suis le point de départ, puis écris.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Observe la lettre, suis le point de départ, puis écris."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>

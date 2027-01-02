@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Puzzle de la scène | MiniScola</title>
-  <meta name="description" content="Puzzle de la scène : fiche maternelle MS à imprimer. Découpe les quatre pièces et reconstitue l’image.">
+  <meta name="description" content="Puzzle de la scène : fiche maternelle MS à imprimer. Découpe les 6 pièces et reconstitue l’image.">
   <link rel="canonical" href="https://miniscola.com/fr/fiches/ms/arts/puzzle-scene-ms/">
   <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/ms/arts/puzzle-scene-ms/">
   <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/ms/arts/puzzle-scene-ms/">
   <meta property="og:title" content="Puzzle de la scène | MiniScola">
-  <meta property="og:description" content="Puzzle de la scène : fiche maternelle MS à imprimer. Découpe les quatre pièces et reconstitue l’image.">
+  <meta property="og:description" content="Puzzle de la scène : fiche maternelle MS à imprimer. Découpe les 6 pièces et reconstitue l’image.">
   <meta property="og:url" content="https://miniscola.com/fr/fiches/ms/arts/puzzle-scene-ms/">
   <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
   <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
@@ -21,8 +21,9 @@
   <nav class="primary-nav"><ul class="nav-list"><li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches A4</a></li><li><a href="/fr/jeux/">Jeux</a></li></ul></nav></div></header>
   <main class="container">
     <h1>Puzzle de la scène</h1>
-    <p>Découpe les quatre pièces et reconstitue l’image.</p>
+    <p>Découpe les 6 pièces et reconstitue l’image.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-puzzle-scene-ms.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-puzzle-scene-ms.pdf" download>Économie d’encre</a>
@@ -32,9 +33,13 @@
     <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-puzzle-scene-ms.jpg" alt="Aperçu : Puzzle de la scène" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Découpe les quatre pièces et reconstitue l’image.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Découpe les 6 pièces et reconstitue l’image."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>

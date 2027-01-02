@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Les émotions et les autres (réinvestir) | MiniScola</title>
-  <meta name="description" content="Les émotions et les autres (réinvestir) : fiche maternelle PS à imprimer. Choisis le visage ou la phrase qui convient.">
+  <meta name="description" content="Les émotions et les autres (réinvestir) : fiche maternelle PS à imprimer. Choisis le visage qui convient.">
   <link rel="canonical" href="https://miniscola.com/fr/fiches/ps/vivre/vivre-les-3-ps/">
   <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/ps/vivre/vivre-les-3-ps/">
   <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/ps/vivre/vivre-les-3-ps/">
   <meta property="og:title" content="Les émotions et les autres (réinvestir) | MiniScola">
-  <meta property="og:description" content="Les émotions et les autres (réinvestir) : fiche maternelle PS à imprimer. Choisis le visage ou la phrase qui convient.">
+  <meta property="og:description" content="Les émotions et les autres (réinvestir) : fiche maternelle PS à imprimer. Choisis le visage qui convient.">
   <meta property="og:url" content="https://miniscola.com/fr/fiches/ps/vivre/vivre-les-3-ps/">
   <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
   <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
@@ -21,8 +21,9 @@
   <nav class="primary-nav"><ul class="nav-list"><li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches A4</a></li><li><a href="/fr/jeux/">Jeux</a></li></ul></nav></div></header>
   <main class="container">
     <h1>Les émotions et les autres (réinvestir)</h1>
-    <p>Choisis le visage ou la phrase qui convient.</p>
+    <p>Choisis le visage qui convient.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-vivre-les-3-ps.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-vivre-les-3-ps.pdf" download>Économie d’encre</a>
@@ -32,9 +33,13 @@
     <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-vivre-les-3-ps.jpg" alt="Aperçu : Les émotions et les autres (réinvestir)" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Choisis le visage ou la phrase qui convient.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Choisis le visage qui convient."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>

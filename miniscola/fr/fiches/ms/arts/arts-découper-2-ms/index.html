@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Découper et coller (s’entraîner) | MiniScola</title>
-  <meta name="description" content="Découper et coller (s’entraîner) : fiche maternelle MS à imprimer. Suis le contour, puis colle.">
+  <meta name="description" content="Découper et coller (s’entraîner) : fiche maternelle MS à imprimer. Découpe en suivant le trait, puis colle dans le cadre.">
   <link rel="canonical" href="https://miniscola.com/fr/fiches/ms/arts/arts-découper-2-ms/">
   <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/ms/arts/arts-découper-2-ms/">
   <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/ms/arts/arts-découper-2-ms/">
   <meta property="og:title" content="Découper et coller (s’entraîner) | MiniScola">
-  <meta property="og:description" content="Découper et coller (s’entraîner) : fiche maternelle MS à imprimer. Suis le contour, puis colle.">
+  <meta property="og:description" content="Découper et coller (s’entraîner) : fiche maternelle MS à imprimer. Découpe en suivant le trait, puis colle dans le cadre.">
   <meta property="og:url" content="https://miniscola.com/fr/fiches/ms/arts/arts-découper-2-ms/">
   <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
   <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
@@ -21,8 +21,9 @@
   <nav class="primary-nav"><ul class="nav-list"><li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches A4</a></li><li><a href="/fr/jeux/">Jeux</a></li></ul></nav></div></header>
   <main class="container">
     <h1>Découper et coller (s’entraîner)</h1>
-    <p>Suis le contour, puis colle.</p>
+    <p>Découpe en suivant le trait, puis colle dans le cadre.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-arts-découper-2-ms.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-arts-découper-2-ms.pdf" download>Économie d’encre</a>
@@ -32,9 +33,13 @@
     <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-arts-découper-2-ms.jpg" alt="Aperçu : Découper et coller (s’entraîner)" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Suis le contour, puis colle.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Découpe en suivant le trait, puis colle dans le cadre."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>

@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Animaux et nature (s’entraîner) | MiniScola</title>
-  <meta name="description" content="Animaux et nature (s’entraîner) : fiche maternelle PS à imprimer. Relie le dessin au mot qui le nomme.">
+  <meta name="description" content="Animaux et nature (s’entraîner) : fiche maternelle PS à imprimer. Relie chaque animal à ce qu’il mange.">
   <link rel="canonical" href="https://miniscola.com/fr/fiches/ps/monde/monde-animaux-2-ps/">
   <link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/fiches/ps/monde/monde-animaux-2-ps/">
   <link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/fiches/ps/monde/monde-animaux-2-ps/">
   <meta property="og:title" content="Animaux et nature (s’entraîner) | MiniScola">
-  <meta property="og:description" content="Animaux et nature (s’entraîner) : fiche maternelle PS à imprimer. Relie le dessin au mot qui le nomme.">
+  <meta property="og:description" content="Animaux et nature (s’entraîner) : fiche maternelle PS à imprimer. Relie chaque animal à ce qu’il mange.">
   <meta property="og:url" content="https://miniscola.com/fr/fiches/ps/monde/monde-animaux-2-ps/">
   <link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css">
   <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
@@ -21,8 +21,9 @@
   <nav class="primary-nav"><ul class="nav-list"><li><a href="/fr/">Accueil</a></li><li><a href="/fr/fiches/">Fiches A4</a></li><li><a href="/fr/jeux/">Jeux</a></li></ul></nav></div></header>
   <main class="container">
     <h1>Animaux et nature (s’entraîner)</h1>
-    <p>Relie le dessin au mot qui le nomme.</p>
+    <p>Relie chaque animal à ce qu’il mange.</p>
     <p><button type="button" class="btn btn-secondary" data-speak>Écouter la consigne</button></p>
+    
     <div class="toolbar-primary no-print">
       <a class="btn btn-primary" href="/__cursor/assets/pdfs/riche-monde-animaux-2-ps.pdf" download>Télécharger le PDF</a>
       <a class="btn btn-secondary" href="/__cursor/assets/pdfs/eco/riche-monde-animaux-2-ps.pdf" download>Économie d’encre</a>
@@ -32,9 +33,13 @@
     <article class="worksheet-sheet"><img src="/fr/images/fiches/riche-monde-animaux-2-ps.jpg" alt="Aperçu : Animaux et nature (s’entraîner)" width="800" height="520"></article>
   </main>
   <script>
-    document.querySelector('[data-speak]')?.addEventListener('click', () => {
-      const u = new SpeechSynthesisUtterance("Relie le dessin au mot qui le nomme.");
+    function speak(text) {
+      const u = new SpeechSynthesisUtterance(text);
       u.lang = 'fr-FR'; speechSynthesis.cancel(); speechSynthesis.speak(u);
+    }
+    document.querySelector('[data-speak]')?.addEventListener('click', () => speak("Relie chaque animal à ce qu’il mange."));
+    document.querySelectorAll('[data-word]').forEach((btn) => {
+      btn.addEventListener('click', () => speak(btn.getAttribute('data-word')));
     });
   </script>
 </body>
