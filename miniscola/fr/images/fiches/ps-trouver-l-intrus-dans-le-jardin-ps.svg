@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Dominos des quantités (1 à 3)">
+  <rect x="0" y="0" width="400" height="240" rx="0" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="388" height="228" rx="0" fill="none" stroke="#1F2937" stroke-width="2"/>
+  
+        <rect x="132" y="34" width="234" height="172" rx="0" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.2"/>
+        <g transform="translate(154, 64) scale(0.72)">
+      <g stroke="#231F20" stroke-width="3.2" stroke-linecap="round">
+        <line x1="50" y1="10" x2="50" y2="20"/><line x1="50" y1="80" x2="50" y2="90"/>
+        <line x1="10" y1="50" x2="20" y2="50"/><line x1="80" y1="50" x2="90" y2="50"/>
+        <line x1="22" y1="22" x2="29" y2="29"/><line x1="71" y1="71" x2="78" y2="78"/>
+        <line x1="78" y1="22" x2="71" y2="29"/><line x1="29" y1="71" x2="22" y2="78"/>
+      </g>
+      <circle cx="50" cy="50" r="22" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+    </g>
+        <g transform="translate(266, 64) scale(0.72)">
+      <path d="M50 54 V86" stroke="#231F20" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M50 72 Q66 64 68 74 Q58 80 50 72 Z" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <circle cx="50" cy="24" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="66" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="52" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="34" cy="38" r="10" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+      <circle cx="50" cy="38" r="9" fill="#FFFFFF" stroke="#231F20" stroke-width="2"/>
+    </g>
+        <line x1="156" y1="168" x2="342" y2="168" stroke="#1F2937" stroke-width="2" stroke-dasharray="6 4"/>
+      
+  <g transform="translate(24, 122) scale(0.82)">
+      <rect x="22" y="20" width="56" height="62" rx="5" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <rect x="28" y="20" width="44" height="58" rx="3" fill="#FFFFFF" stroke="#231F20" stroke-width="1.8"/>
+      <line x1="36" y1="36" x2="64" y2="36" stroke="#231F20" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="36" y1="48" x2="64" y2="48" stroke="#231F20" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  <rect x="16" y="16" width="48" height="26" rx="0" fill="#1F3A5F"/>
+  <text x="40" y="34" text-anchor="middle" font-family="Andika, Lora, serif" font-size="14" font-weight="700" fill="#FFFFFF">PS</text>
+</svg>

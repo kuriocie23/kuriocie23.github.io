@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="12 jeux vocaux bienveillants avec étoiles">
+  <rect x="0" y="0" width="400" height="220" rx="20" fill="#FFF7E2"/>
+  <rect x="8" y="8" width="384" height="204" rx="16" fill="none" stroke="#D9A13B" stroke-width="3"/>
+  <!-- Cartes de jeu tactiles -->
+  <rect x="156" y="34" width="212" height="152" rx="18" fill="#FFFFFF" stroke="#E5DCCB" stroke-width="2.5"/>
+  <!-- Tuile 1 : Pomme -->
+  <rect x="172" y="52" width="54" height="58" rx="12" fill="#FDF0E6" stroke="#B84A39" stroke-width="2"/>
+  <path d="M199 66 C190 61 183 70 185 83 C187 93 195 95 199 92 C203 95 211 93 213 83 C215 70 208 61 199 66 Z" fill="#E63946" stroke="#3D2B1F" stroke-width="1.8"/>
+  <path d="M200 63 Q206 57 210 62 Q204 67 200 63 Z" fill="#52B788" stroke="#3D2B1F" stroke-width="1.5"/>
+  <!-- Tuile 2 : Étoile -->
+  <rect x="235" y="52" width="54" height="58" rx="12" fill="#FFF3D6" stroke="#D9A13B" stroke-width="2.5"/>
+  <polygon points="262,62 267,74 280,75 270,84 273,96 262,89 251,96 254,84 244,75 257,74" fill="#FFD166" stroke="#3D2B1F" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Tuile 3 : Audio -->
+  <rect x="298" y="52" width="54" height="58" rx="12" fill="#E9F4F2" stroke="#2E5E4E" stroke-width="2"/>
+  <polygon points="311,76 318,76 327,67 327,95 318,86 311,86" fill="#2E5E4E" stroke="#3D2B1F" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M333 74 Q339 81 333 88" fill="none" stroke="#2E5E4E" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M338 69 Q347 81 338 93" fill="none" stroke="#2E5E4E" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- 3 étoiles de réussite -->
+  <g transform="translate(198, 128)">
+    <polygon points="20,2 25,13 37,14 28,22 30,34 20,28 10,34 12,22 3,14 15,13" fill="#FFD166" stroke="#3D2B1F" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="64,2 69,13 81,14 72,22 74,34 64,28 54,34 56,22 47,14 59,13" fill="#FFD166" stroke="#3D2B1F" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="108,2 113,13 125,14 116,22 118,34 108,28 98,34 100,22 91,14 103,13" fill="#FFD166" stroke="#3D2B1F" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <!-- Léo à gauche -->
+  <g transform="translate(26, 62) scale(1.1)">
+    <!-- Cheveux bouclés -->
+    <circle cx="38" cy="26" r="14" fill="#5C3A21" stroke="#3D2B1F" stroke-width="2"/>
+    <circle cx="52" cy="22" r="14" fill="#5C3A21" stroke="#3D2B1F" stroke-width="2"/>
+    <circle cx="64" cy="28" r="13" fill="#5C3A21" stroke="#3D2B1F" stroke-width="2"/>
+    <!-- Visage -->
+    <ellipse cx="50" cy="40" rx="18" ry="17" fill="#F6C8A6" stroke="#3D2B1F" stroke-width="2.2"/>
+    <circle cx="43" cy="39" r="2.6" fill="#3D2B1F"/>
+    <circle cx="57" cy="39" r="2.6" fill="#3D2B1F"/>
+    <path d="M44 47 Q50 53 56 47" fill="none" stroke="#3D2B1F" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Pull ocre & salopette bleue -->
+    <rect x="33" y="57" width="34" height="24" rx="8" fill="#D9A13B" stroke="#3D2B1F" stroke-width="2.2"/>
+    <rect x="36" y="66" width="28" height="24" rx="6" fill="#4D708A" stroke="#3D2B1F" stroke-width="2.2"/>
+    <circle cx="42" cy="70" r="2" fill="#F6C945"/>
+    <circle cx="58" cy="70" r="2" fill="#F6C945"/>
+  </g>
+</svg>
