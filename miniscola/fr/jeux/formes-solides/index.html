@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeu MS : Boule ou cube | MiniScola</title>
+<meta name="description" content="Touche le solide demandé.">
+<link rel="canonical" href="https://miniscola.com/fr/jeux/formes-solides/">
+<link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/jeux/formes-solides/">
+<link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/jeux/formes-solides/">
+<link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css"><link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
+</head><body>
+<header class="site-header"><div class="container header-inner"><a class="brand-link" href="/fr/"><span>MiniScola</span></a>
+<nav><a href="/fr/jeux/">Jeux</a></nav></div></header>
+<main class="container"><h1>Boule ou cube</h1><p id="consigne">Touche le solide demandé.</p>
+<p><button type="button" class="btn btn-secondary" id="speak">Écouter la consigne</button></p>
+<div id="choices" class="level-picks"></div><p id="feedback" role="status"></p>
+<p><a href="/fr/jeux/">Retour aux jeux</a> · <button type="button" id="fav">Ajouter aux favoris</button></p>
+</main>
+<script>
+const items=["A","M","O","L"]; const answer="M";
+const box=document.getElementById('choices');
+items.forEach(v=>{const b=document.createElement('button'); b.className='level-pick ms game-choice'; b.textContent=v; b.onclick=()=>{
+  const ok=v===answer; document.getElementById('feedback').textContent=ok?'Bravo !':'Presque, essaie encore.';
+  if(ok){const p=JSON.parse(localStorage.getItem('miniscola-progress')||'{}'); p['formes-solides']=(p['formes-solides']||0)+1; localStorage.setItem('miniscola-progress', JSON.stringify(p));}
+}; box.append(b);});
+document.getElementById('speak').onclick=()=>{const u=new SpeechSynthesisUtterance('Touche le solide demandé.'); u.lang='fr-FR'; speechSynthesis.speak(u);};
+document.getElementById('fav').onclick=()=>{const f=JSON.parse(localStorage.getItem('miniscola-favs')||'[]'); if(!f.includes('formes-solides')) f.push('formes-solides'); localStorage.setItem('miniscola-favs', JSON.stringify(f));};
+</script></body></html>

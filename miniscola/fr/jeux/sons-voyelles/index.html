@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeu GS : Les sons des voyelles | MiniScola</title>
+<meta name="description" content="Écoute le son et touche la voyelle.">
+<link rel="canonical" href="https://miniscola.com/fr/jeux/sons-voyelles/">
+<link rel="alternate" hreflang="fr" href="https://miniscola.com/fr/jeux/sons-voyelles/">
+<link rel="alternate" hreflang="x-default" href="https://miniscola.com/fr/jeux/sons-voyelles/">
+<link rel="stylesheet" href="/fr/assets/main-BqYRQlPS.css"><link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
+</head><body>
+<header class="site-header"><div class="container header-inner"><a class="brand-link" href="/fr/"><span>MiniScola</span></a>
+<nav><a href="/fr/jeux/">Jeux</a></nav></div></header>
+<main class="container"><h1>Les sons des voyelles</h1><p id="consigne">Écoute le son et touche la voyelle.</p>
+<p><button type="button" class="btn btn-secondary" id="speak">Écouter la consigne</button></p>
+<div id="choices" class="level-picks"></div><p id="feedback" role="status"></p>
+<p><a href="/fr/jeux/">Retour aux jeux</a> · <button type="button" id="fav">Ajouter aux favoris</button></p>
+</main>
+<script>
+const items=["A","M","O","L"]; const answer="M";
+const box=document.getElementById('choices');
+items.forEach(v=>{const b=document.createElement('button'); b.className='level-pick ms game-choice'; b.textContent=v; b.onclick=()=>{
+  const ok=v===answer; document.getElementById('feedback').textContent=ok?'Bravo !':'Presque, essaie encore.';
+  if(ok){const p=JSON.parse(localStorage.getItem('miniscola-progress')||'{}'); p['sons-voyelles']=(p['sons-voyelles']||0)+1; localStorage.setItem('miniscola-progress', JSON.stringify(p));}
+}; box.append(b);});
+document.getElementById('speak').onclick=()=>{const u=new SpeechSynthesisUtterance('Écoute le son et touche la voyelle.'); u.lang='fr-FR'; speechSynthesis.speak(u);};
+document.getElementById('fav').onclick=()=>{const f=JSON.parse(localStorage.getItem('miniscola-favs')||'[]'); if(!f.includes('sons-voyelles')) f.push('sons-voyelles'); localStorage.setItem('miniscola-favs', JSON.stringify(f));};
+</script></body></html>

@@ -36,6 +36,8 @@
   <script type="module" crossorigin src="/fr/assets/jspdf-vendor-B2zLDrtF.js"></script>
   <script type="module" crossorigin src="/fr/assets/main-Dqv-Rgf7.js"></script>
   <link rel="stylesheet" crossorigin href="/fr/assets/main-BqYRQlPS.css">
+  <link rel="stylesheet" href="/fr/assets/miniscola-ui.css">
+  <script src="/fr/miniscola-ui.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
@@ -70,12 +72,19 @@
       </div>
       <img src="/fr/images/fiche-lac.webp" alt="Noisette et Plume recueillent un caneton sur le lac" width="600" height="380" fetchpriority="high">
     </section>
+    
+    <form class="home-search" role="search" action="/fr/fiches/" method="get">
+      <label for="home-search">Chercher une fiche</label>
+      <input id="home-search" type="search" name="q" placeholder="Syllabes, compter, tracer, saisons…" autocomplete="off">
+      <ul id="home-search-results" class="home-search-results"></ul>
+    </form>
     <h2>Choisir une section</h2>
-    <div class="home-levels">
-      <article>
-        <h3>Petite Section</h3><span>3 ans</span>
-        <div class="home-actions"><a href="/fr/fiches/ps/">Fiches</a><a href="/fr/jeux/ps/">Jeux</a></div>
-      </article><article>
+    <div class="level-picks">
+      <a class="level-pick ps" href="/fr/fiches/ps/"><strong>PS</strong><span>Petite section · 3 ans</span></a>
+      <a class="level-pick ms" href="/fr/fiches/ms/"><strong>MS</strong><span>Moyenne section · 4 ans</span></a>
+      <a class="level-pick gs" href="/fr/fiches/gs/"><strong>GS</strong><span>Grande section · 5 ans</span></a>
+    </div>
+</article><article>
         <h3>Moyenne Section</h3><span>4 ans</span>
         <div class="home-actions"><a href="/fr/fiches/ms/">Fiches</a><a href="/fr/jeux/ms/">Jeux</a></div>
       </article><article>
@@ -132,10 +141,10 @@
 
       <h2>Langage, graphisme, nombres et découverte du monde : les fiches par domaine</h2>
       <ul>
-        <li><strong>Langage, phonologie et écrit :</strong> vocabulaire, conscience phonologique, lettres et compréhension d’histoires. L’enfant associe des images, repère des lettres, remet des images dans l’ordre pour raconter un récit, puis, en grande section, copie des mots en écriture cursive. Fiches : <a href="/fr/fiches/ps/mobiliser-le-langage/">PS</a> · <a href="/fr/fiches/ms/mobiliser-le-langage/">MS</a> · <a href="/fr/fiches/gs/mobiliser-le-langage/">GS</a>.</li>
-        <li><strong>Graphisme et formes en maternelle :</strong> la rubrique « Geste graphique et formes » fait travailler les lignes, les ponts, les boucles et les zigzags. Des labyrinthes, des coloriages codés et des exercices sur les formes et les couleurs complètent ce domaine. Fiches : <a href="/fr/fiches/ps/activites-artistiques/">PS</a> · <a href="/fr/fiches/ms/activites-artistiques/">MS</a> · <a href="/fr/fiches/gs/activites-artistiques/">GS</a>.</li>
-        <li><strong>Nombres, décomposition et algorithmes :</strong> l’enfant dénombre des collections, compare des quantités, décompose les nombres et poursuit des suites organisées, par exemple ABAB ou ABC. Fiches : <a href="/fr/fiches/ps/structurer-sa-pensee/">PS</a> · <a href="/fr/fiches/ms/structurer-sa-pensee/">MS</a> · <a href="/fr/fiches/gs/structurer-sa-pensee/">GS</a>.</li>
-        <li><strong>Temps, topologie et vivant :</strong> les fiches l’aident à situer les moments de la journée, à se repérer dans l’espace avec des mots comme sur, sous ou dedans, et à distinguer le vivant du non-vivant. Fiches : <a href="/fr/fiches/ps/explorer-le-monde/">PS</a> · <a href="/fr/fiches/ms/explorer-le-monde/">MS</a> · <a href="/fr/fiches/gs/explorer-le-monde/">GS</a>.</li>
+        <li><strong>Parler, écouter et découvrir les lettres :</strong> vocabulaire, conscience phonologique, lettres et compréhension d’histoires. L’enfant associe des images, repère des lettres, remet des images dans l’ordre pour raconter un récit, puis, en grande section, copie des mots en écriture cursive. Fiches : <a href="/fr/fiches/ps/mobiliser-le-langage/">PS</a> · <a href="/fr/fiches/ms/mobiliser-le-langage/">MS</a> · <a href="/fr/fiches/gs/mobiliser-le-langage/">GS</a>.</li>
+        <li><strong>Graphisme et formes en maternelle :</strong> la rubrique « Tracer et reconnaître les formes » fait travailler les lignes, les ponts, les boucles et les zigzags. Des labyrinthes, des coloriages codés et des exercices sur les formes et les couleurs complètent ce domaine. Fiches : <a href="/fr/fiches/ps/activites-artistiques/">PS</a> · <a href="/fr/fiches/ms/activites-artistiques/">MS</a> · <a href="/fr/fiches/gs/activites-artistiques/">GS</a>.</li>
+        <li><strong>Compter et résoudre de petits problèmes :</strong> l’enfant dénombre des collections, compare des quantités, décompose les nombres et poursuit des suites organisées, par exemple ABAB ou ABC. Fiches : <a href="/fr/fiches/ps/structurer-sa-pensee/">PS</a> · <a href="/fr/fiches/ms/structurer-sa-pensee/">MS</a> · <a href="/fr/fiches/gs/structurer-sa-pensee/">GS</a>.</li>
+        <li><strong>Le temps, l’espace et le monde vivant :</strong> les fiches l’aident à situer les moments de la journée, à se repérer dans l’espace avec des mots comme sur, sous ou dedans, et à distinguer le vivant du non-vivant. Fiches : <a href="/fr/fiches/ps/explorer-le-monde/">PS</a> · <a href="/fr/fiches/ms/explorer-le-monde/">MS</a> · <a href="/fr/fiches/gs/explorer-le-monde/">GS</a>.</li>
       </ul>
 
       <h2>Jeux éducatifs de maternelle et activités à la maison comme en classe</h2>

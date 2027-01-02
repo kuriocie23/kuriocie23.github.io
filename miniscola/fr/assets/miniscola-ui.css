@@ -1,0 +1,42 @@
+/* MiniScola wave 1: home, lists, print */
+.home-search{margin:1.2rem 0 1.4rem;padding:1rem 1.1rem;border:2px solid #1F6F6A;border-radius:1rem;background:#fff}
+.home-search label{display:block;font-weight:700;margin-bottom:.4rem}
+.home-search input{width:100%;font:inherit;padding:.75rem .9rem;border:1px solid #c9c1b2;border-radius:.7rem}
+.home-search-results{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.35rem}
+.home-search-results a{display:block;padding:.45rem .2rem}
+.level-picks{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1rem 0 1.5rem}
+.level-pick{display:flex;flex-direction:column;justify-content:center;min-height:8.5rem;padding:1.1rem 1.2rem;border-radius:1.2rem;text-decoration:none;color:#1d2a28;box-shadow:0 8px 20px rgba(31,111,106,.08)}
+.level-pick strong{font-size:1.7rem;line-height:1.1}
+.level-pick span{font-size:1.05rem;margin-top:.35rem}
+.level-pick.ps{background:#f6d2b8}
+.level-pick.ms{background:#cfe6db}
+.level-pick.gs{background:#c9dcea}
+.level-pick:focus-visible,.home-search input:focus-visible{outline:3px solid #B84A39;outline-offset:2px}
+.grid-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.grid-cards .card{margin:0}
+.grid-cards .card-banner-img{width:100%;height:auto;aspect-ratio:5/3;object-fit:cover}
+.list-pager{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin:1rem 0}
+.list-pager button{font:inherit;padding:.45rem .8rem}
+.print-pick{display:flex;gap:.4rem;align-items:center;margin:.3rem 0 .2rem;font-size:.95rem}
+.print-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:1rem 0;padding:.7rem .8rem;background:#fff9ef;border:1px solid #d9d0c1;border-radius:.8rem}
+.game-choice{font-size:2.4rem;font-weight:700;min-height:7rem}
+.toolbar-primary{display:flex;flex-wrap:wrap;gap:.5rem}
+#btn-print-sheet{display:inline-flex!important}
+.worksheet-sheet{margin-top:.8rem}
+@media (max-width:720px){
+  .level-picks{grid-template-columns:1fr}
+  .level-pick{min-height:6.4rem}
+  .level-pick strong{font-size:1.45rem}
+  .grid-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+  .grid-cards .card h2{font-size:1rem}
+  .grid-cards .card p{display:none}
+  #worksheet-generator-root{display:flex;flex-direction:column}
+  #worksheet-generator-root .worksheet-sheet{order:2}
+  #worksheet-generator-root .generator-toolbar{order:3}
+  #worksheet-generator-root .series-selector{order:1}
+  #worksheet-generator-root .toolbar-secondary{order:4}
+}
+@media print{
+  .site-header,.site-footer,.no-print,.print-bar,.skip-link,[data-audience]{display:none!important}
+  .worksheet-sheet{box-shadow:none;border:0}
+}
